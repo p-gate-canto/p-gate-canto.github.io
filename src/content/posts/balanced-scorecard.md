@@ -7,8 +7,8 @@ category: strategy
 topic: management-plan
 tags:
 - 経営層向け
-pubDate: 2026-11-27
-draft: true
+pubDate: 2026-11-29
+draft: false
 ---
 ## 結論
 

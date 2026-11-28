@@ -9,9 +9,9 @@ tags:
 - 経営層向け
 - 実務家向け
 - 再生期
-pubDate: 2026-11-27
+pubDate: 2026-11-29
 lawBaseDate: 2026-11-27
-draft: true
+draft: false
 ---
 ## 結論
 
