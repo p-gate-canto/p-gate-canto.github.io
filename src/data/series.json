@@ -1,7 +1,7 @@
 [
   {
     "name": "役員報酬の基本",
-    "posts": ["officer-pay-three-types", "advance-fixed-salary-notification", "officer-pay-midterm-change", "officer-pay-vs-dividend", "withholding-20-42-vs-20-315", "year-end-bonus-deduction", "company-car-sale-to-officer", "officer-retirement-allowance", "retirement-ideco-order"]
+    "posts": ["officer-pay-three-types", "advance-fixed-salary-notification", "officer-pay-midterm-change", "officer-pay-vs-dividend", "withholding-20-42-vs-20-315", "year-end-bonus-deduction", "company-car-sale-to-officer", "officer-retirement-allowance", "retirement-ideco-order", "officer-total-compensation"]
   },
   {
     "name": "源泉徴収の実務",
@@ -21,11 +21,11 @@
   },
   {
     "name": "事業承継とM&A",
-    "posts": ["business-succession-five-steps", "jishakabu-hyoka", "family-business-models", "sme-ma-guideline", "ma-methods-glossary", "business-valuation-methods"]
+    "posts": ["business-succession-five-steps", "jishakabu-hyoka", "family-business-models", "sme-ma-guideline", "ma-methods-glossary"]
   },
   {
     "name": "人事・労務の基本",
-    "posts": ["work-rules-obligation", "saburoku-kyotei-overtime-limit", "social-insurance-expansion-part-time", "turnover-rate-and-reasons", "payroll-monthly-flow"]
+    "posts": ["work-rules-obligation", "saburoku-kyotei-overtime-limit", "social-insurance-expansion-part-time", "turnover-rate-and-reasons", "payroll-monthly-flow", "income-walls-2026", "wage-increase-funding"]
   },
   {
     "name": "評価と育成の基本",
@@ -33,7 +33,7 @@
   },
   {
     "name": "資金繰りと財務の基本",
-    "posts": ["cash-flow-forecast", "financial-health-three-indicators", "guaranteed-loan-vs-proper-loan", "subsidy-vs-grant"]
+    "posts": ["cash-flow-forecast", "financial-health-three-indicators", "guaranteed-loan-vs-proper-loan", "subsidy-vs-grant", "interim-tax-payments", "capital-reduction-merits-procedure", "capex-tax-npv"]
   },
   {
     "name": "DXと経理のデジタル化",
@@ -162,5 +162,9 @@
   {
     "name": "会計と税務のずれ",
     "posts": ["beppyo4-beppyo5-how-to-read", "tax-effect-accounting", "revenue-recognition-tax-22-2", "cost-accounting-inventory-tax", "new-lease-accounting-tax"]
+  },
+  {
+    "name": "M&Aと組織再編の税務",
+    "posts": ["business-valuation-methods", "due-diligence-types", "share-transfer-vs-business-transfer", "holding-company-stock-valuation", "subsidiary-liquidation-merger"]
   }
 ]

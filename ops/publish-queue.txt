@@ -188,3 +188,25 @@ division-vs-manager-evaluation
 head-office-cost-allocation
 roi-residual-income-eva
 transfer-pricing
+
+# 2026/11/30 ユーザー承認：末尾に追加（会計と税務のずれ5本と、税務・M&A・人事の15本）
+beppyo4-beppyo5-how-to-read
+tax-effect-accounting
+revenue-recognition-tax-22-2
+cost-accounting-inventory-tax
+new-lease-accounting-tax
+gaikei-hyojun-kazei-expansion
+capital-reduction-merits-procedure
+payroll-monthly-flow
+income-walls-2026
+interim-tax-payments
+officer-retirement-allowance
+retirement-ideco-order
+officer-total-compensation
+wage-increase-funding
+capex-tax-npv
+business-valuation-methods
+due-diligence-types
+share-transfer-vs-business-transfer
+holding-company-stock-valuation
+subsidiary-liquidation-merger
