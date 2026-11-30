@@ -10,9 +10,9 @@ tags:
 - 経営層向け
 - 税理士×社労士
 - 令和8年度税制改正
-pubDate: 2026-11-30
+pubDate: 2026-12-01
 lawBaseDate: 2026-11-30
-draft: true
+draft: false
 ---
 ## 結論
 
