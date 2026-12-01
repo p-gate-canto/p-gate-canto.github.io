@@ -59,7 +59,9 @@ draft: false
 
 画面で読むしかないときは、読む前に目的を決め、時間に追われない状況で読み、読み終えたら要点を自分の言葉で3行書いてみる。こうすると、わかったつもりを防げます。
 
-本の読み方は「[難しい本の読み方](/posts/how-to-read-a-book/)」で、耳で聞く読書との比較は「[オーディオブックで理解は同じか](/posts/audiobook-comprehension/)」で扱っています。
+[関連記事](/posts/how-to-read-a-book/)
+
+[関連記事](/posts/audiobook-comprehension/)
 
 ## 実務メモ
 

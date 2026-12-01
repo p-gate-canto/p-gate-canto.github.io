@@ -185,9 +185,78 @@ function wbrHeading(node) {
   node.children = kids;
 }
 
+
+// 13. 冒頭の「結論」（見出しと「> 結論：」の囲み）は、記事の頭のリード（Article.astro）に出すので本文からは外す。
+//     末尾の「ひとことで言うと」はリードと同じ要約の繰り返しなので出さない（2026/12/01 ユーザー指定）
+function stripSummary(tree) {
+  const kids = tree.children ?? [];
+  for (let i = 0; i < kids.length; i++) {
+    if (isEl(kids[i], 'h2') && textOf(kids[i]).trim() === '結論') { kids.splice(i, 1); break; }
+  }
+  for (let i = 0; i < kids.length; i++) {
+    if (isEl(kids[i], 'h2')) break;
+    if (isEl(kids[i], 'blockquote') && /^\s*結論\s*[：:]/.test(textOf(kids[i]))) { kids.splice(i, 1); break; }
+  }
+  for (let i = 0; i < kids.length; i++) {
+    if (isEl(kids[i], 'h2') && textOf(kids[i]).trim() === 'ひとことで言うと') {
+      let j = i + 1;
+      while (j < kids.length && !isEl(kids[j], 'h2')) j++;
+      kids.splice(i, j - i);
+      break;
+    }
+  }
+}
+
+// 14. 記事へのリンクだけの段落は、関連記事のカード（記事のOGP画像・タイトル・説明）にする
+let META = null;
+function postMeta() {
+  if (META) return META;
+  META = {};
+  const dir = path.resolve('src/content/posts');
+  for (const f of fs.readdirSync(dir)) {
+    if (!f.endsWith('.md')) continue;
+    const text = fs.readFileSync(path.join(dir, f), 'utf8');
+    const fm = text.match(/^---\n([\s\S]*?)\n---/);
+    if (!fm) continue;
+    const get = (k) => ((fm[1].match(new RegExp(`^${k}:\\s*(.+)$`, 'm')) || [])[1] || '').trim().replace(/^["']|["']$/g, '');
+    const slug = get('slug') || f.replace(/\.md$/, '');
+    META[slug] = { title: get('title'), description: get('description'), draft: /^draft:\s*true\s*$/m.test(fm[1]) };
+  }
+  return META;
+}
+function postCards(tree) {
+  const kids = tree.children ?? [];
+  for (let i = 0; i < kids.length; i++) {
+    const p = kids[i];
+    if (!isEl(p, 'p')) continue;
+    const parts = p.children.filter((c) => !(c.type === 'text' && !c.value.trim()));
+    if (parts.length !== 1 || !isEl(parts[0], 'a')) continue;
+    const href = parts[0].properties?.href;
+    const m = typeof href === 'string' && href.match(/^\/posts\/([^/#?]+)\/?$/);
+    if (!m) continue;
+    const meta = postMeta()[m[1]];
+    if (!meta || meta.draft) { kids.splice(i, 1); i--; continue; }
+    const desc = meta.description.length > 90 ? meta.description.slice(0, 88) + '…' : meta.description;
+    kids[i] = {
+      type: 'element', tagName: 'a',
+      properties: { className: ['post-card'], href: `/posts/${m[1]}/`, dataPagefindIgnore: '' },
+      children: [
+        { type: 'element', tagName: 'img', properties: { className: ['post-card-img'], src: `/og/${m[1]}.png`, alt: '', width: 1200, height: 630, loading: 'lazy', decoding: 'async' }, children: [] },
+        { type: 'element', tagName: 'span', properties: { className: ['post-card-body'] }, children: [
+          { type: 'element', tagName: 'span', properties: { className: ['post-card-label'] }, children: [{ type: 'text', value: '関連記事' }] },
+          { type: 'element', tagName: 'span', properties: { className: ['post-card-title'] }, children: [{ type: 'text', value: meta.title }] },
+          { type: 'element', tagName: 'span', properties: { className: ['post-card-desc'] }, children: [{ type: 'text', value: desc }] },
+        ] },
+      ],
+    };
+  }
+}
+
 export default function rehypeShiori() {
   return (tree) => {
+    stripSummary(tree);
     dropEmptyMemo(tree);
+    postCards(tree);
     wrapFigures(tree);
     noBreakDates(tree);
     walk(tree, (node) => {

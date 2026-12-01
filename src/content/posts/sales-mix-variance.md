@@ -75,7 +75,7 @@ draft: false
 - 総販売数量差異は、市場全体の大きさの変化と自社の占有率の変化にさらに分けられます（「[市場占有率差異と市場総需要差異](/posts/market-share-variance/)」）
 - 差異の合計が販売数量差異と一致するかを、必ず検算します
 
-毎月の予算と実績の比べ方は「[予実管理と差異分析](/posts/budget-variance-analysis/)」で扱っています。
+[関連記事](/posts/budget-variance-analysis/)
 
 ## 実務メモ
 

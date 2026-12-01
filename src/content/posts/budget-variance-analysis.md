@@ -65,7 +65,7 @@ draft: false
 - 見る数字を絞る：全科目を並べると、差の大きい項目が埋もれる
 - 対策の担当者と期限を記録する：翌月に実行を確かめられる
 
-月次決算の早め方は「[月次決算の早期化](/posts/monthly-closing-speed/)」で扱っています。
+[関連記事](/posts/monthly-closing-speed/)
 
 ## 実務メモ
 

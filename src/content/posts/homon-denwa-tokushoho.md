@@ -74,7 +74,9 @@ draft: false
 
 消費者庁の「デジタル取引・特定商取引法等検討会」が2026年9月10日に公表した中間取りまとめでは、SNSのチャットなどを通じた勧誘に、電話勧誘販売と同じような規律を設ける方向が議論されています。2026年11月時点で、法改正は成立していません。
 
-ネット通販のルールは「[ネット通販の特定商取引法の表示](/posts/ec-tokushoho-display/)」、営業メールのルールは「[営業メールと特定電子メール法](/posts/tokutei-denshi-mail-sales/)」で扱っています。
+[関連記事](/posts/ec-tokushoho-display/)
+
+[関連記事](/posts/tokutei-denshi-mail-sales/)
 
 ## 実務メモ
 

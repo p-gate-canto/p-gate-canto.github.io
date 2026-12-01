@@ -60,7 +60,9 @@ draft: false
 
 点数を担当者の評価に直結させると、高い点をお願いするような聞き方が増え、数字が実態から離れるおそれがあります。改善の材料として使い、評価の物差しにはしない。そのほうが数字の意味が保てます。
 
-顧客の価値を金額で見るなら「[LTV（顧客生涯価値）の計算と使い方](/posts/customer-lifetime-value/)」、顧客情報の記録は「[顧客管理（CRM）が定着しない3つの理由](/posts/crm-adoption/)」で扱っています。
+[関連記事](/posts/customer-lifetime-value/)
+
+[関連記事](/posts/crm-adoption/)
 
 ## 実務メモ
 

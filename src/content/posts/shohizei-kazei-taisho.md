@@ -63,7 +63,9 @@ draft: false
 | 非課税 | 土地の譲渡、受取利息 | 入れない | 分母だけ | できない |
 | 不課税 | 寄附金、配当金、保険金 | 入れない | 入れない | 判定の対象外 |
 
-非課税と免税の違いは「[消費税の輸出免税とは](/posts/shohizei-yushutsu-menzei/)」、非課税の範囲は「[消費税の非課税取引13項目](/posts/shohizei-hikazei/)」で扱っています。
+[関連記事](/posts/shohizei-yushutsu-menzei/)
+
+[関連記事](/posts/shohizei-hikazei/)
 
 ## 試験対策のポイント
 

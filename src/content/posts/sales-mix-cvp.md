@@ -62,7 +62,7 @@ draft: false
 - 「構成比が一定」という前提が崩れると、損益分岐点も変わります。実績と比べるときは、構成比の変化から確かめます
 - どの商品の比率を上げるべきかは、限界利益率だけでなく、人や設備などの制約1単位あたりの限界利益で決まります（「[最適セールスミックス（制約が1つの場合）](/posts/optimal-sales-mix-single-constraint/)」）
 
-1つの商品の損益分岐点の計算は「[限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)」で扱っています。
+[関連記事](/posts/contribution-margin-breakeven/)
 
 ## 実務メモ
 

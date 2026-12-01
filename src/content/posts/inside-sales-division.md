@@ -68,7 +68,9 @@ draft: false
 
 見込み客が増え、連絡の時間が足りなくなったら、その時間を担う人を置きます。それがインサイドセールスの専任です。
 
-記録の仕組みは「[顧客管理（CRM）が定着しない3つの理由](/posts/crm-adoption/)」、商談の段階の管理は「[営業のパイプライン管理とは](/posts/sales-pipeline-management/)」で扱っています。
+[関連記事](/posts/crm-adoption/)
+
+[関連記事](/posts/sales-pipeline-management/)
 
 ## 実務メモ
 

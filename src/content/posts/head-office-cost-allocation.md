@@ -66,7 +66,7 @@ draft: false
 - 撤退の判断は配賦前の事業部貢献利益で行います。本社費は撤退しても残るためです
 - 配賦後の損益は、配賦基準という仮定に左右される数字として扱います
 
-事業部の評価と事業部長の評価の分け方は「[事業部の業績評価と事業部長の業績評価の違い](/posts/division-vs-manager-evaluation/)」で扱っています。
+[関連記事](/posts/division-vs-manager-evaluation/)
 
 ## 実務メモ
 

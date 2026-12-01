@@ -90,7 +90,9 @@ draft: false
 - 週1回、数字で進み具合を確かめる
 - 目標の達成だけに大きな報酬を結びつけない
 
-立てた目標を毎日の行動に落とす方法は「[習慣化は意志力より仕組み](/posts/habit-formation-systems/)」で、進み具合を振り返る方法は「[フィードバックの効果は3回に1回マイナス](/posts/feedback-debrief-science/)」で扱っています。
+[関連記事](/posts/habit-formation-systems/)
+
+[関連記事](/posts/feedback-debrief-science/)
 
 ## 実務メモ
 

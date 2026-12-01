@@ -59,8 +59,12 @@ def main(argv):
                     msgs.append(f'説明文に「{k}」がない')
             if norm(kws[0]) not in nh:
                 msgs.append(f'冒頭400文字に「{kws[0]}」がない')
-        if len(title) > 70:
-            msgs.append(f'タイトルが長い（{len(title)}文字）')
+        if len(title) > 35:
+            msgs.append(f'タイトルが長い（{len(title)}文字、35字以内。2026/12/01）')
+        if '｜' in title:
+            msgs.append('タイトルを「｜」で2段にしている（補足は【】に入れる）')
+        if re.search(r'(解説します|取り上げます|整理します)。?$', desc):
+            msgs.append('説明文が「解説します」などの定型の締め')
         if not 60 <= len(desc) <= 200:
             msgs.append(f'説明文の長さ（{len(desc)}文字）')
         if msgs:

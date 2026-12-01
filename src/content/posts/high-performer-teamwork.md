@@ -65,7 +65,9 @@ draft: false
 - 協働の時間と、一人で考える時間を予定表の上で分けておく
 - 分からないこと、間違えたことは、早く口に出す
 
-一人で考える時間の守り方は「[マルチタスクは効率が悪い](/posts/multitasking-attention-residue/)」で、仕事から離れて回復する方法は「[休み方の科学](/posts/recovery-from-work-science/)」で扱っています。
+[関連記事](/posts/multitasking-attention-residue/)
+
+[関連記事](/posts/recovery-from-work-science/)
 
 ## 会社として
 

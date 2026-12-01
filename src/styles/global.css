@@ -73,7 +73,7 @@ a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 /* 見出し・タイトルの文節（phraseHtml・rehype が付ける）。文節の途中では改行しない。区切りの <wbr> でだけ改行する */
 .ph { white-space: nowrap; }
 /* 黄色のマーカー（強調・ホバー）：下線を太くして文字の下に敷く */
-.prose strong, .card:hover .card-title, .cat:hover strong, .feature:hover .card-title, .toc-card:hover strong {
+.prose strong, .post-card:hover .post-card-title, .card:hover .card-title, .cat:hover strong, .feature:hover .card-title, .toc-card:hover strong {
   text-decoration: underline; text-decoration-color: var(--yellow-soft); text-decoration-thickness: 0.4em;
   text-underline-offset: -0.18em; text-decoration-skip-ink: none;
 }
@@ -667,3 +667,30 @@ details[open] > summary.article-toc-title::after { content: '－'; }
   .prose p { orphans: 2; widows: 2; }
   .card { break-inside: avoid; }
 }
+
+/* 記事の頭のリード（答えを1〜2文）。2026/12/01：冒頭の「結論」の見出しと囲みをやめ、タイトルの下に置く */
+.lead { margin: 22px 0 0; padding: 18px 0 2px; border-top: 2px solid var(--ink); }
+.lead p { margin: 0; font-size: 18px; line-height: 1.9; color: var(--ink); }
+.lead p:first-child { font-weight: 700; }
+.lead p + p { margin-top: 0.75em; color: var(--text); }
+.lead a { color: inherit; text-decoration-color: var(--green); }
+/* 本文中の関連記事カード：記事へのリンクだけの段落を、サムネイル（OGP画像）＋タイトル＋説明にする */
+.prose .post-card { position: relative; display: grid; grid-template-columns: 184px minmax(0, 1fr); gap: 0 18px; align-items: center; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+.prose .post-card:hover { background: none; }
+.prose .post-card::before { content: ''; position: absolute; left: 0; top: -1px; width: 0; height: 2px; background: var(--grad); transition: width 0.25s ease; }
+.prose .post-card:hover::before { width: 100%; }
+.post-card-img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+.post-card-body { display: block; min-width: 0; }
+.post-card-label { display: block; margin-bottom: 2px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.12em; color: var(--green-ink); }
+.post-card-title { font-family: var(--serif); font-weight: 600; font-size: 16px; line-height: 1.6; color: var(--ink); word-break: auto-phrase; }
+.post-card-desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.tags-end { margin: 40px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.tags-label { font-weight: 700; color: var(--ink); margin-right: 4px; }
+@media (max-width: 600px) {
+  .lead p { font-size: 16.5px; }
+  .prose .post-card { grid-template-columns: 112px minmax(0, 1fr); gap: 0 12px; padding: 12px 0; }
+  .post-card-title { font-size: 14.5px; }
+  .post-card-desc { -webkit-line-clamp: 2; font-size: 12px; }
+}
+.article-actions:has(+ .lead) { border-bottom: 0; }
+.article-head h1 .h1-sub { display: block; margin-top: 8px; font-size: 0.6em; line-height: 1.6; letter-spacing: 0.02em; color: var(--text); }

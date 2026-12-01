@@ -119,3 +119,33 @@ export function nextInSeries(post: Post, all: Post[]) {
   }
   return undefined;
 }
+
+// 記事の頭に出すリード：本文の最初の「> 結論：」の囲み（「## 結論」の見出しの下でも、見出しなしでもよい）。
+// 2つ目の見出しより後にあるものは使わない。段落ごとの配列で返す（2026/12/01 ユーザー指定）
+export function leadOf(body: string | undefined): string[] {
+  if (!body) return [];
+  const lines = body.split('\n');
+  let i = 0;
+  for (; i < lines.length; i++) {
+    const l = lines[i];
+    if (/^##\s/.test(l) && !/^##\s+結論\s*$/.test(l)) return [];
+    if (/^>\s*結論\s*[：:]/.test(l)) break;
+  }
+  if (i >= lines.length) return [];
+  const paras: string[] = [];
+  let cur = '';
+  for (; i < lines.length && /^>/.test(lines[i]); i++) {
+    const t = lines[i].replace(/^>\s?/, '').replace(/^結論\s*[：:]\s*/, '');
+    if (!t.trim()) { if (cur) paras.push(cur); cur = ''; } else cur += t.trim();
+  }
+  if (cur) paras.push(cur);
+  return paras;
+}
+
+// リードなど、短い Markdown の行内書式（太字・リンク）だけを HTML にする
+export function inlineMd(s: string): string {
+  const esc = s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return esc
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\((\/[^)\s]*|https?:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
+}

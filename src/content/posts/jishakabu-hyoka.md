@@ -91,7 +91,9 @@ draft: false
 
 自社株の評価額が高いほど、後継者が贈与や相続で受け取るときの贈与税・相続税は重くなります。事業承継税制（特例措置）を使えば、一定の要件のもとで納税を猶予・免除できます。特例承継計画の提出期限は2027年9月30日、適用期限は2027年12月31日です。
 
-進め方は「[事業承継の進め方](/posts/business-succession-five-steps/)」で、贈与の方式の選び方は「[暦年贈与と相続時精算課税の違い](/posts/rekinen-zoyo-vs-seisan-kazei/)」で扱っています。
+[関連記事](/posts/business-succession-five-steps/)
+
+[関連記事](/posts/rekinen-zoyo-vs-seisan-kazei/)
 
 ## 実務メモ
 

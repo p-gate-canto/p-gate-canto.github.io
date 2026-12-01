@@ -73,7 +73,11 @@ IPAは、DXリテラシー標準の学びに役立つ国家試験として、情
 2. 印をつけた項目のうち、今の仕事で困っているものを1つだけ選び、講座や本で学ぶ
 3. 足りない専門の役割（セキュリティなど）は、社内で育てるか外に頼むかを決める
 
-何から手をつけるかの判断は「[生成AIに任せる業務の選び方](/posts/ai-task-selection/)」と「[DXとデジタル化の違い](/posts/dx-vs-digitalization/)」で、生成AIを調べものに使うときの注意は「[生成AIで調べものをするときの注意](/posts/genai-research-caution/)」で扱っています。
+[関連記事](/posts/ai-task-selection/)
+
+[関連記事](/posts/dx-vs-digitalization/)
+
+[関連記事](/posts/genai-research-caution/)
 
 ## 実務メモ
 

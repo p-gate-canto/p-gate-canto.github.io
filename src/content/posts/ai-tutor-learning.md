@@ -65,7 +65,7 @@ draft: false
 4. 自分で説明する：最後に、学んだことを自分の言葉で説明し、誤りを指摘させる
 5. 裏づける：数字や条文は、元の資料で確かめる（「[一次情報の調べ方](/posts/primary-sources-research/)」）
 
-生成AIで調べものをするときの注意点は「[生成AIで調べものをするときの注意](/posts/genai-research-caution/)」で扱っています。
+[関連記事](/posts/genai-research-caution/)
 
 ## 実務メモ
 

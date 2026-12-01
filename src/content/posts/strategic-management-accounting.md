@@ -55,7 +55,11 @@ draft: false
 | バランススコアカード（BSC） | 戦略を、どの数字で追いかけるか | [BSC](/posts/balanced-scorecard/) |
 | 値決めの計算 | 値下げや値上げで、数量がどれだけ動けば利益が保てるか | この記事の下の計算例 |
 
-5つの手法の土台は、費用を変動費と固定費に分けた変動損益計算書です。分け方は「[固定費と変動費の分け方](/posts/fixed-variable-cost-split/)」、損益分岐点は「[限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)」で扱っています。
+5つの手法の土台は、費用を変動費と固定費に分けた変動損益計算書です。
+
+[関連記事](/posts/fixed-variable-cost-split/)
+
+[関連記事](/posts/contribution-margin-breakeven/)
 
 ## 計算例：競合が参入して値下げを迫られたとき
 

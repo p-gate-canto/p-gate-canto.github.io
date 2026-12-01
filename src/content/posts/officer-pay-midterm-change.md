@@ -84,7 +84,9 @@ draft: false
 - 臨時改定なら、役職の変更や入院などの事実がわかる書類
 - 業績悪化改定なら、月次の試算表、資金繰り表、銀行との協議の記録、経営改善計画
 
-役員給与の3つの区分は「[定期同額給与・事前確定届出給与・業績連動給与の違い](/posts/officer-pay-three-types/)」で、役員賞与の届出は「[事前確定届出給与の届出期限](/posts/advance-fixed-salary-notification/)」で扱っています。
+[関連記事](/posts/officer-pay-three-types/)
+
+[関連記事](/posts/advance-fixed-salary-notification/)
 
 ## 実務メモ
 

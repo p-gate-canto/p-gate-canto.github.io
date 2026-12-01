@@ -88,7 +88,9 @@ draft: false
 - 定期購入なら、回数、各回の代金、総額、解約の方法が最終確認画面にあるか
 - メールマガジンを送るなら、受信の同意を取っているか
 
-広告メールの同意のルールは「[営業メールと特定電子メール法](/posts/tokutei-denshi-mail-sales/)」、販路の選び方は「[販路開拓の方法と小規模事業者持続化補助金](/posts/sales-channel-jizokuka-hojokin/)」で扱っています。
+[関連記事](/posts/tokutei-denshi-mail-sales/)
+
+[関連記事](/posts/sales-channel-jizokuka-hojokin/)
 
 ## 実務メモ
 

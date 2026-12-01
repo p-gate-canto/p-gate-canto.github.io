@@ -27,7 +27,11 @@ draft: false
 | Place（流通） | 販路、立地、在庫、配送 | 直販か代理店か、店舗か通販か |
 | Promotion（販促） | 広告、販売促進、営業、広報 | チラシ、展示会、訪問営業、取材の依頼 |
 
-日本語では、流通を販路、販促をプロモーションと呼ぶことも多く、指す範囲は同じです。価格の決め方は「[値上げは利益をどれだけ動かすか](/posts/pricing-power/)」、販路の選び方は「[販路開拓の方法と小規模事業者持続化補助金](/posts/sales-channel-jizokuka-hojokin/)」で扱っています。
+日本語では、流通を販路、販促をプロモーションと呼ぶことも多く、指す範囲は同じです。
+
+[関連記事](/posts/pricing-power/)
+
+[関連記事](/posts/sales-channel-jizokuka-hojokin/)
 
 ## マーケティング・ミックスの由来
 
@@ -72,7 +76,11 @@ draft: false
 | 具体策を組み合わせる | 4P・4C | この記事 |
 | 結果を測る | NPS、LTV | [NPSとは](/posts/net-promoter-score/)、[LTVの計算と使い方](/posts/customer-lifetime-value/) |
 
-販促のうち、広告の表示と景品には法律のルールと上限があります。「[景品表示法の広告ルール](/posts/keihyo-ho-advertising/)」と「[景品・懸賞の上限額](/posts/keihin-gendogaku/)」で扱っています。
+販促のうち、広告の表示と景品には法律のルールと上限があります。
+
+[関連記事](/posts/keihyo-ho-advertising/)
+
+[関連記事](/posts/keihin-gendogaku/)
 
 ## 実務メモ
 

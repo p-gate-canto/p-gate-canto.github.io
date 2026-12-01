@@ -83,7 +83,7 @@ draft: false
 - 言われた内容を、その日のうちに次の行動の形で書き留める
 - 人柄への評価を言われたら、「具体的にはどの場面ですか」と仕事の話に戻す
 
-狭い課題に絞って、すぐに結果を確かめて直す練習は「[意図的練習とは](/posts/deliberate-practice-expertise/)」で扱っています。
+[関連記事](/posts/deliberate-practice-expertise/)
 
 ## 実務メモ
 

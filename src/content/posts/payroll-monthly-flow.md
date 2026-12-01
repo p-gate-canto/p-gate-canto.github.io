@@ -73,7 +73,9 @@ draft: false
 
 出典：所得税法216条、地方税法321条の5の2、健康保険法164条、労働保険の保険料の徴収等に関する法律の規定をもとに作成。期限が土日祝日の場合は翌営業日。
 
-源泉所得税の納期の特例は「[源泉所得税の納期の特例とは](/posts/gensen-noki-tokurei/)」、年末の精算は「[年末調整の変更点（令和8年分）](/posts/year-end-adjustment-2026/)」で扱っています。
+[関連記事](/posts/gensen-noki-tokurei/)
+
+[関連記事](/posts/year-end-adjustment-2026/)
 
 ## よくある誤り
 

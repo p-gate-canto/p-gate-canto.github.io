@@ -81,7 +81,9 @@ draft: false
 | 5,000万円の判定 | 届出を出していても、基準期間の課税売上高が5,000万円を超える課税期間は一般課税 |
 | 届出を出せない期間 | 調整対象固定資産・高額特定資産を一般課税で取得した場合の一定期間（37条3項） |
 
-2割特例・3割特例を使った事業者の届出の期限の特例は「[簡易課税制度選択届出書の提出期限](/posts/simplified-tax-election-deadline/)」、2割特例と3割特例は「[2割特例はいつまで？](/posts/invoice-2wari-3wari-tokurei/)」で扱っています。
+[関連記事](/posts/simplified-tax-election-deadline/)
+
+[関連記事](/posts/invoice-2wari-3wari-tokurei/)
 
 ## 審議中の改正：飲食料品の税率引下げと簡易課税の特例
 

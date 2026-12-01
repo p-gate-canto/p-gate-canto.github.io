@@ -90,7 +90,9 @@ draft: false
 
 資格の勉強でも考え方は同じです。読み返すより、問題を解いて思い出し、間違えたところを確かめる練習のほうが記憶に残ることが、学習の研究で確かめられています。「[効果が高い勉強法は問題演習と分散学習](/posts/effective-study-methods/)」で解説しています。
 
-フィードバックの受け方は「[フィードバックの効果は3回に1回マイナス](/posts/feedback-debrief-science/)」で、練習に集中できる時間のつくり方は「[マルチタスクは効率が悪い](/posts/multitasking-attention-residue/)」で扱っています。
+[関連記事](/posts/feedback-debrief-science/)
+
+[関連記事](/posts/multitasking-attention-residue/)
 
 ## 実務メモ
 

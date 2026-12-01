@@ -1,7 +1,7 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import { AUTHOR_NAME, AUTHOR_BIO, url, midOf, midUrl, pillarOf, pillarUrl, typeOf, typeUrl, tagUrl, fmtDate, isoDate, topicLabel } from '../consts';
-import { relatedPosts, readingMinutes, isStale, phraseHtml, nextInSeries } from '../lib';
+import { relatedPosts, readingMinutes, isStale, phraseHtml, nextInSeries, leadOf, inlineMd } from '../lib';
 import PostList from './PostList.astro';
 import Sidebar from './Sidebar.astro';
 
@@ -17,7 +17,13 @@ const mid = midOf(d.category)!;
 const pil = pillarOf(mid.pillar)!;
 const tLabel = topicLabel(d.category, d.topic);
 const type = typeOf(d.type)!;
-const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const HIDDEN_H = new Set(['結論', 'ひとことで言うと']);
+const toc = headings.filter((h) => (h.depth === 2 || h.depth === 3) && !HIDDEN_H.has(h.text.trim()));
+const lead = leadOf(post.body);
+// タイトルの【補足】は、主題の下に小さく出す（2026/12/01）
+const tm = d.title.match(/^(.*?)【(.+)】\s*$/);
+const tMain = tm ? tm[1] : d.title;
+const tSub = tm ? tm[2] : '';
 const showToc = toc.filter((h) => h.depth === 2).length >= 3;
 const series = preview ? undefined : nextInSeries(post, all);
 const related = preview ? [] : relatedPosts(post, all, 4).filter((p) => p.id !== series?.next.id).slice(0, 3);
@@ -45,8 +51,7 @@ const examName = d.tags.map((t) => EXAM_NAMES[t]).find(Boolean);
       <a href={url('/')}>ホーム</a> › <a href={pillarUrl(pil.key)}>{pil.en}</a> › <a href={midUrl(d.category)}>{mid.label}</a>{d.topic && tLabel && <Fragment> › <a href={midUrl(d.category, d.topic)}>{tLabel}</a></Fragment>}
     </nav>
     <p class="kicker" data-pagefind-ignore><a href={pillarUrl(pil.key)}>{pil.en}</a>{'\u2003'}<a class="kicker-ja" href={midUrl(d.category)}>{mid.label}</a></p>
-    <h1 data-pagefind-ignore set:html={phraseHtml(d.title)} />
-    {d.description && <p class="dek" data-pagefind-ignore>{d.description}</p>}
+    <h1 data-pagefind-ignore><span set:html={phraseHtml(tMain)} />{tSub && <span class="h1-sub" set:html={phraseHtml(tSub)} />}</h1>
     <div class="article-actions" data-pagefind-ignore>
       <div class="meta">
         <time datetime={isoDate(d.pubDate)}>{fmtDate(d.pubDate)}</time>{d.updatedDate && <Fragment>{'\n'}<span>更新 <time datetime={isoDate(d.updatedDate)}>{fmtDate(d.updatedDate)}</time></span></Fragment>}
@@ -55,9 +60,7 @@ const examName = d.tags.map((t) => EXAM_NAMES[t]).find(Boolean);
       </div>
       {!preview && <button type="button" class="shiori-btn" aria-pressed="false"><span class="shiori-icon" aria-hidden="true"></span><span class="shiori-off">しおりをはさむ</span><span class="shiori-on">しおり済み</span></button>}
     </div>
-    {d.tags.length > 0 && (
-      <div class="tags" data-pagefind-ignore>{d.tags.map((t) => <Fragment>{'\n'}{preview ? <span>#{t}</span> : <a href={tagUrl(t)}>#{t}</a>}</Fragment>)}</div>
-    )}
+    {lead.length > 0 ? <div class="lead">{lead.map((p) => <p set:html={inlineMd(p)} />)}</div> : d.description && <p class="dek" data-pagefind-ignore>{d.description}</p>}
     {examName && d.exam.length > 0 && <p class="basedate exam-lead" data-pagefind-ignore>{examName}の{d.exam.map((s) => `「${s}」`).join('')}で問われる内容です。</p>}
     {d.lawBaseDate && <p class="basedate" data-pagefind-ignore>この記事は {fmtDate(d.lawBaseDate)} 時点の法令にもとづいています。</p>}
     {isStale(d.lawBaseDate) && (
@@ -77,6 +80,10 @@ const examName = d.tags.map((t) => EXAM_NAMES[t]).find(Boolean);
   )}
 
   <div class="prose"><Content /></div>
+
+  {d.tags.length > 0 && (
+    <div class="tags tags-end" data-pagefind-ignore><span class="tags-label">タグ</span>{d.tags.map((t) => <Fragment>{'\n'}{preview ? <span>#{t}</span> : <a href={tagUrl(t)}>#{t}</a>}</Fragment>)}</div>
+  )}
 
   {d.updates.length > 0 && (
     <section class="updates callout callout-note" aria-label="更新履歴" data-pagefind-ignore>
