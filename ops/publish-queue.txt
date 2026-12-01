@@ -210,3 +210,15 @@ due-diligence-types
 share-transfer-vs-business-transfer
 holding-company-stock-valuation
 subsidiary-liquidation-merger
+
+# 2026/12/01 ユーザー承認：末尾に追加（診断士 企業経営理論：組織行動の10本）
+hawthorne-experiments
+human-models-theory-x-y
+motivation-content-theories
+motivation-process-theories
+leadership-trait-behavior
+leadership-contingency-transformational
+group-dynamics-groupthink
+organizational-culture-formation
+organizational-commitment-socialization
+organizational-change-learning

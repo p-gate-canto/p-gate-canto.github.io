@@ -166,5 +166,9 @@
   {
     "name": "M&Aと組織再編の税務",
     "posts": ["business-valuation-methods", "due-diligence-types", "share-transfer-vs-business-transfer", "holding-company-stock-valuation", "subsidiary-liquidation-merger"]
+  },
+  {
+    "name": "診断士 企業経営理論：組織行動",
+    "posts": ["hawthorne-experiments", "human-models-theory-x-y", "motivation-content-theories", "motivation-process-theories", "leadership-trait-behavior", "leadership-contingency-transformational", "group-dynamics-groupthink", "organizational-culture-formation", "organizational-commitment-socialization", "organizational-change-learning"]
   }
 ]
