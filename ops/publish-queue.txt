@@ -224,6 +224,7 @@ motivation-theories
 maslow-hierarchy-of-needs
 
 # 2026/12/01 ユーザー承認：末尾に追加（診断士 企業経営理論：モチベーション理論。体系の1本と2本目は組織行動の後ろに詰めた）
+maslow-self-transcendence
 mcgregor-theory-x-y
 herzberg-two-factor-theory
 alderfer-erg-theory
