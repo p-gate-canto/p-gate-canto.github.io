@@ -8,8 +8,8 @@ topic: valuation
 tags:
 - 経営層向け
 - 承継期
-pubDate: 2026-11-30
-draft: true
+pubDate: 2026-12-02
+draft: false
 ---
 ## 結論
 

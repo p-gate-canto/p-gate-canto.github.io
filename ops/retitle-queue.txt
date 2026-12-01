@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-3c-analysis
-contribution-margin-breakeven
-csr-esg-sdgs-csv
-decision-making-simon-ansoff
-domain-diversification
-economics-of-business
-effectuation
-family-business-models
-five-forces
-gensen-choshuhyo-vs-shiharai-chosho
-gensen-noki-tokurei
-gross-operating-ordinary-profit
-kotler-competitive-position
-ma-methods-glossary
-management-purpose-plan
-mission-vision-value
-officer-pay-three-types
-officer-pay-vs-dividend
-organization-theory-history
-porter-generic-strategies
 ppm-sbu
 small-depreciable-assets-40man
 strategy-basics-5p
