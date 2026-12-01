@@ -1,0 +1,45 @@
+---
+// 記事一覧の表示の切り替え：詳しく（日付・分類・説明つき）／タイトルだけ（1記事1行）
+// URL は ?v=titles。選んだ表示はこの端末（window.Shiori）に保存する。JS が動かない環境では出さず、詳しい表示のまま
+---
+<div class="view-switch" data-view hidden>
+  <span class="refine-en">VIEW</span>
+  <button type="button" data-v="full" aria-pressed="true"><span>詳しく</span></button>
+  <button type="button" data-v="titles" aria-pressed="false"><span>タイトルだけ</span></button>
+</div>
+<script is:inline>
+(function () {
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+  function init() {
+    var box = document.querySelector('[data-view]');
+    if (!box) return;
+    var list = box.parentNode.querySelector('.posts');
+    if (!list) return;
+    var btns = Array.prototype.slice.call(box.querySelectorAll('[data-v]'));
+    var S = window.Shiori;
+    function apply(v, save) {
+      list.classList.toggle('is-titles', v === 'titles');
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); });
+      if (!save) return;
+      if (S) S.set('shiori:view', v);
+      try {
+        var u = new URL(location.href);
+        if (v === 'titles') u.searchParams.set('v', 'titles'); else u.searchParams.delete('v');
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    }
+    var v = 'full';
+    try {
+      var sp = new URLSearchParams(location.search);
+      if (sp.has('v')) v = sp.get('v') === 'titles' ? 'titles' : 'full';
+      else if (S && S.get('shiori:view', 'full') === 'titles') v = 'titles';
+    } catch (e) {}
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-v]');
+      if (b) apply(b.dataset.v, true);
+    });
+    box.hidden = false;
+    apply(v, false);
+  }
+})();
+</script>

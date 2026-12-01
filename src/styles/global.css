@@ -73,7 +73,7 @@ a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 /* 見出し・タイトルの文節（phraseHtml・rehype が付ける）。文節の途中では改行しない。区切りの <wbr> でだけ改行する */
 .ph { white-space: nowrap; }
 /* 黄色のマーカー（強調・ホバー）：下線を太くして文字の下に敷く */
-.prose strong, .post-card:hover .post-card-title, .card:hover .card-title, .cat:hover strong, .feature:hover .card-title, .toc-card:hover strong {
+.prose strong, .post-card:hover .post-card-title, .card:hover .card-title, .card:hover .cl-main, .cat:hover strong, .feature:hover .card-title, .toc-card:hover strong {
   text-decoration: underline; text-decoration-color: var(--yellow-soft); text-decoration-thickness: 0.4em;
   text-underline-offset: -0.18em; text-decoration-skip-ink: none;
 }
@@ -170,6 +170,21 @@ a.type-chip:hover { color: var(--ink); border-color: var(--ink); }
 .posts-compact .card { gap: 2px; padding: 12px 0 13px; }
 .posts-compact .card-title { font-size: 14px; font-weight: 600; line-height: 1.65; }
 .posts-compact .meta { font-size: 11px; }
+/* 記事一覧の表示の切り替え（ViewSwitch）：タイトルだけ＝1記事1行。日付・分類・説明を隠す */
+.view-switch { display: flex; justify-content: flex-end; align-items: center; gap: 0 16px; margin: 0 0 6px; font-size: 13.5px; }
+.view-switch[hidden] { display: none; }
+.view-switch .refine-en { margin-right: 2px; }
+.view-switch button { min-height: 44px; padding: 0; border: 0; background: none; font: inherit; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.view-switch button:hover > span, .view-switch button[aria-pressed='true'] > span { background: linear-gradient(transparent 60%, var(--yellow-soft) 60%); }
+.view-switch button[aria-pressed='true'] { font-weight: 700; color: var(--ink); }
+.card-line { display: none; }
+.posts.is-titles .meta, .posts.is-titles .card-desc, .posts.is-titles .card-title { display: none; }
+.posts.is-titles .card { gap: 0; padding: 11px 0 12px; }
+.posts.is-titles .card-line { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 15.5px; line-height: 1.7; color: var(--muted); }
+.cl-main { font-family: var(--serif); font-weight: 600; letter-spacing: 0.02em; color: var(--ink); }
+.cl-sub { margin-left: 0.8em; font-size: 13px; }
+/* スマホは主題だけ（補足は数文字で切れて読めないため） */
+@media (max-width: 860px) { .posts.is-titles .card-line { font-size: 15px; } .cl-sub { display: none; } }
 /* 検索結果：記事の中の該当箇所 */
 .card-hits { list-style: none; margin: -8px 0 18px; padding: 0 0 0 14px; border-left: 2px solid var(--yellow); }
 .card-hits a { display: block; padding: 6px 0; text-decoration: none; }

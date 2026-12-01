@@ -4,6 +4,7 @@ import PageHero from '../../components/PageHero.astro';
 import Base from '../../layouts/Base.astro';
 import PostList from '../../components/PostList.astro';
 import Refine from '../../components/Refine.astro';
+import ViewSwitch from '../../components/ViewSwitch.astro';
 import { getPosts } from '../../lib';
 import { breadcrumbLd } from '../../seo';
 const posts = await getPosts();
@@ -13,7 +14,8 @@ const posts = await getPosts();
   <section class="section">
     <div class="wrap">
       <Refine posts={posts} />
-      <PostList posts={posts} />
+      <ViewSwitch />
+      <PostList posts={posts} lines />
     </div>
   </section>
 </Base>

@@ -4,8 +4,10 @@ import { midOf, typeOf, url, fmtDate, isoDate, topicLabel } from '../consts';
 import { phraseHtml } from '../lib';
 // base：記事ページの置き場所（下書き一覧では /drafts/）。empty：記事がないときの文言
 // compact：サイドバー用の小さい一覧（日付＋タイトルだけ）
-interface Props { posts: CollectionEntry<'posts'>[]; base?: string; empty?: string; compact?: boolean }
-const { posts, base = '/posts/', empty = '記事は準備中です。', compact = false } = Astro.props;
+// lines：「タイトルだけ」の1行表示（ViewSwitch）用に、主題と補足（【】または｜の後ろ）に分けた行も出す
+interface Props { posts: CollectionEntry<'posts'>[]; base?: string; empty?: string; compact?: boolean; lines?: boolean }
+const { posts, base = '/posts/', empty = '記事は準備中です。', compact = false, lines = false } = Astro.props;
+const split = (s: string) => { const m = s.match(/^(.*?)【(.+)】\s*$/) ?? s.match(/^(.*?)｜(.+)$/); return m ? [m[1], m[2]] : [s, '']; };
 ---
 {posts.length === 0 ? (
   <p class="empty">{empty}</p>
@@ -20,6 +22,7 @@ const { posts, base = '/posts/', empty = '記事は準備中です。', compact 
             {!compact && <span class="type-chip">{typeOf(p.data.type)?.label}</span>}
           </span>
           <span class="card-title" set:html={phraseHtml(p.data.title)} />
+          {lines && (() => { const [m, s] = split(p.data.title); return <span class="card-line" data-pagefind-ignore><span class="cl-main">{m}</span>{s && <span class="cl-sub">{s}</span>}</span>; })()}
           {!compact && <span class="card-desc">{p.data.description}</span>}
         </a>
       </li>
