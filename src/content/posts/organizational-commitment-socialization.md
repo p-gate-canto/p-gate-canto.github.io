@@ -88,4 +88,4 @@ draft: true
 - Van Maanen, J. & Schein, E. H., "Toward a Theory of Organizational Socialization", *Research in Organizational Behavior*, Vol. 1（1979年）
 - Wanous, J. P., *Organizational Entry*, Addison-Wesley（1980年）
 - Rousseau, D. M., *Psychological Contracts in Organizations*, Sage（1995年）
-- 関連記事：[組織文化の形成要因・機能・逆機能](/posts/organizational-culture-formation/)、[モチベーションの過程理論](/posts/motivation-process-theories/)
+- 関連記事：[組織文化の形成要因・機能・逆機能](/posts/organizational-culture-formation/)、[モチベーション理論とは](/posts/motivation-theories/)

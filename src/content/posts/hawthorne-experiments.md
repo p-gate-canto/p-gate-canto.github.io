@@ -63,7 +63,7 @@ draft: true
 - 人間関係を重視するあまり、仕事の中身や組織の目的を軽く見ている
 - 経営者に都合のよい形で、従業員の不満を和らげる手段として使われた
 
-仕事そのものによる動機づけを扱っていないという弱点を補ったのが、マズロー、マグレガー、ハーズバーグらの行動科学です（「[モチベーションの内容理論](/posts/motivation-content-theories/)」「[人間観の変遷とX理論・Y理論](/posts/human-models-theory-x-y/)」）。
+仕事そのものによる動機づけを扱っていないという弱点を補ったのが、マズロー、マグレガー、ハーズバーグらの行動科学です（「[モチベーション理論とは](/posts/motivation-theories/)」「[人間観の変遷とは](/posts/human-models-evolution/)」）。
 
 [関連記事](/posts/organization-theory-history/)
 

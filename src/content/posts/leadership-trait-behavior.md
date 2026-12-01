@@ -91,4 +91,4 @@ draft: true
 - Likert, R., *New Patterns of Management*, McGraw-Hill（1961年）
 - 三隅二不二『リーダーシップ行動の科学』有斐閣（1978年）
 - Blake, R. R. & Mouton, J. S., *The Managerial Grid*, Gulf Publishing（1964年）
-- 関連記事：[人間観の変遷とX理論・Y理論](/posts/human-models-theory-x-y/)、[リーダーシップ理論② 状況・変革型](/posts/leadership-contingency-transformational/)
+- 関連記事：[人間観の変遷とは](/posts/human-models-evolution/)、[リーダーシップ理論② 状況・変革型](/posts/leadership-contingency-transformational/)

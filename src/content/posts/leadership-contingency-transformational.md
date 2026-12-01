@@ -40,7 +40,7 @@ draft: true
 
 ## ハウスのパス＝ゴール理論
 
-ハウスは期待理論（「[モチベーションの過程理論](/posts/motivation-process-theories/)」）をもとに、リーダーの役割は、部下が目標（ゴール）に至る道筋（パス）を示し、障害を取り除くことだと考えました。リーダーの行動は次の4つ。
+ハウスは期待理論（「[モチベーション理論とは](/posts/motivation-theories/)」）をもとに、リーダーの役割は、部下が目標（ゴール）に至る道筋（パス）を示し、障害を取り除くことだと考えました。リーダーの行動は次の4つ。
 
 - 指示型：何をどうするかを具体的に示す
 - 支援型：部下の気持ちに配慮し、働きやすい雰囲気をつくる
@@ -98,4 +98,4 @@ draft: true
 - Bass, B. M., *Leadership and Performance Beyond Expectations*, Free Press（1985年）
 - Greenleaf, R. K., *Servant Leadership*, Paulist Press（1977年）
 - Kerr, S. & Jermier, J. M., "Substitutes for Leadership", *Organizational Behavior and Human Performance*, Vol. 22（1978年）
-- 関連記事：[リーダーシップ理論① 特性・行動](/posts/leadership-trait-behavior/)、[人間観の変遷とX理論・Y理論](/posts/human-models-theory-x-y/)
+- 関連記事：[リーダーシップ理論① 特性・行動](/posts/leadership-trait-behavior/)、[人間観の変遷とは](/posts/human-models-evolution/)

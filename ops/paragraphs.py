@@ -19,7 +19,7 @@ for f in files:
     for b in blocks + ['#']:
         b = b.strip()
         if b.startswith('>'): b = re.sub(r'^>\s?', '', b, flags=re.M)
-        skip = (not b) or b[0] in '|#-!<' or re.match(r'^\d+\.', b) or b.startswith(('出典', '> 件名'))
+        skip = (not b) or b[0] in '|#-!<' or re.match(r'^\d+\.', b) or b.startswith(('出典', '> 件名')) or bool(re.match(r'^\[[^\]]*\]\(/posts/[^)]+\)$', b))  # 関連記事のカードは段落に数えない
         t = '' if skip else clean(re.sub(r'^>\s?', '', b, flags=re.M)).replace('\n', '')
         if t and len(t) > 150:
             print(f'長い　{len(t):>3}字  {f.stem}  {t[:40]}…'); found += 1

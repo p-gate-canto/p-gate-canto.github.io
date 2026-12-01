@@ -169,6 +169,10 @@
   },
   {
     "name": "診断士 企業経営理論：組織行動",
-    "posts": ["hawthorne-experiments", "human-models-theory-x-y", "motivation-content-theories", "motivation-process-theories", "leadership-trait-behavior", "leadership-contingency-transformational", "group-dynamics-groupthink", "organizational-culture-formation", "organizational-commitment-socialization", "organizational-change-learning"]
+    "posts": ["hawthorne-experiments", "human-models-evolution", "leadership-trait-behavior", "leadership-contingency-transformational", "group-dynamics-groupthink", "organizational-culture-formation", "organizational-commitment-socialization", "organizational-change-learning"]
+  },
+  {
+    "name": "診断士 企業経営理論：モチベーション理論",
+    "posts": ["motivation-theories", "maslow-hierarchy-of-needs", "mcgregor-theory-x-y", "herzberg-two-factor-theory", "alderfer-erg-theory", "mcclelland-achievement-motivation", "self-determination-theory", "expectancy-theory", "adams-equity-theory", "locke-goal-setting-theory", "cognitive-evaluation-theory"]
   }
 ]

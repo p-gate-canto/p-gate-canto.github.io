@@ -94,6 +94,8 @@ draft: false
 
 [関連記事](/posts/feedback-debrief-science/)
 
+[関連記事](/posts/locke-goal-setting-theory/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】筆者が見てきた中では、売上の目標を追うあまり、値引きが増えていた例があります。売上の数字は作れても、利益は削られていました。
