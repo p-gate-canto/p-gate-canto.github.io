@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-ppm-sbu
-small-depreciable-assets-40man
-strategy-basics-5p
-swot-cross-swot
-vrio-core-competence
-withholding-10-21-vs-20-42
-withholding-20-42-vs-20-315
-accrued-prepaid-expenses
-advance-fixed-salary-notification
-allowance-provisions-basics
-balance-sheet-how-to-read
-blue-return-deduction-2027
-bonus-withholding-calculation
-cash-flow-statement-how-to-read
-company-car-sale-to-officer
-competency-vs-skillset
-depreciable-assets-declaration
-depreciation-basics
-effective-study-methods
-entertainment-expenses-10000yen
 first-mover-advantage
 invoice-2wari-3wari-tokurei
 invoice-transitional-measure-70

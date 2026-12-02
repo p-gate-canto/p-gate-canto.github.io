@@ -9,8 +9,8 @@ tags:
 - 診断士受験生向け
 exam:
 - 企業経営理論
-pubDate: 2026-12-01
-draft: true
+pubDate: 2026-12-03
+draft: false
 ---
 ## 結論
 
