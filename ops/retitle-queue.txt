@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-first-mover-advantage
-invoice-2wari-3wari-tokurei
-invoice-transitional-measure-70
-ir-framework
-loss-carryforward-carryback
-salary-payment-report
-sharoushi-exam-structure
-shindanshi-exam-structure
-simplified-tax-election-deadline
-social-insurance-expansion-part-time
-statutory-reports-summary-2027
-study-time-working-adults
-takeover-defense-glossary
-tax-deadlines-2026-12-to-2027-03
-tax-return-deadline-extension
-valley-of-death
-what-is-competency
-what-is-skillset
-withholding-payment-slip-year-end
-year-end-bonus-deduction
 zeirishi-exam-structure
 70-20-10-model
 adult-learning-theory
