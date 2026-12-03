@@ -1,178 +1,497 @@
 [
   {
     "name": "役員報酬の基本",
-    "posts": ["officer-pay-three-types", "advance-fixed-salary-notification", "officer-pay-midterm-change", "officer-pay-vs-dividend", "withholding-20-42-vs-20-315", "year-end-bonus-deduction", "company-car-sale-to-officer", "officer-retirement-allowance", "retirement-ideco-order", "officer-total-compensation"]
+    "posts": [
+      "officer-pay-three-types",
+      "advance-fixed-salary-notification",
+      "officer-pay-midterm-change",
+      "officer-pay-vs-dividend",
+      "withholding-20-42-vs-20-315",
+      "year-end-bonus-deduction",
+      "company-car-sale-to-officer",
+      "officer-retirement-allowance",
+      "retirement-ideco-order",
+      "officer-total-compensation"
+    ]
   },
   {
     "name": "源泉徴収の実務",
-    "posts": ["withholding-10-21-vs-20-42", "withholding-20-42-vs-20-315", "gensen-noki-tokurei", "year-end-adjustment-2026", "gensen-choshuhyo-vs-shiharai-chosho", "bonus-withholding-calculation"]
+    "posts": [
+      "withholding-10-21-vs-20-42",
+      "withholding-20-42-vs-20-315",
+      "gensen-noki-tokurei",
+      "year-end-adjustment-2026",
+      "gensen-choshuhyo-vs-shiharai-chosho",
+      "bonus-withholding-calculation"
+    ]
   },
   {
     "name": "法人税のしくみ",
-    "posts": ["corporate-taxes-overview", "sonkin-vs-keihi", "kintowari", "entertainment-expenses-10000yen", "small-depreciable-assets-40man", "year-end-bonus-deduction", "loss-carryforward-carryback", "tax-return-deadline-extension", "kessan-mae-setsuzei", "gaikei-hyojun-kazei-expansion"]
+    "posts": [
+      "corporate-taxes-overview",
+      "sonkin-vs-keihi",
+      "kintowari",
+      "entertainment-expenses-10000yen",
+      "small-depreciable-assets-40man",
+      "year-end-bonus-deduction",
+      "loss-carryforward-carryback",
+      "tax-return-deadline-extension",
+      "kessan-mae-setsuzei",
+      "gaikei-hyojun-kazei-expansion"
+    ]
   },
   {
     "name": "会社の数字の読み方",
-    "posts": ["gross-operating-ordinary-profit", "balance-sheet-how-to-read", "cash-flow-statement-how-to-read", "contribution-margin-breakeven"]
+    "posts": [
+      "gross-operating-ordinary-profit",
+      "balance-sheet-how-to-read",
+      "cash-flow-statement-how-to-read",
+      "contribution-margin-breakeven"
+    ]
   },
   {
     "name": "経営計画のつくり方",
-    "posts": ["mission-vision-value", "management-purpose-plan", "swot-cross-swot", "3c-analysis", "effectuation", "lean-startup", "csr-esg-sdgs-csv"]
+    "posts": [
+      "mission-vision-value",
+      "management-purpose-plan",
+      "swot-cross-swot",
+      "3c-analysis",
+      "effectuation",
+      "lean-startup",
+      "csr-esg-sdgs-csv"
+    ]
   },
   {
     "name": "事業承継とM&A",
-    "posts": ["business-succession-five-steps", "jishakabu-hyoka", "family-business-models", "sme-ma-guideline", "ma-methods-glossary"]
+    "posts": [
+      "business-succession-five-steps",
+      "jishakabu-hyoka",
+      "family-business-models",
+      "sme-ma-guideline",
+      "ma-methods-glossary"
+    ]
   },
   {
     "name": "人事・労務の基本",
-    "posts": ["work-rules-obligation", "saburoku-kyotei-overtime-limit", "social-insurance-expansion-part-time", "turnover-rate-and-reasons", "payroll-monthly-flow", "income-walls-2026", "wage-increase-funding"]
+    "posts": [
+      "work-rules-obligation",
+      "saburoku-kyotei-overtime-limit",
+      "social-insurance-expansion-part-time",
+      "turnover-rate-and-reasons",
+      "payroll-monthly-flow",
+      "income-walls-2026",
+      "wage-increase-funding"
+    ]
   },
   {
     "name": "評価と育成の基本",
-    "posts": ["what-is-skillset", "what-is-competency", "competency-vs-skillset"]
+    "posts": [
+      "what-is-skillset",
+      "what-is-competency",
+      "competency-vs-skillset"
+    ]
   },
   {
     "name": "資金繰りと財務の基本",
-    "posts": ["cash-flow-forecast", "financial-health-three-indicators", "guaranteed-loan-vs-proper-loan", "subsidy-vs-grant", "interim-tax-payments", "capital-reduction-merits-procedure", "capex-tax-npv"]
+    "posts": [
+      "cash-flow-forecast",
+      "financial-health-three-indicators",
+      "guaranteed-loan-vs-proper-loan",
+      "subsidy-vs-grant",
+      "interim-tax-payments",
+      "capital-reduction-merits-procedure",
+      "capex-tax-npv"
+    ]
   },
   {
     "name": "DXと経理のデジタル化",
-    "posts": ["dx-vs-digitalization", "electronic-transaction-data-storage", "ai-task-selection", "sme-security-basics"]
+    "posts": [
+      "dx-vs-digitalization",
+      "electronic-transaction-data-storage",
+      "ai-task-selection",
+      "sme-security-basics"
+    ]
   },
   {
     "name": "営業の仕組みづくり",
-    "posts": ["sales-pipeline-management", "selling-time-ratio", "inside-sales-division", "spin-selling", "crm-adoption", "customer-lifetime-value", "credit-management-receivables", "freelance-act-sales-outsourcing"]
+    "posts": [
+      "sales-pipeline-management",
+      "selling-time-ratio",
+      "inside-sales-division",
+      "spin-selling",
+      "crm-adoption",
+      "customer-lifetime-value",
+      "credit-management-receivables",
+      "freelance-act-sales-outsourcing"
+    ]
   },
   {
     "name": "売れる理由と値決め",
-    "posts": ["brand-basics", "pricing-power"]
+    "posts": [
+      "brand-basics",
+      "pricing-power"
+    ]
   },
   {
     "name": "強い組織をつくる",
-    "posts": ["mckinsey-7s", "psychological-safety", "okr-vs-kpi"]
+    "posts": [
+      "mckinsey-7s",
+      "psychological-safety",
+      "okr-vs-kpi"
+    ]
   },
   {
     "name": "経営に使える会計",
-    "posts": ["sme-accounting-guideline", "monthly-closing-speed"]
+    "posts": [
+      "sme-accounting-guideline",
+      "monthly-closing-speed"
+    ]
   },
   {
     "name": "セールスミックス",
-    "posts": ["sales-mix-cvp", "optimal-sales-mix-single-constraint", "optimal-sales-mix-linear-programming", "sales-mix-variance", "market-share-variance"]
+    "posts": [
+      "sales-mix-cvp",
+      "optimal-sales-mix-single-constraint",
+      "optimal-sales-mix-linear-programming",
+      "sales-mix-variance",
+      "market-share-variance"
+    ]
   },
   {
     "name": "セグメント別損益と業績評価",
-    "posts": ["responsibility-accounting", "segment-pl-methods", "division-vs-manager-evaluation", "head-office-cost-allocation", "roi-residual-income-eva", "transfer-pricing"]
+    "posts": [
+      "responsibility-accounting",
+      "segment-pl-methods",
+      "division-vs-manager-evaluation",
+      "head-office-cost-allocation",
+      "roi-residual-income-eva",
+      "transfer-pricing"
+    ]
   },
   {
     "name": "戦略管理会計",
-    "posts": ["strategic-management-accounting", "segment-profit-analysis", "activity-based-costing", "differential-cost-analysis", "balanced-scorecard"]
+    "posts": [
+      "strategic-management-accounting",
+      "segment-profit-analysis",
+      "activity-based-costing",
+      "differential-cost-analysis",
+      "balanced-scorecard"
+    ]
   },
   {
     "name": "経営分析（財務分析）",
-    "posts": ["financial-analysis-five-views", "roa-roe-dupont", "operating-leverage", "working-capital-ccc", "labor-share", "local-benchmark"]
+    "posts": [
+      "financial-analysis-five-views",
+      "roa-roe-dupont",
+      "operating-leverage",
+      "working-capital-ccc",
+      "labor-share",
+      "local-benchmark"
+    ]
   },
   {
     "name": "MAS監査と経営計画",
-    "posts": ["mas-kansa", "fixed-variable-cost-split", "management-plan-numbers", "budget-variance-analysis", "keiei-kaizen-405-valueup"]
+    "posts": [
+      "mas-kansa",
+      "fixed-variable-cost-split",
+      "management-plan-numbers",
+      "budget-variance-analysis",
+      "keiei-kaizen-405-valueup"
+    ]
   },
   {
     "name": "現場の生産性を上げる",
-    "posts": ["labor-productivity", "seven-wastes-office-work", "business-flow-chart", "inventory-turnover-days"]
+    "posts": [
+      "labor-productivity",
+      "seven-wastes-office-work",
+      "business-flow-chart",
+      "inventory-turnover-days"
+    ]
   },
   {
     "name": "診断士 企業経営理論：経営戦略",
-    "posts": ["corporate-vs-competitive-strategy", "strategy-basics-5p", "domain-diversification", "ppm-sbu", "economics-of-business", "five-forces", "porter-generic-strategies", "kotler-competitive-position", "vrio-core-competence", "first-mover-advantage", "ir-framework", "takeover-defense-glossary"]
+    "posts": [
+      "corporate-vs-competitive-strategy",
+      "strategy-basics-5p",
+      "domain-diversification",
+      "ppm-sbu",
+      "economics-of-business",
+      "five-forces",
+      "porter-generic-strategies",
+      "kotler-competitive-position",
+      "vrio-core-competence",
+      "first-mover-advantage",
+      "ir-framework",
+      "takeover-defense-glossary"
+    ]
   },
   {
     "name": "診断士 企業経営理論：技術経営と組織",
-    "posts": ["innovation-types-au-model", "valley-of-death", "decision-making-simon-ansoff", "organization-theory-history"]
+    "posts": [
+      "innovation-types-au-model",
+      "valley-of-death",
+      "decision-making-simon-ansoff",
+      "organization-theory-history"
+    ]
   },
   {
     "name": "年末から1月の手続き",
-    "posts": ["tax-deadlines-2026-12-to-2027-03", "withholding-payment-slip-year-end", "statutory-reports-summary-2027", "salary-payment-report", "depreciable-assets-declaration"]
+    "posts": [
+      "tax-deadlines-2026-12-to-2027-03",
+      "withholding-payment-slip-year-end",
+      "statutory-reports-summary-2027",
+      "salary-payment-report",
+      "depreciable-assets-declaration"
+    ]
   },
   {
     "name": "個人事業主の申告とインボイス",
-    "posts": ["blue-return-deduction-2027", "invoice-2wari-3wari-tokurei", "simplified-tax-election-deadline", "invoice-transitional-measure-70", "incorporation-criteria"]
+    "posts": [
+      "blue-return-deduction-2027",
+      "invoice-2wari-3wari-tokurei",
+      "simplified-tax-election-deadline",
+      "invoice-transitional-measure-70",
+      "incorporation-criteria"
+    ]
   },
   {
     "name": "決算の基本",
-    "posts": ["depreciation-basics", "accrued-prepaid-expenses", "allowance-provisions-basics"]
+    "posts": [
+      "depreciation-basics",
+      "accrued-prepaid-expenses",
+      "allowance-provisions-basics"
+    ]
   },
   {
     "name": "働きながら資格を取る",
-    "posts": ["study-time-working-adults", "effective-study-methods", "sleep-performance-principles"]
+    "posts": [
+      "study-time-working-adults",
+      "effective-study-methods",
+      "sleep-performance-principles"
+    ]
   },
   {
     "name": "士業の試験の仕組み",
-    "posts": ["zeirishi-exam-structure", "zeirishi-exam-subject-choice", "sharoushi-exam-structure", "shindanshi-exam-structure"]
+    "posts": [
+      "zeirishi-exam-structure",
+      "zeirishi-exam-subject-choice",
+      "sharoushi-exam-structure",
+      "shindanshi-exam-structure"
+    ]
   },
   {
     "name": "税理士試験 財務諸表論",
-    "posts": ["revenue-recognition-5-steps"]
+    "posts": [
+      "revenue-recognition-5-steps"
+    ]
   },
   {
     "name": "税理士試験 消費税法",
-    "posts": ["shohizei-kazei-taisho", "shohizei-hikazei", "shohizei-yushutsu-menzei", "shohizei-nozei-gimu", "shohizei-menzei-tokurei", "shohizei-kazei-uriage-wariai", "shohizei-kobetsu-ikkatsu", "shohizei-chosei-kotei-shisan", "shohizei-kani-kazei", "shohizei-shiire-zeigaku-kojo-yoken"]
+    "posts": [
+      "shohizei-kazei-taisho",
+      "shohizei-hikazei",
+      "shohizei-yushutsu-menzei",
+      "shohizei-nozei-gimu",
+      "shohizei-menzei-tokurei",
+      "shohizei-kazei-uriage-wariai",
+      "shohizei-kobetsu-ikkatsu",
+      "shohizei-chosei-kotei-shisan",
+      "shohizei-kani-kazei",
+      "shohizei-shiire-zeigaku-kojo-yoken"
+    ]
+  },
+  {
+    "name": "税理士試験 法人税法",
+    "posts": [
+      "dividend-received-deduction",
+      "donation-deduction-limit",
+      "depreciation-declining-balance"
+    ]
+  },
+  {
+    "name": "税理士試験 所得税法と相続税法",
+    "posts": [
+      "income-tax-loss-offset-order",
+      "inheritance-tax-total-calculation"
+    ]
   },
   {
     "name": "社労士試験 労働基準法",
-    "posts": ["annual-paid-leave-rules"]
+    "posts": [
+      "annual-paid-leave-rules",
+      "flexible-working-hours-comparison"
+    ]
+  },
+  {
+    "name": "社労士試験 保険科目",
+    "posts": [
+      "rosai-insurance-benefits",
+      "koyo-hoken-basic-allowance",
+      "sickness-maternity-allowance",
+      "old-age-basic-pension-amount"
+    ]
   },
   {
     "name": "診断士 財務・会計",
-    "posts": ["npv-irr-investment"]
+    "posts": [
+      "npv-irr-investment",
+      "wacc-capm"
+    ]
+  },
+  {
+    "name": "診断士 1次試験の頻出論点",
+    "posts": [
+      "reorder-point-periodic-ordering",
+      "surplus-analysis-deadweight-loss",
+      "industrial-property-rights-comparison",
+      "sme-definition-basic-act"
+    ]
   },
   {
     "name": "個人の確定申告",
-    "posts": ["kakutei-shinkoku-who-needs-2027", "side-job-tax-return", "iryohi-vs-self-medication", "furusato-nozei-one-stop-vs-kakutei", "housing-loan-deduction-2026", "kakutei-shinkoku-payment-2027"]
+    "posts": [
+      "kakutei-shinkoku-who-needs-2027",
+      "side-job-tax-return",
+      "iryohi-vs-self-medication",
+      "furusato-nozei-one-stop-vs-kakutei",
+      "housing-loan-deduction-2026",
+      "kakutei-shinkoku-payment-2027"
+    ]
   },
   {
     "name": "売り方の基本",
-    "posts": ["stp-analysis", "marketing-mix-4p-4c", "net-promoter-score", "sales-channel-jizokuka-hojokin", "toriteki-ho-price-negotiation"]
+    "posts": [
+      "stp-analysis",
+      "marketing-mix-4p-4c",
+      "net-promoter-score",
+      "sales-channel-jizokuka-hojokin",
+      "toriteki-ho-price-negotiation"
+    ]
   },
   {
     "name": "広告と販売のルール",
-    "posts": ["keihyo-ho-advertising", "keihin-gendogaku", "ec-tokushoho-display", "homon-denwa-tokushoho", "tokutei-denshi-mail-sales"]
+    "posts": [
+      "keihyo-ho-advertising",
+      "keihin-gendogaku",
+      "ec-tokushoho-display",
+      "homon-denwa-tokushoho",
+      "tokutei-denshi-mail-sales"
+    ]
   },
   {
     "name": "ハイパフォーマーの科学",
-    "posts": ["high-performer-science", "job-performance-predictors", "conscientiousness-work-performance", "deliberate-practice-expertise", "goal-setting-theory", "habit-formation-systems", "multitasking-attention-residue", "feedback-debrief-science", "recovery-from-work-science", "high-performer-teamwork"]
+    "posts": [
+      "high-performer-science",
+      "job-performance-predictors",
+      "conscientiousness-work-performance",
+      "deliberate-practice-expertise",
+      "goal-setting-theory",
+      "habit-formation-systems",
+      "multitasking-attention-residue",
+      "feedback-debrief-science",
+      "recovery-from-work-science",
+      "high-performer-teamwork"
+    ]
   },
   {
     "name": "相続・贈与の基本",
-    "posts": ["sozokuzei-kiso-kojo", "rekinen-zoyo-vs-seisan-kazei", "zoyozei-shinkoku-2027"]
+    "posts": [
+      "sozokuzei-kiso-kojo",
+      "rekinen-zoyo-vs-seisan-kazei",
+      "zoyozei-shinkoku-2027"
+    ]
   },
   {
     "name": "税務調査の基本",
-    "posts": ["zeimu-chosa-nagare", "zeimu-chosa-shiteki"]
+    "posts": [
+      "zeimu-chosa-nagare",
+      "zeimu-chosa-shiteki"
+    ]
   },
   {
     "name": "大人の学び直し",
-    "posts": ["relearning-statistics-japan", "adult-learning-theory", "70-20-10-model", "training-transfer", "learning-styles-myth", "education-training-benefit", "university-relearning", "digital-skill-standard"]
+    "posts": [
+      "relearning-statistics-japan",
+      "adult-learning-theory",
+      "70-20-10-model",
+      "training-transfer",
+      "learning-styles-myth",
+      "education-training-benefit",
+      "university-relearning",
+      "digital-skill-standard"
+    ]
   },
   {
     "name": "読書とインプット",
-    "posts": ["reading-survey-japan", "how-to-read-a-book", "speed-reading-science", "paper-vs-screen-reading", "audiobook-comprehension", "handwritten-vs-typed-notes", "primary-sources-research"]
+    "posts": [
+      "reading-survey-japan",
+      "how-to-read-a-book",
+      "speed-reading-science",
+      "paper-vs-screen-reading",
+      "audiobook-comprehension",
+      "handwritten-vs-typed-notes",
+      "primary-sources-research"
+    ]
   },
   {
     "name": "AI時代の学び方",
-    "posts": ["genai-learning-guardrails", "ai-tutor-learning", "genai-research-caution", "online-course-completion", "video-playback-speed"]
+    "posts": [
+      "genai-learning-guardrails",
+      "ai-tutor-learning",
+      "genai-research-caution",
+      "online-course-completion",
+      "video-playback-speed"
+    ]
   },
   {
     "name": "会計と税務のずれ",
-    "posts": ["beppyo4-beppyo5-how-to-read", "tax-effect-accounting", "revenue-recognition-tax-22-2", "cost-accounting-inventory-tax", "new-lease-accounting-tax"]
+    "posts": [
+      "beppyo4-beppyo5-how-to-read",
+      "tax-effect-accounting",
+      "revenue-recognition-tax-22-2",
+      "cost-accounting-inventory-tax",
+      "new-lease-accounting-tax"
+    ]
   },
   {
     "name": "M&Aと組織再編の税務",
-    "posts": ["business-valuation-methods", "due-diligence-types", "share-transfer-vs-business-transfer", "holding-company-stock-valuation", "treasury-stock-deemed-dividend", "subsidiary-liquidation-merger"]
+    "posts": [
+      "business-valuation-methods",
+      "due-diligence-types",
+      "share-transfer-vs-business-transfer",
+      "holding-company-stock-valuation",
+      "treasury-stock-deemed-dividend",
+      "subsidiary-liquidation-merger"
+    ]
   },
   {
     "name": "診断士 企業経営理論：組織行動",
-    "posts": ["hawthorne-experiments", "human-models-evolution", "leadership-trait-behavior", "leadership-contingency-transformational", "group-dynamics-groupthink", "organizational-culture-formation", "organizational-commitment-socialization", "organizational-change-learning"]
+    "posts": [
+      "hawthorne-experiments",
+      "human-models-evolution",
+      "leadership-trait-behavior",
+      "leadership-contingency-transformational",
+      "group-dynamics-groupthink",
+      "organizational-culture-formation",
+      "organizational-commitment-socialization",
+      "organizational-change-learning"
+    ]
   },
   {
     "name": "診断士 企業経営理論：モチベーション理論",
-    "posts": ["motivation-theories", "maslow-hierarchy-of-needs", "maslow-self-transcendence", "mcgregor-theory-x-y", "herzberg-two-factor-theory", "alderfer-erg-theory", "mcclelland-achievement-motivation", "self-determination-theory", "expectancy-theory", "adams-equity-theory", "locke-goal-setting-theory", "cognitive-evaluation-theory"]
+    "posts": [
+      "motivation-theories",
+      "maslow-hierarchy-of-needs",
+      "maslow-self-transcendence",
+      "mcgregor-theory-x-y",
+      "herzberg-two-factor-theory",
+      "alderfer-erg-theory",
+      "mcclelland-achievement-motivation",
+      "self-determination-theory",
+      "expectancy-theory",
+      "adams-equity-theory",
+      "locke-goal-setting-theory",
+      "cognitive-evaluation-theory"
+    ]
   }
 ]

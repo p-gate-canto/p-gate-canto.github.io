@@ -234,3 +234,20 @@ expectancy-theory
 adams-equity-theory
 locke-goal-setting-theory
 cognitive-evaluation-theory
+# 2026/12/03 追加（ユーザー承認）：自己株式の取得とみなし配当、受験生向け15本（税理士5・社労士5・診断士5）
+treasury-stock-deemed-dividend
+dividend-received-deduction
+donation-deduction-limit
+depreciation-declining-balance
+income-tax-loss-offset-order
+inheritance-tax-total-calculation
+flexible-working-hours-comparison
+rosai-insurance-benefits
+koyo-hoken-basic-allowance
+sickness-maternity-allowance
+old-age-basic-pension-amount
+wacc-capm
+reorder-point-periodic-ordering
+surplus-analysis-deadweight-loss
+industrial-property-rights-comparison
+sme-definition-basic-act
