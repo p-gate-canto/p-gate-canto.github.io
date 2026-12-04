@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-zeirishi-exam-structure
-70-20-10-model
-adult-learning-theory
-ai-tutor-learning
-audiobook-comprehension
-conscientiousness-work-performance
-deliberate-practice-expertise
-digital-skill-standard
-education-training-benefit
-feedback-debrief-science
-genai-learning-guardrails
-genai-research-caution
-goal-setting-theory
-habit-formation-systems
-handwritten-vs-typed-notes
-high-performer-science
-high-performer-teamwork
-how-to-read-a-book
-job-performance-predictors
-learning-styles-myth
 multitasking-attention-residue
 online-course-completion
 paper-vs-screen-reading
