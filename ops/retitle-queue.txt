@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-multitasking-attention-residue
-online-course-completion
-paper-vs-screen-reading
-primary-sources-research
-reading-survey-japan
-recovery-from-work-science
-relearning-statistics-japan
-sleep-performance-principles
-speed-reading-science
-training-transfer
-university-relearning
-video-playback-speed
-brand-basics
-credit-management-receivables
-crm-adoption
-customer-lifetime-value
-ec-tokushoho-display
-freelance-act-sales-outsourcing
-furusato-nozei-one-stop-vs-kakutei
-homon-denwa-tokushoho
 housing-loan-deduction-2026
 inside-sales-division
 iryohi-vs-self-medication
