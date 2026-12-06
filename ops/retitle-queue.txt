@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-housing-loan-deduction-2026
-inside-sales-division
-iryohi-vs-self-medication
-kakutei-shinkoku-payment-2027
-kakutei-shinkoku-who-needs-2027
-keihin-gendogaku
-keihyo-ho-advertising
-marketing-mix-4p-4c
-net-promoter-score
-pricing-power
-sales-channel-jizokuka-hojokin
-sales-pipeline-management
-selling-time-ratio
-side-job-tax-return
-spin-selling
-stp-analysis
-tokutei-denshi-mail-sales
-toriteki-ho-price-negotiation
-year-end-adjustment-2026
-cash-flow-forecast
 dx-vs-digitalization
 electronic-transaction-data-storage
 financial-health-three-indicators
