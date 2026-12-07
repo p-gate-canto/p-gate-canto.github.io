@@ -1,25 +1,5 @@
 # 公開済み記事のタイトル・説明文・見出しの見直し（2026/12/01 ユーザー承認：1日20本ずつ、古い記事から）
 # 直したら行を消す。CLAUDE.md「公開済み記事のタイトル・見出しの見直し」に従う
-dx-vs-digitalization
-electronic-transaction-data-storage
-financial-health-three-indicators
-guaranteed-loan-vs-proper-loan
-inventory-turnover-days
-saburoku-kyotei-overtime-limit
-subsidy-vs-grant
-turnover-rate-and-reasons
-work-rules-obligation
-ai-task-selection
-business-flow-chart
-business-succession-five-steps
-labor-productivity
-monthly-closing-speed
-psychological-safety
-seven-wastes-office-work
-sme-accounting-guideline
-sme-ma-guideline
-sme-security-basics
-kessan-mae-setsuzei
 lean-startup
 mckinsey-7s
 officer-pay-midterm-change
