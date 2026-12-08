@@ -2,7 +2,7 @@
 title: 産休・育休中の社会保険料免除【14日以上と賞与の扱い】
 slug: maternity-childcare-premium-exemption
 description: 産休・育休中の社会保険料は、会社が申出書を出すと、会社負担分と本人負担分の両方が免除されます。育休は、開始月から終了日の翌日が属する月の前月までに加え、同じ月の中で14日以上休んだ月も免除です。賞与の保険料は休業が1か月を超える場合に限られること、免除期間が年金額では納付済みとして扱われること、申出の期限まで確かめています。
-type: howto
+type: explainer
 category: hr
 topic: social-insurance
 tags:

@@ -2,7 +2,7 @@
 title: 従業員が退職したときの手続き【社会保険・雇用保険・住民税】
 slug: employee-resignation-procedures
 description: 従業員が退職したときの手続きは、健康保険・厚生年金保険の資格喪失届（資格喪失日から5日以内）、雇用保険の資格喪失届と離職証明書（10日以内）、住民税の異動届出書（翌月10日まで）、源泉徴収票の交付（1か月以内）の4つです。月末退職と月末前の退職で最後の社会保険料が1か月分変わる理由、住民税の一括徴収が義務になる1月から4月の退職、年末調整をする退職者の範囲まで確かめています。
-type: howto
+type: explainer
 category: hr
 topic: social-insurance
 tags:

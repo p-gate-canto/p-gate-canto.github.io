@@ -2,7 +2,7 @@
 title: 月額変更届（随時改定）の要件【2等級以上と3か月】
 slug: monthly-wage-change-notice
 description: 月額変更届（随時改定）は、昇給や降給で固定的賃金が変わり、その後3か月の報酬の平均で標準報酬月額に2等級以上の差が出て、3か月とも支払基礎日数が17日以上あるときに出します。4か月目から保険料が変わること、残業代だけが増えた場合や固定的賃金と逆向きに動いた場合に届出が要らない理由、計算例と、定時決定との関係まで確かめています。
-type: howto
+type: explainer
 category: hr
 topic: social-insurance
 tags:

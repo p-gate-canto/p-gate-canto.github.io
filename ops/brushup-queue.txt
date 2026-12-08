@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-optimal-sales-mix-linear-programming
-optimal-sales-mix-single-constraint
-financial-analysis-five-views
-labor-share
-management-plan-numbers
-mas-kansa
-roa-roe-dupont
-segment-profit-analysis
-strategic-management-accounting
-budget-variance-analysis
-fixed-variable-cost-split
-local-benchmark
-market-share-variance
-sales-mix-cvp
-division-vs-manager-evaluation
-head-office-cost-allocation
-responsibility-accounting
-differential-cost-analysis
-working-capital-ccc
-sales-mix-variance
 shohizei-chosei-kotei-shisan
 shohizei-kazei-taisho
 shohizei-kobetsu-ikkatsu
