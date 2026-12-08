@@ -81,6 +81,10 @@ draft: false
 
 > ポイント：地域や業種を絞れば、中小企業でも「この領域ではリーダー」という立ち位置をつくれます。リーダーになったら、周辺需要の拡大（例：断熱改修の補助金を地域に広く周知する）や非価格対応（値引き競争に乗らない）など、リーダーの定石が使えるようになります。
 
+[関連記事](/posts/vrio-core-competence/)
+
+[関連記事](/posts/porter-generic-strategies/)
+
 ## 試験対策のポイント
 
 いちばんの頻出は、4つの地位と経営資源の量と質の組み合わせです。チャレンジャーは量が多く質が低い、ニッチャーは量が少なく質が高い。この2つの取り違えがよく出ます。
@@ -103,4 +107,4 @@ draft: false
 
 ## 参考資料
 
-- [野村総合研究所「用語解説：コトラーの競争地位戦略」](https://www.nri.com/jp/knowledge/glossary/kotlers_compe.html)
+- Philip Kotler, Kevin Lane Keller, *Marketing Management*, 15th ed., Pearson（2016年）

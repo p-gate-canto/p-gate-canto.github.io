@@ -75,4 +75,3 @@ draft: false
 ## 参考資料
 
 - 企業会計審議会「原価計算基準」（1962年）
-- [限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)

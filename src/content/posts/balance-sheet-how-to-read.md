@@ -93,7 +93,9 @@ draft: false
 
 1年間の利益（当期純利益）は、配当などに回さなければ、貸借対照表の利益剰余金に積み上がります。損益計算書の結果が、貸借対照表の純資産を増やしたり減らしたりする関係です。
 
-損益計算書の5つの利益の違いは「[粗利・営業利益・経常利益の違い](/posts/gross-operating-ordinary-profit/)」で、利益と現金のずれは「[キャッシュフロー計算書の読み方](/posts/cash-flow-statement-how-to-read/)」で解説しています。
+[関連記事](/posts/gross-operating-ordinary-profit/)
+
+[関連記事](/posts/cash-flow-statement-how-to-read/)
 
 ## 実務メモ
 

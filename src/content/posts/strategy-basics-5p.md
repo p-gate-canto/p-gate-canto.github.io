@@ -70,7 +70,7 @@ draft: false
 | 事業戦略（競争戦略） | その事業でどう勝つか | ファイブフォース、3つの基本戦略、競争地位 | 事業責任者 |
 | 機能別戦略 | 各部門がどう支えるか | マーケティング、人事、財務、生産 | 部門長 |
 
-全社戦略と事業戦略の見分け方は、「[企業戦略と競争戦略の違い](/posts/corporate-vs-competitive-strategy/)」で詳しく整理しています。
+[関連記事](/posts/corporate-vs-competitive-strategy/)
 
 ## 実務でどう使う？
 

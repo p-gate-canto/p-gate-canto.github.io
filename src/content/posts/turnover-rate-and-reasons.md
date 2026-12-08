@@ -63,6 +63,10 @@ draft: false
 - **仕事の意味と見通しを伝える**：会社の方針、本人の役割が誰の役に立っているか、どう成長できるかを言葉にして伝えます
 - **評価と給与の決め方を見せる**：上げられる額に限りがあっても、何をすれば上がるのかが分かれば、不満は減ります
 
+[関連記事](/posts/organizational-commitment-socialization/)
+
+[関連記事](/posts/psychological-safety/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】統計の上位は給料・人間関係・労働時間ですが、筆者が中小企業の現場でいちばんよく聞く辞める理由は評価や将来が見えないです。評価の基準と、この会社で数年後にどうなれるかを言葉にして伝えることが、引き留めの第一歩になります。
@@ -75,4 +79,3 @@ draft: false
 
 - [厚生労働省「令和7（2025）年雇用動向調査結果の概況」（2026年8月31日公表）](https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/26-2/dl/gaikyou.pdf)
 - [ADP Research「People at Work 2025: A Global Workforce View」](https://www.adpresearch.com/wp-content/uploads/2025/03/PAW2025-Final.pdf)
-- [ADP Research の2025年調査の紹介記事（Benefits and Pensions Monitor）](https://www.benefitsandpensionsmonitor.com/benefits/hr/only-one-in-five-workers-feel-their-job-is-safe-survey/393297)

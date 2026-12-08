@@ -91,7 +91,9 @@ draft: false
 
 この案の前提は、5年間、車を会社の業務に使っていることです。役員が実質的に私用で使っているなら、売却の前の段階で、使わせていた分が役員への経済的利益（用役の提供）として問題になりえます。運転日報などで、業務に使っていた記録を残しておくことが前提です。
 
-役員報酬の決め方は「[役員報酬の3つの形](/posts/officer-pay-three-types/)」で、源泉徴収の率の違いは「[賞与の源泉徴収税額の計算](/posts/bonus-withholding-calculation/)」で解説しています。
+[関連記事](/posts/officer-pay-three-types/)
+
+[関連記事](/posts/bonus-withholding-calculation/)
 
 ## 実務メモ
 

@@ -33,7 +33,9 @@ draft: false
 | 〃 | 〃 | 労働分配率 | 人件費 ÷ 付加価値額 |
 | 成長性 | 伸びているか | 売上高増加率 | 当期売上高 ÷ 前期売上高 － 1 |
 
-安全性は「[財務体質を測る3つの指標](/posts/financial-health-three-indicators/)」、ROAとROEは「[ROAとROEの分解](/posts/roa-roe-dupont/)」、効率性は「[運転資本とCCC](/posts/working-capital-ccc/)」、生産性は「[労働生産性の計算と上げ方](/posts/labor-productivity/)」と「[労働分配率の計算と見方](/posts/labor-share/)」で詳しく扱っています。
+計算の手順まで確かめるなら、安全性は「[財務体質を測る3つの指標](/posts/financial-health-three-indicators/)」、ROAとROEは「[ROAとROEの分解](/posts/roa-roe-dupont/)」、効率性は「[運転資本とCCC](/posts/working-capital-ccc/)」、生産性は「[労働生産性の計算と上げ方](/posts/labor-productivity/)」と「[労働分配率の計算と見方](/posts/labor-share/)」が手がかりになります。
+
+[関連記事](/posts/gross-operating-ordinary-profit/)
 
 ## 計算例
 

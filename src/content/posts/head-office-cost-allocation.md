@@ -68,6 +68,10 @@ draft: false
 
 [関連記事](/posts/division-vs-manager-evaluation/)
 
+[関連記事](/posts/segment-pl-methods/)
+
+[関連記事](/posts/segment-profit-analysis/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -79,5 +83,3 @@ draft: false
 ## 参考資料
 
 - 企業会計審議会「原価計算基準」（1962年）
-- [セグメント別損益計算の2つの方法](/posts/segment-pl-methods/)
-- [部門別採算の出し方](/posts/segment-profit-analysis/)

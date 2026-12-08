@@ -80,6 +80,10 @@ draft: false
 
 この記事の段階利益は、直接原価計算（変動費だけを製品原価とする方法）の損益計算書が土台です。直接原価計算は、1936年にジョナサン・ハリスが論文「What Did We Earn Last Month?」で紹介したのが始まりとされています。
 
+[関連記事](/posts/segment-profit-analysis/)
+
+[関連記事](/posts/responsibility-accounting/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -92,5 +96,3 @@ draft: false
 
 - 企業会計審議会「原価計算基準」（1962年）
 - Jonathan N. Harris, "What Did We Earn Last Month?", N.A.C.A. Bulletin, 1936
-- [部門別採算の出し方](/posts/segment-profit-analysis/)
-- [責任会計とは](/posts/responsibility-accounting/)

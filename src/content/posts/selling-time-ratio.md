@@ -49,6 +49,8 @@ CRMの世界最大手セールスフォースは、営業職への大規模な�
 
 大事なのは、空いた時間の使い道を先に決めておくことです。決めておかないと、別の社内作業に吸い込まれます。
 
+[関連記事](/posts/sales-pipeline-management/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先の営業が売ること以外で一番時間を取られているのは、見積と資料づくりです。減らす順番の2つ目にある、提案書と見積書のひな形づくりが最初の一手になります。
@@ -62,4 +64,3 @@ CRMの世界最大手セールスフォースは、営業職への大規模な�
 - [Salesforce「State of Sales」最新版の発表（2026年2月3日、英語）](https://salesforce.com/news/stories/state-of-sales-report-announcement-2026)
 - [Salesforce「State of Sales」第5版の要点（英語）](https://www.salesforce.com/ap/blog/?p=1633)
 - [Salesforce「New Research Reveals Sales Reps Need a Productivity Overhaul」（英語）](https://www.salesforce.com/news/stories/sales-research-2023/)
-- [営業のパイプライン管理とは](/posts/sales-pipeline-management/)

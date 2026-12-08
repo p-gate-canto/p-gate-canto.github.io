@@ -54,6 +54,8 @@ draft: false
 - 出力は必ず人が確かめてから外に出す
 - 困ったときの相談先を決める
 
+[関連記事](/posts/dx-vs-digitalization/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -68,4 +70,3 @@ draft: false
 - [総務省「令和8年版 情報通信白書」生成AIの活用方針等](https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd121110.html)
 - [個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」（2023年6月2日）](https://www.ppc.go.jp/news/press/2023/230602kouhou/)
 - [IPA「情報セキュリティ10大脅威 2026」](https://www.ipa.go.jp/security/10threats/10threats2026.html)
-- [DXとデジタル化の違い](/posts/dx-vs-digitalization/)

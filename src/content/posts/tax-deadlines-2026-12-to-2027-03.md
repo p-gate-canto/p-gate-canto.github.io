@@ -51,7 +51,9 @@ draft: false
 
 個人事業者が2027年分から簡易課税を選ぶ場合、届出書の原則の期限は2026年12月31日です。12月29日から1月3日まで税務署は閉庁しているので、窓口では受け付けてもらえません。
 
-閉庁日でも、e-Tax、郵送、税務署の時間外収受箱で提出はできます。とはいえ年末に慌てないよう、12月の仕事納めまでに出しておくのが安全です。2割特例を使っている人には別の期限の特例があるので、「[簡易課税制度選択届出書の提出期限](/posts/simplified-tax-election-deadline/)」で確認してください。
+閉庁日でも、e-Tax、郵送、税務署の時間外収受箱で提出はできます。とはいえ年末に慌てないよう、12月の仕事納めまでに出しておくのが安全です。
+
+[関連記事](/posts/simplified-tax-election-deadline/)
 
 ## 2027年から何が変わる？
 
@@ -62,7 +64,7 @@ draft: false
 - **償却資産の免税点が180万円に**：令和9年度分（2027年1月1日現在の資産）から、150万円から180万円に上がります
 - **防衛特別所得税**：令和9年分以後に支払う給与や報酬の源泉徴収は、所得税・防衛特別所得税・復興特別所得税として計算します
 
-それぞれの手続きは、「[法定調書合計表](/posts/statutory-reports-summary-2027/)」「[給与支払報告書](/posts/salary-payment-report/)」「[償却資産申告](/posts/depreciable-assets-declaration/)」「[所得税徴収高計算書の書き方](/posts/withholding-payment-slip-year-end/)」で詳しく解説しています。
+手続きごとの書き方と期限は、「[法定調書合計表](/posts/statutory-reports-summary-2027/)」「[給与支払報告書](/posts/salary-payment-report/)」「[償却資産申告](/posts/depreciable-assets-declaration/)」「[所得税徴収高計算書の書き方](/posts/withholding-payment-slip-year-end/)」の各記事にあります。
 
 ## 実務メモ
 

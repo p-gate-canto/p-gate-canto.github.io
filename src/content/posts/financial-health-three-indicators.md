@@ -74,6 +74,8 @@ draft: false
 - **流動比率**：短期借入金を長期借入金に借り換える。滞留在庫と回収の遅い売掛金を減らす
 - **債務償還年数**：本業の利益を上げる。手元資金で返せる借入は返す
 
+[関連記事](/posts/guaranteed-loan-vs-proper-loan/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -86,4 +88,3 @@ draft: false
 
 - [全国信用保証協会連合会「事業承継特別保証制度のご案内」](https://www.zenshinhoren.or.jp/jfg/wp-content/uploads/2023/03/jigyoshokei_leaflet.pdf)
 - [中小企業庁「経営者保証の解除に向けた取り組み」](https://www.chusho.meti.go.jp/kinyu/hosyoukaijo/index.htm)
-- [保証協会付き融資とプロパー融資の違い](/posts/guaranteed-loan-vs-proper-loan/)

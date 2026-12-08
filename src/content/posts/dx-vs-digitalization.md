@@ -54,6 +54,8 @@ IT・コンサルの世界最大手アクセンチュアは、12か国・15業�
 3. **業務の流れを道具に合わせて組み替える**：今の手順をそのまま道具に載せるのではなく、道具の標準の流れに合わせて手順を減らします
 4. **生まれた時間の使い道を決める**：事務作業が減った分を、営業や顧客対応、新しいサービスの準備に充てます。ここまで来て、はじめて何で稼ぐかが変わり始めます
 
+[関連記事](/posts/electronic-transaction-data-storage/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先に最初の一歩として勧めているのは、請求書と領収書をデータで受け取り、データのまま保存することです。電子帳簿保存法への対応にもなり、会計ソフトに読み込めば手入力も減らせます。
@@ -66,6 +68,5 @@ IT・コンサルの世界最大手アクセンチュアは、12か国・15業�
 
 - [経済産業省「DXレポート2（中間取りまとめ）」（2020年12月28日）](https://www.meti.go.jp/shingikai/mono_info_service/digital_transformation_kasoku/20201228_report.html)
 - [経済産業省「デジタルガバナンス・コード2.0」](https://www.meti.go.jp/policy/it_policy/investment/dgc/dgc2.pdf)
-- [Accenture「Reinventing Enterprise Operations with Gen AI」の発表（2024年）](https://www.silicon.co.uk/press-release/new-accenture-research-finds-that-companies-with-ai-led-processes-outperform-peers)
-- [Accenture「Making Reinvention Real with Gen AI」（2025年）の紹介](https://www.lewissilkin.com/our-thinking/future-of-work-hub/insights/2025/03/06/making-reinvention-real-with-gen-ai)
-- [電子帳簿保存法の「電子取引データ保存」とは](/posts/electronic-transaction-data-storage/)
+- [Accenture「New Accenture Research Finds that Companies with AI-Led Processes Outperform Peers」（2024年10月10日、英語）](https://newsroom.accenture.com/news/2024/new-accenture-research-finds-that-companies-with-ai-led-processes-outperform-peers)
+- [Accenture「Making Reinvention Real with Gen AI」（2025年、英語）](https://accenture.com/content/dam/accenture/final/industry/cross-industry/document/Making-Reinvention-Real-With-GenAI-TL.pdf)

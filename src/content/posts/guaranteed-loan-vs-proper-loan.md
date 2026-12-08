@@ -51,6 +51,8 @@ draft: false
 3. **試算表を定期的に出す**：決算期の途中でも、月次の試算表と資金繰り表を銀行に渡しておくと、状況を説明しやすくなります
 4. **少額のプロパー融資から始める**：保証付きと組み合わせて、プロパーの比率を少しずつ増やします
 
+[関連記事](/posts/cash-flow-forecast/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】融資の相談で経営者からいちばんよく聞かれるのは「プロパーに切り替えるべきか」です。保証料が減ることだけでなく、プロパーで借りられる財務の状態か、保証付きの枠を残しておく意味があるかもあわせて考えます。
@@ -65,4 +67,3 @@ draft: false
 - [全国信用保証協会連合会「経営力強化保証制度」（保証限度額・保証料率）](https://www.zenshinhoren.or.jp/document/news/keieiryokukyoka.pdf)
 - [全国信用保証協会連合会「事業者選択型経営者保証非提供制度」](https://www.zenshinhoren.or.jp/jfg/wp-content/uploads/2024/02/02kunihozyo.pdf)
 - [全国信用保証協会連合会「プロパー融資借換特別保証制度」](https://www.zenshinhoren.or.jp/jfg/wp-content/uploads/2024/02/03puropakarikae.pdf)
-- [資金繰り表のつくり方](/posts/cash-flow-forecast/)

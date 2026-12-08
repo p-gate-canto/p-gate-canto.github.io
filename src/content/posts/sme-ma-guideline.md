@@ -61,6 +61,10 @@ M&Aの仲介を専門にする会社が急に増え、契約の中身や手数�
 
 最終契約の後に、約束された経営者保証の解除や後払いの対価が実行されないトラブルがあるためです。経営者保証の外し方は、最終契約の中で具体的に決めておきます。
 
+[関連記事](/posts/ma-methods-glossary/)
+
+[関連記事](/posts/business-succession-five-steps/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】M&Aを考える顧問先から一番多い相談は「うちはいくらで売れるか」です。純資産に数年分の利益を足すといった目安はあっても、最後の値段は買い手との交渉で決まります。仲介者に試算を頼むときは、何を基準にした金額かもあわせて確かめます。
@@ -74,5 +78,3 @@ M&Aの仲介を専門にする会社が急に増え、契約の中身や手数�
 - [中小企業庁「中小M&Aガイドライン」](https://www.chusho.meti.go.jp/zaimu/shoukei/m_and_a_guideline.html)
 - [中小企業庁「中小M&Aガイドライン（第3版）等について」](https://www.chusho.meti.go.jp/koukai/kenkyukai/ma_guideline/005/003.pdf)
 - [経済産業省「中小M&Aガイドライン（第3版）に関するQ&A」](https://www.meti.go.jp/press/2024/08/20240830002/20240830002-e.pdf)
-- [M&Aの手法一覧](/posts/ma-methods-glossary/)
-- [事業承継の進め方](/posts/business-succession-five-steps/)

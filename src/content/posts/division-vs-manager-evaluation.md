@@ -75,6 +75,8 @@ draft: false
 
 [関連記事](/posts/responsibility-accounting/)
 
+[関連記事](/posts/segment-pl-methods/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -87,4 +89,3 @@ draft: false
 
 - David Solomons, Divisional Performance: Measurement and Control, Financial Executives Research Foundation, 1965
 - 労働契約法 第9条、第10条
-- [セグメント別損益計算の2つの方法](/posts/segment-pl-methods/)

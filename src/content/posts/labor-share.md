@@ -80,4 +80,3 @@ draft: false
 - [財務総合政策研究所「法人企業統計における財務営業比率の算式」](https://www.mof.go.jp/pri/reference/ssc/results/calculation.htm)
 - [財務総合政策研究所「キーワードで見る法人企業統計 付加価値率」](https://www.mof.go.jp/pri/reference/ssc/keyword/keyword_10.htm)
 - [中小企業庁「2026年版中小企業白書」第2部第1章](https://www.chusho.meti.go.jp/pamflet/hakusyo/2026/PDF/chusho/04Hakusyo_part2_chap1_web.pdf)
-- [労働生産性の計算と上げ方](/posts/labor-productivity/)

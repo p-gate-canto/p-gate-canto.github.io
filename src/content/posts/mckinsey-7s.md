@@ -50,6 +50,10 @@ draft: false
 4. **ハードから手を付ける**：評価の仕組みや決裁の権限は、決めればすぐ変えられます
 5. **ソフトは時間をかける**：価値観やスタイル、スキルは、ハードを変えた後の行動の積み重ねで少しずつ変わります
 
+[関連記事](/posts/organization-theory-history/)
+
+[関連記事](/posts/mission-vision-value/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -62,5 +66,3 @@ draft: false
 
 - [McKinsey「Enduring Ideas: The 7-S Framework」（英語）](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/enduring-ideas-the-7-s-framework)
 - トム・ピーターズ、ロバート・ウォーターマン『エクセレント・カンパニー』（原著 In Search of Excellence、1982年）
-- [組織論の歴史](/posts/organization-theory-history/)
-- [経営理念・ビジョン・バリュー](/posts/mission-vision-value/)

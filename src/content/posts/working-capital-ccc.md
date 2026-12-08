@@ -28,6 +28,8 @@ draft: false
 
 売上債権は売掛金と受取手形（電子記録債権を含む）、仕入債務は買掛金と支払手形です。棚卸資産と仕入債務は売上原価で割るのが一般的ですが、簡便に売上高で割る方法もあります。比べるときは同じ方法にそろえます。
 
+[関連記事](/posts/credit-management-receivables/)
+
 ## 計算例
 
 年商365百万円（1日あたり1百万円）、売上原価292百万円（1日あたり0.8百万円）の会社です。
@@ -66,6 +68,8 @@ draft: false
 
 仕入債務日数を延ばす打ち手は、あまり期待できません。[取適法](/posts/toriteki-ho-price-negotiation/)（中小受託取引適正化法、2026年1月1日施行）の対象となる取引では、中小受託事業者への代金を受領日から60日以内のできる限り短い期間内に支払う必要があり、手形払いも禁止されています。まずは回収と在庫から手を付けるのが現実的です。
 
+[関連記事](/posts/local-benchmark/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -78,4 +82,3 @@ draft: false
 
 - [経済産業省「ローカルベンチマークについて」（2016年3月）](https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/summary.pdf)
 - [経済産業省「ローカルベンチマーク ガイドブック（企業編）」](https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/r_locaben_guidebook_kigyou.pdf)
-- [ローカルベンチマークの使い方](/posts/local-benchmark/)

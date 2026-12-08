@@ -52,6 +52,10 @@ LTV（Life Time Value、顧客生涯価値）の計算にはいくつかの流�
 2. **値引きを判断する**：初回の大幅な値引きも、その後長く通ってくれるならLTVで回収できます。逆に、1回きりで終わる顧客層への値引きは回収できません
 3. **守るべき顧客を見分ける**：顧客をLTVの高い順に並べると、上位の一部が粗利の大半を占めていることが少なくありません。その顧客の離脱の兆し（来店や注文の間隔が延びる）に早く気づける仕組みをつくります
 
+[関連記事](/posts/crm-adoption/)
+
+[関連記事](/posts/contribution-margin-breakeven/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先が値引きや集客費を決めるとき、基準にしていることが多いのは競合の価格です。競合と同じだけ値引きしても、自社の粗利率や顧客の継続年数が違えば、回収できるかどうかは変わります。
@@ -63,6 +67,4 @@ LTV（Life Time Value、顧客生涯価値）の計算にはいくつかの流�
 ## 参考資料
 
 - Amy Gallo「The Value of Keeping the Right Customers」Harvard Business Review（2014年10月29日）
-- [CIO「How to Build Customer Loyalty in an Internet World」（ベインのライクヘルド氏の分析の紹介、英語）](https://www.cio.com/article/270943/it-organization-customer-relations-how-to-build-customer-loyalty-in-an-internet-world.html)
-- [顧客管理（CRM）が続かない3つの理由](/posts/crm-adoption/)
-- [限界利益と損益分岐点](/posts/contribution-margin-breakeven/)
+- Frederick F. Reichheld, W. Earl Sasser Jr.「Zero Defections: Quality Comes to Services」Harvard Business Review, 68(5)（1990年）

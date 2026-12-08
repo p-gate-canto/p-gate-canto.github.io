@@ -56,6 +56,10 @@ draft: false
 
 「注意してください」と呼びかけるより、間違えられない形にするほうが確実です。
 
+[関連記事](/posts/inventory-turnover-days/)
+
+[関連記事](/posts/business-flow-chart/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先の事務で一番よく見るのは、転記のムダです。同じ数字を別の表やソフトに打ち直す作業は、時間がかかるうえに、入力ミスという不良のムダも生みます。
@@ -69,4 +73,3 @@ draft: false
 - 大野耐一『トヨタ生産方式―脱規模の経営をめざして』ダイヤモンド社（1978年）
 - [トヨタ自動車「トヨタ生産方式」](https://global.toyota/jp/company/vision-and-philosophy/production-system/)
 - [トヨタ自動車「よくわかるトヨタ生産方式」（バーチャル工場見学）](https://global.toyota/jp/company/plant-tours/production-system/)
-- [在庫回転日数の計算と見方](/posts/inventory-turnover-days/)

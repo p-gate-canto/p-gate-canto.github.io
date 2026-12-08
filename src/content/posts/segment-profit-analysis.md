@@ -66,6 +66,10 @@ draft: false
 
 最初から細かく分けすぎると、仕訳の入力が続きません。3〜5部門程度から始め、判断に使う数字がそろってから細かくするほうが定着します。
 
+[関連記事](/posts/contribution-margin-breakeven/)
+
+[関連記事](/posts/differential-cost-analysis/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】筆者が実務で効果を感じた管理会計の一つが、部門別・商品別の採算です。どこで利益が出ているかが数字で見えると、値上げや人の配置の議論が具体的になります。
@@ -77,5 +81,3 @@ draft: false
 ## 参考資料
 
 - 企業会計審議会「原価計算基準」（1962年）
-- [限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)
-- [差額原価収益分析](/posts/differential-cost-analysis/)

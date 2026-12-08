@@ -69,6 +69,12 @@ draft: false
 
 労務費の上昇を理由とする場合は、内閣官房と公正取引委員会の「労務費の適切な転嫁のための価格交渉に関する指針」が参考になります。受注側には、相談窓口を活用すること、公表資料を根拠にすること、値上げを求める時期を考えること、発注側から価格を示されるのを待たずに自ら希望の額を示すことが求められています。
 
+[関連記事](/posts/contribution-margin-breakeven/)
+
+[関連記事](/posts/labor-productivity/)
+
+[関連記事](/posts/brand-basics/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先が値上げに踏み切れない一番の理由は「客が離れるのが怖い」です。その不安には、上の「客が減っても利益は残るか」の計算を自社の数字でやってみるのが一番の答えになります。
@@ -82,5 +88,3 @@ draft: false
 - Michael V. Marn, Robert L. Rosiello「Managing Price, Gaining Profit」Harvard Business Review（1992年9-10月号）
 - [経済産業省「価格交渉促進月間（2026年3月）フォローアップ調査の結果を公表します」（2026年6月26日）](https://www.meti.go.jp/press/2026/06/20260626003/20260626003.html)
 - 内閣官房・公正取引委員会「労務費の適切な転嫁のための価格交渉に関する指針」（2023年11月29日策定、2025年12月26日改正）
-- [限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)
-- [労働生産性の計算と上げ方](/posts/labor-productivity/)

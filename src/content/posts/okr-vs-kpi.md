@@ -54,6 +54,8 @@ OKRの目標はどうなりたいか、成果指標はなれたかどうかを�
 3. **毎週15分の確認**：成果指標の数字と、進まない理由だけを話します
 4. **四半期の終わりに採点**：0.6〜0.7なら上出来。0.3以下なら目標か手段を見直し、1.0なら次はもっと高く設定します
 
+[関連記事](/posts/management-purpose-plan/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -66,4 +68,3 @@ OKRの目標はどうなりたいか、成果指標はなれたかどうかを�
 
 - [Google re:Work「Guide: Set goals with OKRs」（英語）](https://rework.withgoogle.com/en/guides/set-goals-with-okrs)
 - ジョン・ドーア『Measure What Matters』（2018年）
-- [経営計画のつくり方](/posts/management-purpose-plan/)

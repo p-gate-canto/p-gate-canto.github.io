@@ -62,7 +62,7 @@ draft: false
 
 まとまった本を読む人が少数派になった今、1冊の本を最後まで読み、内容を仕事に使える人は、それだけで周りと違う材料を持てます。ネットの短い記事では、論点の全体像や、結論に至る理由までは追いにくいからです。
 
-時間がない人ほど、読み方の工夫が効きます。難しい本の読み方は「[難しい本の読み方](/posts/how-to-read-a-book/)」で、速く読めるかは「[速読はできるのか](/posts/speed-reading-science/)」で、紙と画面の違いは「[紙と画面、理解しやすいのはどちらか](/posts/paper-vs-screen-reading/)」で、移動中に聞く読書は「[オーディオブックで理解は同じか](/posts/audiobook-comprehension/)」で取り上げています。
+時間がない人ほど、読み方の工夫が効きます。難しい本の読み方は「[難しい本の読み方](/posts/how-to-read-a-book/)」、速く読めるかは「[速読はできるのか](/posts/speed-reading-science/)」、紙と画面の違いは「[紙と画面、理解しやすいのはどちらか](/posts/paper-vs-screen-reading/)」、移動中に聞く読書は「[オーディオブックで理解は同じか](/posts/audiobook-comprehension/)」に、研究にもとづく答えがあります。
 
 ## 実務メモ
 

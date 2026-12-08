@@ -82,6 +82,10 @@ PPMは、事業をSBUという単位に分けて分析します。SBUは、1970�
 
 > ポイント：中小企業では、市場シェアの数字を正確に出すのは難しいため、地域の中での順位や主要な競合と比べた売上規模で相対シェアを目安として置けば十分です。大切なのは、どこで稼ぎ、どこに投資するかを経営者が意識的に決めることです。
 
+[関連記事](/posts/domain-diversification/)
+
+[関連記事](/posts/strategy-basics-5p/)
+
 ## 試験対策のポイント
 
 最初に確認したいのは軸の名前です。縦軸は市場成長率、横軸は相対的市場シェア。「市場シェア」とだけ書かれた選択肢には注意が要ります。
@@ -106,4 +110,5 @@ PPMは、事業をSBUという単位に分けて分析します。SBUは、1970�
 
 ## 参考資料
 
-- [TAC「中小企業診断士 過去問に挑戦！（2021年度 第1次試験 企業経営理論）」](https://www.tac-school.co.jp/kouza_chusho/chusho_sk_idx/chusho_shiken_kakomn03.html)
+- Bruce D. Henderson「The Product Portfolio」BCG Perspectives（1970年）
+- 中小企業診断協会「令和3年度 中小企業診断士 第1次試験 企業経営理論」試験問題

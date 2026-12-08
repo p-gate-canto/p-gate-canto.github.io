@@ -96,4 +96,3 @@ Excelなら、売上をA列、総費用をB列に入れ、変動費率は `=SLOP
 
 - [中小企業庁「中小企業の財務指標（概要版）」（2005年8月）](https://www.chusho.meti.go.jp/koukai/chousa/zaimu_sihyou/download/H17zaimu_sihyou_gaiyou.pdf)
 - 企業会計審議会「原価計算基準」（1962年）
-- [限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)

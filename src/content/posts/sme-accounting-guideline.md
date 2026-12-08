@@ -58,6 +58,8 @@ draft: false
 - **日本政策金融公庫の融資**：中小企業事業の「中小企業会計活用強化資金」
 - **信用保証協会の保証料の割引**：中小会計要領に沿った決算書について、税理士のチェックリストを提出すると保証料率を0.1%割り引く制度が、2013年4月から設けられてきました。現在の取り扱いは、利用する保証協会で確認します
 
+[関連記事](/posts/financial-health-three-indicators/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先の決算書で実態とずれていることが一番多いのは、赤字の年に減価償却を止めている例です。税務上は償却しなくても問題になりませんが、金融機関は償却不足があれば、その分を差し引いて実態の利益を見るのが一般的です。
@@ -71,4 +73,3 @@ draft: false
 - [中小企業庁「中小会計要領の活用に対する支援策」](https://www.chusho.meti.go.jp/zaimu/youryou/sien/index.html)
 - [J-Net21「中小会計要領とは」](https://j-net21.smrj.go.jp/support/publicsupport/2019030401.html)
 - [日本政策金融公庫「中小企業の会計に関する基本要領」（調査月報の解説）](https://www.jfc.go.jp/n/findings/pdf/380.pdf)
-- [財務体質を測る3つの指標](/posts/financial-health-three-indicators/)

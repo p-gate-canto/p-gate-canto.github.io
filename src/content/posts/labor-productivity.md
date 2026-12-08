@@ -55,6 +55,10 @@ draft: false
 
 分母の側は、人を減らすことではなく、同じ人数でより多くの仕事を回せるようにすることだと考えるほうが実態に合います。人手不足の中では、省力化は採用できない分を補う手段でもあります。
 
+[関連記事](/posts/contribution-margin-breakeven/)
+
+[関連記事](/posts/seven-wastes-office-work/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先に生産性の話をするとき、筆者がまず勧めるのは省力化・IT化です。分母の見直しは、取引先との交渉が要る価格転嫁と違い、自社の中だけで始められます。
@@ -67,6 +71,4 @@ draft: false
 
 - [中小企業庁「2026年版 中小企業白書・小規模企業白書の概要」（2026年4月）](https://www.kyushu.meti.go.jp/event/2606/260601_1_1.pdf)
 - [中小企業庁「中小企業白書」](https://www.chusho.meti.go.jp/pamflet/hakusyo/)
-- [日本生産性本部「労働生産性の国際比較2025」の概要（2025年12月22日）](https://kyodonewsprwire.jp/prwfile/release/M106914/202512191380/_prw_PA1fl_D6ogRP65.pdf)
-- [限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)
-- [トヨタ生産方式の「7つのムダ」を事務の仕事に当てはめる](/posts/seven-wastes-office-work/)
+- [日本生産性本部「労働生産性の国際比較2025」（2025年12月22日）](https://www.jpc-net.jp/research/detail/007846.html)

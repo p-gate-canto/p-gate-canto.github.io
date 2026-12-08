@@ -66,6 +66,12 @@ draft: false
 
 ルソーは、長期の信頼に基づく関係的契約と、短期の報酬と貢献の交換に基づく取引的契約に分けました。従業員が心理的契約を破られたと感じると、情緒的コミットメントが下がり、離職につながります。
 
+[関連記事](/posts/organizational-change-learning/)
+
+[関連記事](/posts/group-dynamics-groupthink/)
+
+[関連記事](/posts/turnover-rate-and-reasons/)
+
 ## 試験対策のポイント
 
 - **継続的コミットメント**：辞めた場合の損失（コスト）に基づく。「組織への愛着に基づく」は情緒的コミットメント

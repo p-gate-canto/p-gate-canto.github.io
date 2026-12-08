@@ -58,6 +58,10 @@ draft: false
 
 単に値下がりした、作りすぎた、というだけでは評価損は認められません（法人税基本通達9-1-5）。評価損は損金経理（決算で費用として処理すること）が要件なので、決算を締める前に検討します。
 
+[関連記事](/posts/cash-flow-forecast/)
+
+[関連記事](/posts/reorder-point-periodic-ordering/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】在庫について顧問先から一番多い相談は、在庫が多くて資金が回らないというものです。在庫回転日数を商品ごとに出すと、資金を寝かせている商品を絞り込めます。
@@ -72,4 +76,3 @@ draft: false
 - [トヨタ自動車「トヨタ生産方式」](https://global.toyota/jp/company/vision-and-philosophy/production-system/)
 - [トヨタ自動車「よくわかるトヨタ生産方式」（バーチャル工場見学）](https://global.toyota/jp/company/plant-tours/production-system/)
 - [トヨタ自動車九州「トヨタ生産方式（TPS）の基本的な考え方」（九州経済連合会での講演資料）](https://www.kyukeiren.or.jp/storage/upload/pdf/20230305112958_1gpkkbqovv.pdf)
-- [資金繰り表のつくり方](/posts/cash-flow-forecast/)

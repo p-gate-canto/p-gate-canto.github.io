@@ -73,6 +73,10 @@ draft: false
 - ROIで評価すると、資本コスト以上・現在のROI未満の投資が見送られます。この範囲の投資が、ROIと残余利益で判断が分かれるところです
 - 投下資本は、事業部長が管理できる資産（売掛金、在庫、事業部が決めた設備）で計算すると、管理可能性の原則と合います
 
+[関連記事](/posts/roa-roe-dupont/)
+
+[関連記事](/posts/transfer-pricing/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -86,4 +90,3 @@ draft: false
 - David Solomons, Divisional Performance: Measurement and Control, Financial Executives Research Foundation, 1965
 - G. Bennett Stewart III, The Quest for Value, HarperBusiness, 1991
 - [経済産業省「持続的成長への競争力とインセンティブ〜企業と投資家の望ましい関係構築〜」プロジェクト（伊藤レポート）最終報告書（2014年8月）](https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/itoreport.pdf)
-- [ROAとROEの違いと分解](/posts/roa-roe-dupont/)

@@ -48,6 +48,12 @@ draft: false
 - **預金残高**：3か月先までの資金繰りの見込みと並べる
 - **売掛金の残高**：回収が遅れている取引先がないか
 
+[関連記事](/posts/sme-accounting-guideline/)
+
+[関連記事](/posts/cash-flow-forecast/)
+
+[関連記事](/posts/electronic-transaction-data-storage/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先の試算表が遅れる一番の原因は、届いていない請求書と、内容の分からない入出金です。締め日を決めて未着分は概算で計上し、不明な取引は週に一度まとめて確認するだけでも、締めは早まります。
@@ -59,6 +65,3 @@ draft: false
 ## 参考資料
 
 - [中小企業庁「中小会計要領の活用に対する支援策」](https://www.chusho.meti.go.jp/zaimu/youryou/sien/index.html)
-- [中小会計要領とは](/posts/sme-accounting-guideline/)
-- [資金繰り表のつくり方](/posts/cash-flow-forecast/)
-- [電子帳簿保存法の「電子取引データ保存」とは](/posts/electronic-transaction-data-storage/)

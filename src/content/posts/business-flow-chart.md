@@ -60,6 +60,10 @@ draft: false
 - **制度への対応の確認**：インボイスの記載事項をどこで確かめているか、電子で受け取った請求書をどこに保存しているかを、図の上でたどれます
 - **不正やミスの防止**：発注・検収・支払いを同じ人が1人で済ませていないかが見えます
 
+[関連記事](/posts/seven-wastes-office-work/)
+
+[関連記事](/posts/electronic-transaction-data-storage/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先で業務フロー図が一番役に立つのは、会計ソフトや給与ソフトを切り替えるときです。いまの流れを先に描いておくと、新しいソフトで要らなくなる手順と、残す手順を分けて考えられます。
@@ -72,5 +76,3 @@ draft: false
 
 - JIS X 0121（情報処理用流れ図・プログラム網図・システム資源図記号）
 - ISO/IEC 19510（Business Process Model and Notation）
-- [トヨタ生産方式の「7つのムダ」を事務の仕事に当てはめる](/posts/seven-wastes-office-work/)
-- [電子帳簿保存法の「電子取引データ保存」とは](/posts/electronic-transaction-data-storage/)

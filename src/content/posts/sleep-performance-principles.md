@@ -95,7 +95,9 @@ draft: false
 
 眠りの悩みが続く場合は、睡眠時間を確保しても解消しない病気が隠れていることもあります。厚生労働省のガイドも、その場合は医療機関などへの相談を勧めています。
 
-勉強時間のつくり方は「[社会人の資格勉強の時間のつくり方](/posts/study-time-working-adults/)」で、記憶に残る勉強法は「[効果が高い勉強法は問題演習と分散学習](/posts/effective-study-methods/)」で解説しています。
+[関連記事](/posts/study-time-working-adults/)
+
+[関連記事](/posts/effective-study-methods/)
 
 ## 実務メモ
 

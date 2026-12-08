@@ -77,4 +77,3 @@ draft: false
 
 - [経済産業省「商業動態統計」](https://www.meti.go.jp/statistics/tyo/syoudou/)
 - [経済産業省「生産動態統計」](https://www.meti.go.jp/statistics/tyo/seidou/)
-- [セールスミックス差異分析](/posts/sales-mix-variance/)

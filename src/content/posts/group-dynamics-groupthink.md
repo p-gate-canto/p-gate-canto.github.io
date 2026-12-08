@@ -70,6 +70,10 @@ draft: false
 
 防ぎ方として、リーダーが最初に自分の意見を言わない、批判的に評価する役（悪魔の代弁者）を置く、外部の専門家を入れる、小さなグループに分けて別々に検討する、決めた後にもう一度見直す会議を開く、などが挙げられています。実務での応用は「[心理的安全性とは](/posts/psychological-safety/)」も参考になります。
 
+[関連記事](/posts/organizational-commitment-socialization/)
+
+[関連記事](/posts/leadership-contingency-transformational/)
+
 ## 試験対策のポイント
 
 - **グループシンク**：起きやすいのは凝集性が高い集団。「凝集性が低い集団で起きやすい」は誤り

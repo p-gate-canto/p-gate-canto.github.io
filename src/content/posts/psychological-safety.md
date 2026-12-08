@@ -49,6 +49,8 @@ draft: false
 
 5つの条件のうち、どれが弱いかを知るには、上の表の質問をそのままチームに聞いてみるのが手軽です。匿名で5段階の点数を付けてもらうと、話し合いの材料になります。
 
+[関連記事](/posts/mckinsey-7s/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】顧問先で悪い報告が上がらない一番の原因は、社長がすぐ怒ることです。怒られると分かっている報告は遅れ、遅れた分だけ問題は大きくなります。本文の「悪い報告にまずお礼を言う」から始めるのが近道です。
@@ -60,6 +62,4 @@ draft: false
 ## 参考資料
 
 - [Google re:Work「Guide: Understand team effectiveness」（英語）](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness)
-- [InfoQ「Google's Perfect Team」（2016年、英語）](https://www.infoq.com/news/2016/10/google-perfect-team)
 - エイミー・C・エドモンドソン『恐れのない組織』英治出版（原著 The Fearless Organization、2018年）
-- [マッキンゼーの7Sで組織を点検する](/posts/mckinsey-7s/)

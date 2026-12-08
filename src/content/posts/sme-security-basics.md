@@ -50,6 +50,8 @@ SECURITY ACTIONは、中小企業が自ら情報セキュリティ対策に取�
 
 2026年4月から申し込みの仕組みが変わり、GビズIDを使って「SECURITY ACTION管理システム」から申し込むようになりました。補助金を使う予定があるなら、申請に使うのと同じGビズIDで宣言しておきます。
 
+[関連記事](/posts/ai-task-selection/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -64,4 +66,3 @@ SECURITY ACTIONは、中小企業が自ら情報セキュリティ対策に取�
 - [IPA「SECURITY ACTION 一つ星を宣言する（情報セキュリティ6か条）」](https://www.ipa.go.jp/security/security-action/onestar/)
 - [IPA「デジタル化・AI導入補助金（旧：IT導入補助金）の申請要件になっています」](https://www.ipa.go.jp/security/security-action/it-hojo.html)
 - [IPA「中小企業の情報セキュリティ対策ガイドライン」](https://www.ipa.go.jp/security/guide/sme/about.html)
-- [生成AIに任せる仕事の選び方](/posts/ai-task-selection/)

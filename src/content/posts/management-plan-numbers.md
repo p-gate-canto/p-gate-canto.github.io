@@ -67,6 +67,10 @@ draft: false
 - 数字が行動につながらない：手順5で件数・単価まで分ける
 - 作って終わる：毎月の業績検討会の日程を、計画と同時に決める
 
+[関連記事](/posts/contribution-margin-breakeven/)
+
+[関連記事](/posts/mas-kansa/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】筆者が支援の現場で多く見るのは、計画そのものが作れないという段階でのつまずきです。
@@ -79,4 +83,3 @@ draft: false
 
 - [中小企業庁「早期経営改善計画策定支援」](https://www.chusho.meti.go.jp/keiei/saisei/04.html)
 - [中小企業収益力改善支援研究会「収益力改善支援に関する実務指針」（2022年12月）](https://www.chusho.meti.go.jp/koukai/kenkyukai/shuuekiryokukaizen/shishin.pdf)
-- [限界利益と損益分岐点の計算方法](/posts/contribution-margin-breakeven/)
