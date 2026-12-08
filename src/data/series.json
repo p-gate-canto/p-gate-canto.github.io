@@ -11,6 +11,7 @@
       "company-car-sale-to-officer",
       "officer-retirement-allowance",
       "retirement-ideco-order",
+      "small-business-mutual-aid",
       "officer-total-compensation"
     ]
   },
@@ -80,7 +81,11 @@
       "turnover-rate-and-reasons",
       "payroll-monthly-flow",
       "income-walls-2026",
-      "wage-increase-funding"
+      "wage-increase-funding",
+      "bonus-social-insurance",
+      "monthly-wage-change-notice",
+      "maternity-childcare-premium-exemption",
+      "employee-resignation-procedures"
     ]
   },
   {
@@ -305,14 +310,17 @@
     "posts": [
       "dividend-received-deduction",
       "donation-deduction-limit",
-      "depreciation-declining-balance"
+      "depreciation-declining-balance",
+      "entertainment-expenses-exam",
+      "officer-compensation-exam"
     ]
   },
   {
     "name": "税理士試験 所得税法と相続税法",
     "posts": [
       "income-tax-loss-offset-order",
-      "inheritance-tax-total-calculation"
+      "inheritance-tax-total-calculation",
+      "small-residential-land-exam"
     ]
   },
   {
@@ -328,7 +336,10 @@
       "rosai-insurance-benefits",
       "koyo-hoken-basic-allowance",
       "sickness-maternity-allowance",
-      "old-age-basic-pension-amount"
+      "old-age-basic-pension-amount",
+      "labor-insurance-annual-renewal",
+      "zaishoku-rorei-nenkin",
+      "ikuji-kyugyo-kyufu"
     ]
   },
   {
@@ -344,7 +355,9 @@
       "reorder-point-periodic-ordering",
       "surplus-analysis-deadweight-loss",
       "industrial-property-rights-comparison",
-      "sme-definition-basic-act"
+      "sme-definition-basic-act",
+      "price-elasticity-demand",
+      "company-organs-design"
     ]
   },
   {

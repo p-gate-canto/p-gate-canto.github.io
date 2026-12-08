@@ -98,7 +98,6 @@ decision-making-simon-ansoff
 effectuation
 csr-esg-sdgs-csv
 organization-theory-history
-保留 innovation-types-au-model  # 筆者の回答なし（2026/11/20）
 economics-of-business
 # 追加（2026/11/20 ユーザー承認）
 small-depreciable-assets-40man
@@ -251,3 +250,19 @@ reorder-point-periodic-ordering
 surplus-analysis-deadweight-loss
 industrial-property-rights-comparison
 sme-definition-basic-act
+# 2026/12/08 追加（ユーザー承認：年内365本の目標に向けた下書き補充。1日5本）
+bonus-social-insurance
+small-business-mutual-aid
+officer-compensation-exam
+zaishoku-rorei-nenkin
+price-elasticity-demand
+operating-leverage
+monthly-wage-change-notice
+entertainment-expenses-exam
+labor-insurance-annual-renewal
+company-organs-design
+employee-resignation-procedures
+maternity-childcare-premium-exemption
+small-residential-land-exam
+ikuji-kyugyo-kyufu
+innovation-types-au-model
