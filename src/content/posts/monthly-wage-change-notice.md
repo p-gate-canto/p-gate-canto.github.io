@@ -7,9 +7,9 @@ category: hr
 topic: social-insurance
 tags:
 - 経理担当者向け
-pubDate: 2026-12-08
+pubDate: 2026-12-10
 lawBaseDate: 2026-12-08
-draft: true
+draft: false
 ---
 > 結論：月額変更届は、昇給や降給で固定的賃金が変わり、変動後3か月の報酬の平均による標準報酬月額が、これまでの標準報酬月額と2等級以上違い、3か月とも支払基礎日数が17日以上あるときに出します（日本年金機構）。
 >

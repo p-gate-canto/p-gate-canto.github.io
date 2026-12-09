@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-shohizei-chosei-kotei-shisan
-shohizei-kazei-taisho
-shohizei-kobetsu-ikkatsu
-shohizei-yushutsu-menzei
-incorporation-criteria
-npv-irr-investment
-balanced-scorecard
-keiei-kaizen-405-valueup
-roi-residual-income-eva
-segment-pl-methods
-transfer-pricing
-mckinsey-7s
-okr-vs-kpi
-shohizei-kani-kazei
-shohizei-kazei-uriage-wariai
-sozokuzei-kiso-kojo
-zeimu-chosa-nagare
-zoyozei-shinkoku-2027
-annual-paid-leave-rules
-zeirishi-exam-subject-choice
 lean-startup
 officer-pay-midterm-change
 rekinen-zoyo-vs-seisan-kazei
