@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-lean-startup
-officer-pay-midterm-change
-rekinen-zoyo-vs-seisan-kazei
-shohizei-hikazei
-shohizei-nozei-gimu
-jishakabu-hyoka
-revenue-recognition-5-steps
-shohizei-shiire-zeigaku-kojo-yoken
-zeimu-chosa-shiteki
-beppyo4-beppyo5-how-to-read
-gaikei-hyojun-kazei-expansion
-interim-tax-payments
-payroll-monthly-flow
-shohizei-menzei-tokurei
-capital-reduction-merits-procedure
-cost-accounting-inventory-tax
-income-walls-2026
-new-lease-accounting-tax
-revenue-recognition-tax-22-2
-tax-effect-accounting
 sonkin-vs-keihi
 3c-analysis
 financial-health-three-indicators
