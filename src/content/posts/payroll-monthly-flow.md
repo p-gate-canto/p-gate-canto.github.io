@@ -32,6 +32,8 @@ draft: false
 
 割増賃金の率は、時間外労働が25%以上、月60時間を超える部分が50%以上、休日労働が35%以上、深夜労働が25%以上です（労働基準法37条）。月60時間超の50%は、2023年4月から中小企業にも適用されています。
 
+[関連記事](/posts/bonus-withholding-calculation/)
+
 ## 控除の基礎になる金額
 
 | 控除 | 計算の基礎 | 変わる時期 |
@@ -97,4 +99,3 @@ draft: false
 - [厚生労働省・こども家庭庁「子ども・子育て支援金に関するQ&A」（令和8年2月12日）](https://www.mhlw.go.jp/hourei/doc/tsuchi/T260216S0101.pdf)
 - [こども家庭庁「子ども・子育て支援金制度について」（令和8年3月）](https://www.mhlw.go.jp/content/12401000/001670257.pdf)
 - [国税庁「令和8年度税制改正に伴う源泉所得税の改正のあらまし」](https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf)
-- 関連記事：[賞与の源泉徴収税額の計算方法](/posts/bonus-withholding-calculation/)、[パートの社会保険の適用拡大はいつから](/posts/social-insurance-expansion-part-time/)、[36協定とは](/posts/saburoku-kyotei-overtime-limit/)

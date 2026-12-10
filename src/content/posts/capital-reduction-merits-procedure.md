@@ -48,6 +48,8 @@ draft: false
 
 [関連記事](/posts/corporate-taxes-overview/)
 
+[関連記事](/posts/gaikei-hyojun-kazei-expansion/)
+
 ## 均等割が下がる条件
 
 法人住民税の均等割は、資本金等の額と従業員数で税率の区分が決まります（「[法人住民税の均等割とは](/posts/kintowari/)」）。2015年4月以後に始まる事業年度からは、次の順に区分の基準となる額を出します。
@@ -94,4 +96,3 @@ draft: false
 - [総務省「地方法人課税に関する検討会」資料（減資の主なパターン）](https://www.soumu.go.jp/main_content/000906478.pdf)
 - [東京都主税局「均等割の税率区分の基準である資本金等の額」チェックポイント](https://www.tax.metro.tokyo.lg.jp/kazei/work/houjinji/kintouwari-checkpoint)
 - [財務省「令和7年度税制改正」パンフレット（中小法人等の軽減税率の特例の延長）](https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2025/02.html)
-- 関連記事：[法人住民税の均等割とは](/posts/kintowari/)、[外形標準課税の対象の拡大](/posts/gaikei-hyojun-kazei-expansion/)、[交際費の1人1万円基準と中小法人の800万円枠](/posts/entertainment-expenses-10000yen/)、[欠損金の繰越控除と繰戻し還付](/posts/loss-carryforward-carryback/)

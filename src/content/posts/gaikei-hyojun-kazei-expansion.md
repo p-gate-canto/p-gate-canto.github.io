@@ -59,6 +59,8 @@ draft: false
 
 改正前は、事業年度の開始から6か月を過ぎた日の前日に対象かどうかで判定していました。法人税の中間申告が要らない法人でも、法人事業税は中間申告が要る場合があるので、申告の予定表を見直します。
 
+[関連記事](/posts/corporate-taxes-overview/)
+
 ## 影響を受けやすい会社
 
 中小企業の大半は資本金1億円以下で、資本剰余金も多くないため、この改正の影響はありません。確かめたいのは次のような会社です。
@@ -72,6 +74,8 @@ draft: false
 資本金を1億円以下に抑える目的で減資を検討している会社は、減資の効果を外形標準課税の面だけで見積もらないことが前提になります。
 
 [関連記事](/posts/capital-reduction-merits-procedure/)
+
+[関連記事](/posts/kintowari/)
 
 ## 実務メモ
 
@@ -88,4 +92,3 @@ draft: false
 - [総務省「令和6年度地方税制改正の概要（外形標準課税の適用対象法人の見直し）」](https://www.soumu.go.jp/main_content/000943562.pdf)
 - [東京都主税局「外形標準課税の対象法人の見直し及び中間申告義務判定に関する改正について」](https://www.tax.metro.tokyo.lg.jp/kazei/work/houjinji/gaikei_kaisei)
 - [和歌山県「外形標準課税の適用対象法人の見直しについて」](https://www.pref.wakayama.lg.jp/prefg/010500/d00218321.html)
-- 関連記事：[法人税・法人住民税・法人事業税の違い](/posts/corporate-taxes-overview/)、[法人住民税の均等割とは](/posts/kintowari/)

@@ -80,6 +80,8 @@ draft: false
 
 [関連記事](/posts/small-business-mutual-aid/)
 
+[関連記事](/posts/officer-retirement-allowance/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -93,4 +95,3 @@ draft: false
 - 所得税法30条、所得税法施行令69条・70条
 - [財務省「令和7年度 税制改正の解説」所得税法等の改正（退職所得課税の見直し）](https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2025/explanation/PDF/p0077-0136.pdf)
 - [国税庁「令和8年分 法定調書の提出の手引」改正事項](https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/1-3.htm)
-- 関連記事：[役員退職金の計算と損金算入の時期](/posts/officer-retirement-allowance/)、[確定申告が必要な人（令和8年分）](/posts/kakutei-shinkoku-who-needs-2027/)

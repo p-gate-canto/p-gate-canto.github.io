@@ -32,6 +32,8 @@ draft: false
 
 減算の代表例は、納税充当金から支出した事業税等、減価償却超過額の当期認容額、受取配当等の益金不算入額です。
 
+[関連記事](/posts/sonkin-vs-keihi/)
+
 ## 留保と社外流出
 
 別表四の金額は、①総額、②留保、③社外流出の3つの列に分けて書きます。
@@ -120,4 +122,3 @@ draft: false
 
 - 法人税法2条18号、法人税法施行令9条
 - [国税庁 法人税申告書の記載の手引（別表五（一）利益積立金額及び資本金等の額の計算に関する明細書）](https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/02-07.pdf)
-- 関連記事：[損金と経費の違い](/posts/sonkin-vs-keihi/)、[交際費の1人1万円基準と中小法人の800万円枠](/posts/entertainment-expenses-10000yen/)、[減価償却とは](/posts/depreciation-basics/)

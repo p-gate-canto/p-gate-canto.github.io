@@ -84,6 +84,8 @@ draft: false
 
 [関連記事](/posts/jishakabu-hyoka/)
 
+[関連記事](/posts/business-succession-five-steps/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -98,4 +100,3 @@ draft: false
 - [国税庁「財産評価基本通達の一部改正について」（令和3年7月、現物出資等受入れ差額の趣旨説明）](https://www.nta.go.jp/law/joho-zeikaishaku/hyoka/2107xx/pdf/02.pdf)
 - [国税庁「財産評価基本通達の一部改正について」新旧対照表（186-2、38%）](https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka/kaisei/260300/pdf/01.pdf)
 - [国税庁 法人税率等の合計割合の内訳（令和8年4月1日以後）](https://www.nta.go.jp/law/joho-zeikaishaku/hyoka/r0803/pdf/01.pdf)
-- 関連記事：[自社株の評価方法](/posts/jishakabu-hyoka/)、[事業承継の進め方](/posts/business-succession-five-steps/)、[株式譲渡と事業譲渡、売り手の手取りはどちらが多いか](/posts/share-transfer-vs-business-transfer/)

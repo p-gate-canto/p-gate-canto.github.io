@@ -47,6 +47,8 @@ draft: false
 
 1〜4がレヴィンの解凍、5〜7が変化、8が再凍結に当たります。コッターは、危機意識が不十分なまま始めることを、変革が失敗する最大の原因の一つに挙げています。文化の定着を最後に置いている点も特徴です。
 
+[関連記事](/posts/organizational-culture-formation/)
+
 ## 変革への抵抗と対処
 
 変革への抵抗は、自分の利益が損なわれる不安、変革の目的への誤解や不信、変革の評価の違い、変化そのものへの耐性の低さから生まれます。コッターとシュレシンジャーは、抵抗への対処法として次の6つを挙げました。
@@ -88,6 +90,8 @@ draft: false
 
 [関連記事](/posts/organizational-commitment-socialization/)
 
+[関連記事](/posts/organization-theory-history/)
+
 ## 試験対策のポイント
 
 - **再凍結**：新しい状態を定着させること。「元の状態に戻す」は誤り
@@ -114,4 +118,3 @@ draft: false
 - Senge, P. M., *The Fifth Discipline*, Doubleday（1990年）
 - Nonaka, I. & Takeuchi, H., *The Knowledge-Creating Company*, Oxford University Press（1995年）
 - March, J. G., "Exploration and Exploitation in Organizational Learning", *Organization Science*, Vol. 2（1991年）
-- 関連記事：[組織文化の形成要因・機能・逆機能](/posts/organizational-culture-formation/)、[組織論の変遷](/posts/organization-theory-history/)

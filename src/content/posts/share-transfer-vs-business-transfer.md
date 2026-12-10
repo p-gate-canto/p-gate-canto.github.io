@@ -77,6 +77,8 @@ Aより約2,535万円多くなります。退職所得は2分の1課税で、1�
 
 出典：計算例は筆者作成（実効税率30%、他の所得なしの仮定）。
 
+[関連記事](/posts/business-valuation-methods/)
+
 ## Cを使うときの注意
 
 退職金の額は、勤続年数や最終報酬月額から見て相当な額である必要があります。不相当に高額な部分は会社の損金にならず、その分の税金の効果が消えます（「[役員退職金の計算と損金算入の時期](/posts/officer-retirement-allowance/)」）。
@@ -114,4 +116,3 @@ Aより約2,535万円多くなります。退職所得は2分の1課税で、1�
 - 租税特別措置法37条の10（一般株式等に係る譲渡所得等の課税の特例）、所得税法25条・30条・92条、法人税法34条・62条の8
 - [中小企業庁「中小M&Aガイドライン（第3版）」（2024年8月）](https://www.meti.go.jp/press/2024/08/20240830002/20240830002-d.pdf)
 - [財務省「令和8年度税制改正」パンフレット（極めて高い水準の所得に対する負担の適正化措置の見直し）](https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2026_pdf/zeisei26_all.pdf)
-- 関連記事：[M&Aの手法一覧](/posts/ma-methods-glossary/)、[企業価値評価の方法](/posts/business-valuation-methods/)、[デューデリジェンスの種類と範囲](/posts/due-diligence-types/)

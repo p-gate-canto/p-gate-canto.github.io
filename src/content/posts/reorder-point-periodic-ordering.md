@@ -62,6 +62,8 @@ draft: false
 
 [関連記事](/posts/inventory-turnover-days/)
 
+[関連記事](/posts/pq-abc-analysis/)
+
 ## 試験対策のポイント
 
 - 定量発注方式は「時期が不定期・量が一定」、定期発注方式は「時期が一定・量が毎回変わる」

@@ -71,6 +71,8 @@ DDで問題が見つかったとき、買い手が求めるのは価格の引下
 
 [関連記事](/posts/ma-methods-glossary/)
 
+[関連記事](/posts/business-valuation-methods/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -83,4 +85,3 @@ DDで問題が見つかったとき、買い手が求めるのは価格の引下
 
 - [中小企業庁「中小M&Aガイドライン（第3版）-第三者への円滑な事業引継ぎに向けて-」（2024年8月）](https://www.meti.go.jp/press/2024/08/20240830002/20240830002-d.pdf)
 - [中小企業庁「中小M&Aガイドライン」](https://www.chusho.meti.go.jp/zaimu/shoukei/m_and_a_guideline.html)
-- 関連記事：[企業価値評価の方法](/posts/business-valuation-methods/)、[中小M&Aガイドライン（第3版）の要点](/posts/sme-ma-guideline/)、[税務調査で指摘されやすいところ](/posts/zeimu-chosa-shiteki/)

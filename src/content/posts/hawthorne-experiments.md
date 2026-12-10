@@ -67,6 +67,8 @@ draft: false
 
 [関連記事](/posts/organization-theory-history/)
 
+[関連記事](/posts/organizational-culture-formation/)
+
 ## 試験対策のポイント
 
 - **照明実験**：物理的な作業条件と能率に、明確な相関はなかった
@@ -90,4 +92,3 @@ draft: false
 - Mayo, E., *The Human Problems of an Industrial Civilization*, Macmillan（1933年）
 - Roethlisberger, F. J. & Dickson, W. J., *Management and the Worker*, Harvard University Press（1939年）
 - Landsberger, H. A., *Hawthorne Revisited*, Cornell University（1958年）
-- 関連記事：[組織論の変遷](/posts/organization-theory-history/)、[組織文化の形成要因・機能・逆機能](/posts/organizational-culture-formation/)

@@ -82,6 +82,8 @@ draft: false
 
 [関連記事](/posts/revenue-recognition-tax-22-2/)
 
+[関連記事](/posts/tax-effect-accounting/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -97,4 +99,3 @@ draft: false
 - [国税庁「法人税基本通達等の一部改正について（法令解釈通達）の趣旨説明」（令和7年6月30日）](https://www.nta.go.jp/law/joho-zeikaishaku/hojin/250630/index.htm)
 - [国税庁 タックスアンサー No.6163 リース取引についての消費税の取扱いの概要](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6163.htm)
 - [国税庁 質疑応答事例「所有権移転外ファイナンス・リース取引について賃借人が分割控除している場合の残存リース料の取扱い」](https://www.nta.go.jp/law/shitsugi/shohi/16/23.htm)
-- 関連記事：[税効果会計とは](/posts/tax-effect-accounting/)、[減価償却とは](/posts/depreciation-basics/)

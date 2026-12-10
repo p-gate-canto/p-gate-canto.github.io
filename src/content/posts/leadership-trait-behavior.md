@@ -72,6 +72,8 @@ draft: false
 
 [関連記事](/posts/hawthorne-experiments/)
 
+[関連記事](/posts/human-models-evolution/)
+
 ## 試験対策のポイント
 
 - **特性理論**：普遍的な特性は見つからなかった。「特性理論で有効な資質が特定された」は誤り
@@ -95,4 +97,3 @@ draft: false
 - Likert, R., *New Patterns of Management*, McGraw-Hill（1961年）
 - 三隅二不二『リーダーシップ行動の科学』有斐閣（1978年）
 - Blake, R. R. & Mouton, J. S., *The Managerial Grid*, Gulf Publishing（1964年）
-- 関連記事：[人間観の変遷とは](/posts/human-models-evolution/)、[リーダーシップ理論② 状況・変革型](/posts/leadership-contingency-transformational/)

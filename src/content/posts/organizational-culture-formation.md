@@ -40,6 +40,8 @@ draft: false
 
 前の4つは、メンバーが接触し影響し合う機会が多いという条件です。5つ目の帰属意識の高揚は、会社が意図して働きかける施策である点が違います。社宅や寮、運動会、QCサークルなども、文化を強めるための施策として挙げられてきました。
 
+[関連記事](/posts/organization-theory-history/)
+
 ## シャインの3つのレベル
 
 シャインの整理では、組織文化は目に見えやすい順に3つのレベルに分かれます。
@@ -64,6 +66,8 @@ draft: false
 
 [関連記事](/posts/group-dynamics-groupthink/)
 
+[関連記事](/posts/hawthorne-experiments/)
+
 ## 試験対策のポイント
 
 - **形成要因の名前**：「相互依存性」「コミュニケーション・ネットワーク」と正式な名前で覚える。言い換えた選択肢でも見抜けるようにする
@@ -85,4 +89,3 @@ draft: false
 
 - 桑田耕太郎・田尾雅夫『組織論 補訂版』有斐閣アルマ（2010年）
 - Schein, E. H., *Organizational Culture and Leadership*, Jossey-Bass（1985年）
-- 関連記事：[ホーソン実験とは](/posts/hawthorne-experiments/)、[組織論の変遷](/posts/organization-theory-history/)、[心理的安全性とは](/posts/psychological-safety/)

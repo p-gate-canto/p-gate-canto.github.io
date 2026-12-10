@@ -82,6 +82,10 @@ draft: false
 
 実務の判断では、一時差異の大きさを見ます。引当金の否認や減価償却の償却超過額が小さい会社は、要領のままで決算書の読み方はほとんど変わりません。賞与引当金や退職給付引当金を大きく計上し、それが損金にならない会社は、指針に従って税効果会計を入れると、税引後利益が実態に近づきます。
 
+[関連記事](/posts/sme-accounting-guideline/)
+
+[関連記事](/posts/allowance-provisions-basics/)
+
 ## 申告書との関係
 
 法人税等調整額は会計上の費用（または収益）で、税務の所得には関係しません。このため、法人税申告書の別表四で加算・減算して打ち消し、繰延税金資産の残高は別表五（一）に記載されます。
@@ -106,4 +110,3 @@ draft: false
 - 中小企業の会計に関する検討会「中小企業の会計に関する基本要領」（2012年）
 - [中小機構 J-Net21「中小企業の会計に関する基本要領と中小企業の会計に関する指針」](https://j-net21.smrj.go.jp/support/publicsupport/2019030401.html)
 - [国税庁 法人税申告書の記載の手引（別表五（一））](https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/02-07.pdf)
-- 関連記事：[中小会計要領とは](/posts/sme-accounting-guideline/)、[引当金とは](/posts/allowance-provisions-basics/)、[損金と経費の違い](/posts/sonkin-vs-keihi/)

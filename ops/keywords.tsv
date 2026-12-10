@@ -266,3 +266,4 @@ ikuji-kyugyo-kyufu	育児休業給付 計算	育児休業給付金 67% 50%、出
 price-elasticity-demand	需要の価格弾力性 計算	価格弾力性 総収入、弾力性 1 中点、所得弾力性 交差弾力性	知りたい
 company-organs-design	機関設計 株式会社	公開会社 取締役会 必須、大会社 会計監査人、会計限定監査役	知りたい
 employee-resignation-procedures	退職 手続き	資格喪失届 5日以内、住民税 一括徴収 退職、退職者 源泉徴収票 1か月	知りたい
+pq-abc-analysis	P-Q分析 ABC分析 違い	P-Q分析 レイアウト、ABC分析 在庫管理、ECRS 対象	知りたい

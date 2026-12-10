@@ -94,6 +94,8 @@ draft: false
 
 [関連記事](/posts/income-walls-2026/)
 
+[関連記事](/posts/labor-share/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -109,4 +111,3 @@ draft: false
 - [厚生労働省「令和8年度業務改善助成金のご案内」](https://www.mhlw.go.jp/content/11200000/001693381.pdf)
 - [福井労働局「令和8年度 業務改善助成金 重要改正3ポイント」](https://jsite.mhlw.go.jp/fukui-roudoukyoku/content/contents/002779468.pdf)
 - 内閣官房・公正取引委員会「労務費の適切な転嫁のための価格交渉に関する指針」（2023年11月）
-- 関連記事：[値上げは利益をどれだけ動かすか](/posts/pricing-power/)、[労働分配率の計算と見方](/posts/labor-share/)、[給与計算の毎月の流れ](/posts/payroll-monthly-flow/)

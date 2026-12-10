@@ -31,6 +31,8 @@ draft: false
 
 この制限は、欠損金のある会社を買ってきて、すぐに合併や清算で欠損金だけを親会社で使う方法を防ぐためのものです。
 
+[関連記事](/posts/loss-carryforward-carryback/)
+
 ## 清算・合併・売却の比較
 
 | 方法 | 子会社の欠損金 | 支配関係5年以内の場合 | 主な手続き |
@@ -86,6 +88,8 @@ draft: false
 
 [関連記事](/posts/holding-company-stock-valuation/)
 
+[関連記事](/posts/ma-methods-glossary/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -99,4 +103,3 @@ draft: false
 - 法人税法25条の2・37条・57条・59条・61条の2・62条の7・132条の2、法人税法施行令112条、法人税基本通達9-4-1・12-1-5
 - 会社法471条・499条・789条・799条
 - [国税庁「平成22年度税制改正に係る法人税基本通達等の趣旨説明」（欠損金の引継ぎの制限、最後に支配関係があることとなった日）](https://www.nta.go.jp/law/joho-zeikaishaku/hojin/100630/01-07.htm)
-- 関連記事：[欠損金の繰越控除と繰戻し還付](/posts/loss-carryforward-carryback/)、[M&Aの手法一覧](/posts/ma-methods-glossary/)、[株式譲渡と事業譲渡、売り手の手取りはどちらが多いか](/posts/share-transfer-vs-business-transfer/)

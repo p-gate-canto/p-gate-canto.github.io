@@ -101,4 +101,3 @@ draft: false
 - 企業会計基準第29号「収益認識に関する会計基準」（企業会計基準委員会）
 - [国税庁「法人税基本通達等の一部改正について（法令解釈通達）の趣旨説明」（平成30年5月30日）](https://www.nta.go.jp/law/joho-zeikaishaku/hojin/180530/pdf/all.pdf)
 - [国税庁「収益認識に関する会計基準」への対応について〜法人税関係〜（平成30年5月）](https://www.nta.go.jp/publication/pamph/hojin/kaisei_gaiyo2018/pdf/001.pdf)
-- 関連記事：[引当金とは](/posts/allowance-provisions-basics/)、[別表四と別表五（一）の読み方](/posts/beppyo4-beppyo5-how-to-read/)、[税効果会計とは](/posts/tax-effect-accounting/)

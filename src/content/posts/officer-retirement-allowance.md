@@ -37,6 +37,8 @@ draft: false
 
 [関連記事](/posts/officer-total-compensation/)
 
+[関連記事](/posts/officer-pay-three-types/)
+
 ## 損金になる時期
 
 損金算入の時期は、株主総会の決議などで退職給与の額が具体的に確定した日の事業年度です。ただし、実際に支払った日の事業年度に、支払った額を損金経理した場合も認められます（法人税基本通達9-2-28）。
@@ -99,4 +101,3 @@ draft: false
 - [国税庁 タックスアンサー No.5203 役員の退職金の損金算入時期](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5203.htm)
 - [国税庁 法人税基本通達 第9章第2節第7款 退職給与](https://www.nta.go.jp/law/tsutatsu/kihon/hojin/09/09_02_07.htm)
 - [国税庁「令和8年分 法定調書の提出の手引」改正事項](https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/1-3.htm)
-- 関連記事：[定期同額給与・事前確定届出給与・業績連動給与の違い](/posts/officer-pay-three-types/)、[役員報酬と配当はどちらが得か](/posts/officer-pay-vs-dividend/)、[事業承継の進め方](/posts/business-succession-five-steps/)

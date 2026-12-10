@@ -32,6 +32,8 @@ draft: false
 
 外形標準課税の対象法人は、前事業年度に対象だった場合、法人税の中間申告が要らなくても法人事業税の中間申告が必要です（2025年4月以後に開始する事業年度から。「[外形標準課税の対象の拡大](/posts/gaikei-hyojun-kazei-expansion/)」）。
 
+[関連記事](/posts/tax-return-deadline-extension/)
+
 ## 消費税の中間申告
 
 | 直前の課税期間の確定消費税額（国税分） | 中間申告の回数 | 1回に納める額の目安 |
@@ -78,6 +80,8 @@ draft: false
 
 会社の11月末の中間納付と、社長個人の11月の予定納税は同じ月。役員報酬の受け取りと会社の資金の両方で準備が要ります。
 
+[関連記事](/posts/tax-deadlines-2026-12-to-2027-03/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -91,4 +95,3 @@ draft: false
 - 法人税法71条・72条、消費税法42条・43条、所得税法104条・111条
 - [国税庁 タックスアンサー No.6609 中間申告の方法と納付](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6609.htm)
 - [国税庁 タックスアンサー No.6611 任意の中間申告制度](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6611.htm)
-- 関連記事：[資金繰り表の作り方](/posts/cash-flow-forecast/)、[法人税の申告期限を1か月延ばす方法](/posts/tax-return-deadline-extension/)、[年末年始の税務の期限一覧](/posts/tax-deadlines-2026-12-to-2027-03/)

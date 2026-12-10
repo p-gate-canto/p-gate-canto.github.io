@@ -74,6 +74,8 @@ draft: false
 
 [関連記事](/posts/leadership-contingency-transformational/)
 
+[関連記事](/posts/organizational-culture-formation/)
+
 ## 試験対策のポイント
 
 - **グループシンク**：起きやすいのは凝集性が高い集団。「凝集性が低い集団で起きやすい」は誤り
@@ -98,4 +100,3 @@ draft: false
 - Moscovici, S. & Zavalloni, M., "The Group as a Polarizer of Attitudes", *Journal of Personality and Social Psychology*, Vol. 12（1969年）
 - スティーブン・P・ロビンス（髙木晴夫訳）『組織行動のマネジメント 新版』ダイヤモンド社（2009年）
 - Janis, I. L., *Victims of Groupthink*, Houghton Mifflin（1972年）、*Groupthink*, 2nd ed.（1982年）
-- 関連記事：[組織文化の形成要因・機能・逆機能](/posts/organizational-culture-formation/)、[ホーソン実験とは](/posts/hawthorne-experiments/)

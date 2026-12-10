@@ -9,6 +9,10 @@ tags:
 - 経営層向け
 - 経理担当者向け
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
+updates:
+- date: 2026-12-10
+  note: 事業承継特別保証のEBITDA有利子負債倍率の要件を10倍以内に訂正
 draft: false
 ---
 
@@ -42,7 +46,7 @@ draft: false
 | 営業運転資本回転期間 | （40 ＋ 25 － 15）÷（300 ÷ 12） | 2.0か月 |
 | 自己資本比率 | 60 ÷ 200 | 30.0% |
 
-EBITDA有利子負債倍率は、信用保証協会の事業承継特別保証が「15倍以内」を要件の一つにしている指標と同じ式です。
+EBITDA有利子負債倍率は、信用保証協会の事業承継特別保証が「10倍以内」を要件の一つにしている指標と同じ式です。
 
 [関連記事](/posts/financial-health-three-indicators/)
 
@@ -81,3 +85,4 @@ EBITDA有利子負債倍率の分母の「営業利益＋減価償却費」は�
 - [経済産業省「ローカルベンチマークについて」（2016年3月）](https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/summary.pdf)
 - [経済産業省「ローカルベンチマーク ガイドブック（企業編）」](https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/r_locaben_guidebook_kigyou.pdf)
 - [中小企業収益力改善支援研究会「収益力改善支援に関する実務指針」（2022年12月）](https://www.chusho.meti.go.jp/koukai/kenkyukai/shuuekiryokukaizen/shishin.pdf)
+- [中小企業庁「2026年版 中小企業施策利用ガイドブック」財務サポート（事業承継特別保証）](https://www.chusho.meti.go.jp/pamflet/g_book/2026/download/06zaimu.pdf)

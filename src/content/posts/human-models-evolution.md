@@ -56,6 +56,10 @@ draft: false
 
 業績の高い組織ほどシステム4に近いとし、それを支える仕組みとして連結ピンを提案しました。管理者は、自分が率いる集団の長であると同時に、上位の集団のメンバーでもあり、上下の集団をつなぐピンの役割を果たす、という考え方です。
 
+[関連記事](/posts/hawthorne-experiments/)
+
+[関連記事](/posts/motivation-theories/)
+
 ## 試験対策のポイント
 
 - **X理論・Y理論**：リーダーの行動ではなく、管理者の人間観。Y理論の管理は「統合と自己統制」
@@ -77,4 +81,3 @@ draft: false
 - McGregor, D., *The Human Side of Enterprise*, McGraw-Hill（1960年）
 - Argyris, C., *Personality and Organization*, Harper & Row（1957年）
 - Likert, R., *New Patterns of Management*, McGraw-Hill（1961年）、*The Human Organization*, McGraw-Hill（1967年）
-- 関連記事：[ホーソン実験とは](/posts/hawthorne-experiments/)、[モチベーション理論とは](/posts/motivation-theories/)、[リーダーシップ理論① 特性・行動](/posts/leadership-trait-behavior/)

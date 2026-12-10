@@ -74,6 +74,8 @@ NPVだけで決めず、確かめたいのは次の3点。
 
 [関連記事](/posts/small-depreciable-assets-40man/)
 
+[関連記事](/posts/subsidy-vs-grant/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】（筆者記入欄：顧問先でよくある質問や、現場での一言を1〜2行で入れる）
@@ -88,4 +90,3 @@ NPVだけで決めず、確かめたいのは次の3点。
 - [中小企業庁「中小企業経営強化税制」](https://www.chusho.meti.go.jp/keiei/kyoka/kyoka_zeisei.html)
 - [財務省「令和7年度税制改正」パンフレット（中小企業経営強化税制の拡充）](https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2025/02.html)
 - [農林水産省「中小企業投資促進税制」の案内](https://www.maff.go.jp/j/shokusan/attach/pdf/251224-33.pdf)
-- 関連記事：[補助金と助成金の違い](/posts/subsidy-vs-grant/)、[減価償却とは](/posts/depreciation-basics/)、[資金繰り表の作り方](/posts/cash-flow-forecast/)

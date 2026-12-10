@@ -64,6 +64,8 @@ draft: false
 
 新人にはやり方を細かく教え（S1）、少し慣れたら理由を説明して納得させ（S2）、一人でできるようになったら相談に乗り（S3）、任せられる段階では権限を渡す（S4）、という流れ。
 
+[関連記事](/posts/leadership-trait-behavior/)
+
 ## 変革型と交換型、サーバント・リーダーシップ
 
 バーンズは、報酬と引き換えに働きを求める交換型（取引型）リーダーシップと、部下の価値観や意識を変えて期待以上の成果を引き出す変革型リーダーシップを区別しました。バスは、変革型の要素として、理想化された影響（カリスマ性）、鼓舞する動機づけ、知的刺激、個別配慮の4つを挙げています。
@@ -102,4 +104,3 @@ draft: false
 - Bass, B. M., *Leadership and Performance Beyond Expectations*, Free Press（1985年）
 - Greenleaf, R. K., *Servant Leadership*, Paulist Press（1977年）
 - Kerr, S. & Jermier, J. M., "Substitutes for Leadership", *Organizational Behavior and Human Performance*, Vol. 22（1978年）
-- 関連記事：[リーダーシップ理論① 特性・行動](/posts/leadership-trait-behavior/)、[人間観の変遷とは](/posts/human-models-evolution/)
