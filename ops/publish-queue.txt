@@ -268,3 +268,23 @@ ikuji-kyugyo-kyufu
 innovation-types-au-model
 # 2026/12/10 追加（ユーザー承認：P-Q分析とABC分析の違い。ハルシネーション点検の契機になった論点）
 pq-abc-analysis
+# 2026/12/10 追加（ユーザー承認：年内365本）第2回の残り19本（実務10・受験生9。pq-abc-analysisと合わせて20本）
+life-insurance-deduction
+year-end-readjustment
+invoice-registration-cancel
+blue-return-application
+holiday-work-premium
+working-conditions-notice
+employment-insurance-10hours
+loan-repayment-methods
+promissory-note-abolition
+business-continuity-plan
+bad-debt-allowance-exam
+retirement-income-exam
+bad-debt-consumption-tax-exam
+average-wage-exam
+high-cost-medical-exam
+commuting-accident-exam
+senior-employment-continuation-exam
+line-balancing
+product-life-cycle

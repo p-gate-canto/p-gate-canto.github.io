@@ -267,3 +267,22 @@ price-elasticity-demand	需要の価格弾力性 計算	価格弾力性 総収�
 company-organs-design	機関設計 株式会社	公開会社 取締役会 必須、大会社 会計監査人、会計限定監査役	知りたい
 employee-resignation-procedures	退職 手続き	資格喪失届 5日以内、住民税 一括徴収 退職、退職者 源泉徴収票 1か月	知りたい
 pq-abc-analysis	P-Q分析 ABC分析 違い	P-Q分析 レイアウト、ABC分析 在庫管理、ECRS 対象	知りたい
+life-insurance-deduction	生命保険料控除 計算	生命保険料控除 6万円 23歳未満、新契約 旧契約	知りたい
+year-end-readjustment	年末調整 やり直し	年末調整後 扶養 異動、再調整 1月末	やりたい
+invoice-registration-cancel	インボイス 登録 やめる	登録の取消しを求める旨の届出書 期限、2年縛り	やりたい
+blue-return-application	青色申告承認申請書 期限	法人 設立 3か月、個人 開業 2か月	やりたい
+holiday-work-premium	休日出勤 割増賃金	法定休日 35%、所定休日 25%、振替休日 代休	知りたい
+working-conditions-notice	労働条件通知書 明示事項	2024年4月 改正、就業場所 業務の変更の範囲	やりたい
+employment-insurance-10hours	雇用保険 週10時間	雇用保険 適用拡大 2028年10月、加入条件	知りたい
+loan-repayment-methods	元金均等 元利均等 違い	利息総額 比較、返済方法 資金繰り	比べたい
+promissory-note-abolition	約束手形 廃止	2027年3月 電子交換所、でんさい、取適法 手形	知りたい
+business-continuity-plan	事業継続力強化計画	認定 メリット、防災・減災投資促進税制 期限	知りたい
+bad-debt-allowance-exam	貸倒引当金 繰入限度額	法定繰入率、一括評価 個別評価、税理士試験 法人税法	知りたい
+retirement-income-exam	退職所得 計算	退職所得控除、短期退職手当等、特定役員退職手当等	知りたい
+bad-debt-consumption-tax-exam	貸倒れ 消費税 控除	7.8/110、貸倒回収、税理士試験 消費税法	知りたい
+average-wage-exam	平均賃金 計算	最低保障額、控除期間、社労士試験 労働基準法	知りたい
+high-cost-medical-exam	高額療養費 自己負担限度額	令和8年8月 改正、多数回該当、世帯合算	知りたい
+commuting-accident-exam	通勤災害 範囲	逸脱 中断、日常生活上必要な行為、社労士試験 労災保険法	知りたい
+senior-employment-continuation-exam	高年齢雇用継続基本給付金	支給率 10%、支給限度額、社労士試験 雇用保険法	知りたい
+line-balancing	ラインバランシング 計算	サイクルタイム、編成効率、診断士 運営管理	知りたい
+product-life-cycle	製品ライフサイクル	導入期 成長期 成熟期 衰退期、診断士 企業経営理論	知りたい
