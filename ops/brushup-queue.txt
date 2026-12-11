@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-sonkin-vs-keihi
-3c-analysis
-financial-health-three-indicators
-contribution-margin-breakeven
-corporate-vs-competitive-strategy
-gensen-noki-tokurei
-gross-operating-ordinary-profit
-first-mover-advantage
-valley-of-death
-invoice-2wari-3wari-tokurei
-shindanshi-exam-structure
-withholding-payment-slip-year-end
-training-transfer
-iryohi-vs-self-medication
-kakutei-shinkoku-payment-2027
-corporate-taxes-overview
-csr-esg-sdgs-csv
-decision-making-simon-ansoff
-five-forces
-kintowari
 officer-pay-vs-dividend
 organization-theory-history
 porter-generic-strategies
