@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-officer-pay-vs-dividend
-organization-theory-history
-porter-generic-strategies
-strategy-basics-5p
-ir-framework
-online-course-completion
-kessan-mae-setsuzei
-officer-total-compensation
-domain-diversification
-economics-of-business
-family-business-models
-gensen-choshuhyo-vs-shiharai-chosho
-kotler-competitive-position
-mission-vision-value
-officer-pay-three-types
-swot-cross-swot
-vrio-core-competence
-withholding-10-21-vs-20-42
-withholding-20-42-vs-20-315
-cash-flow-statement-how-to-read
 company-car-sale-to-officer
 entertainment-expenses-10000yen
 simplified-tax-election-deadline
