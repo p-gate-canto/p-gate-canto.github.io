@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-company-car-sale-to-officer
-entertainment-expenses-10000yen
-simplified-tax-election-deadline
-statutory-reports-summary-2027
-takeover-defense-glossary
-70-20-10-model
-digital-skill-standard
-genai-research-caution
-learning-styles-myth
-primary-sources-research
-reading-survey-japan
-university-relearning
-credit-management-receivables
-housing-loan-deduction-2026
-inside-sales-division
-kakutei-shinkoku-who-needs-2027
-keihin-gendogaku
-sales-pipeline-management
-stp-analysis
-cash-flow-forecast
 guaranteed-loan-vs-proper-loan
 self-determination-theory
 effectuation
