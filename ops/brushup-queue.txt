@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-guaranteed-loan-vs-proper-loan
-self-determination-theory
-effectuation
-ma-methods-glossary
-management-purpose-plan
-ppm-sbu
-small-depreciable-assets-40man
-accrued-prepaid-expenses
-advance-fixed-salary-notification
-balance-sheet-how-to-read
-blue-return-deduction-2027
-bonus-withholding-calculation
-depreciable-assets-declaration
-depreciation-basics
-invoice-transitional-measure-70
-loss-carryforward-carryback
-salary-payment-report
-tax-return-deadline-extension
-what-is-competency
-year-end-bonus-deduction
 zeirishi-exam-structure
 education-training-benefit
 genai-learning-guardrails
