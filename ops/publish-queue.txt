@@ -288,3 +288,24 @@ commuting-accident-exam
 senior-employment-continuation-exam
 line-balancing
 product-life-cycle
+# 2026/12/14 追加（ユーザー承認：年内365本）第3回の20本（実務10・受験生10。12/16〜12/19に公開）
+furusato-limit
+kaji-anbun
+used-asset-useful-life
+dismissal-notice-exam
+dividend-discount-model
+inventory-valuation-method
+periodic-health-checkup
+stress-check-small-business
+sozei-koka-exam
+kokunen-exemption-exam
+wage-payment-five-principles
+asset-disposal-yushi-jokyaku
+dividend-credit-exam
+safety-health-management-exam
+gdp-three-approaches
+keieisha-hosho-guideline
+keiei-kakushin-keikaku
+life-insurance-exempt-exam
+teiji-kettei-exam
+shareholders-meeting-resolution

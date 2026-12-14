@@ -62,7 +62,8 @@
       "effectuation",
       "lean-startup",
       "csr-esg-sdgs-csv",
-      "business-continuity-plan"
+      "business-continuity-plan",
+      "keiei-kakushin-keikaku"
     ]
   },
   {
@@ -91,7 +92,10 @@
       "employee-resignation-procedures",
       "holiday-work-premium",
       "working-conditions-notice",
-      "employment-insurance-10hours"
+      "employment-insurance-10hours",
+      "wage-payment-five-principles",
+      "periodic-health-checkup",
+      "stress-check-small-business"
     ]
   },
   {
@@ -113,7 +117,8 @@
       "subsidy-vs-grant",
       "interim-tax-payments",
       "capital-reduction-merits-procedure",
-      "capex-tax-npv"
+      "capex-tax-npv",
+      "keieisha-hosho-guideline"
     ]
   },
   {
@@ -266,6 +271,7 @@
       "simplified-tax-election-deadline",
       "invoice-transitional-measure-70",
       "invoice-registration-cancel",
+      "kaji-anbun",
       "incorporation-criteria"
     ]
   },
@@ -273,8 +279,10 @@
     "name": "決算の基本",
     "posts": [
       "depreciation-basics",
+      "used-asset-useful-life",
       "accrued-prepaid-expenses",
-      "allowance-provisions-basics"
+      "allowance-provisions-basics",
+      "asset-disposal-yushi-jokyaku"
     ]
   },
   {
@@ -324,7 +332,8 @@
       "depreciation-declining-balance",
       "entertainment-expenses-exam",
       "officer-compensation-exam",
-      "bad-debt-allowance-exam"
+      "bad-debt-allowance-exam",
+      "sozei-koka-exam"
     ]
   },
   {
@@ -332,7 +341,9 @@
     "posts": [
       "income-tax-loss-offset-order",
       "retirement-income-exam",
+      "dividend-credit-exam",
       "inheritance-tax-total-calculation",
+      "life-insurance-exempt-exam",
       "small-residential-land-exam"
     ]
   },
@@ -341,7 +352,9 @@
     "posts": [
       "annual-paid-leave-rules",
       "flexible-working-hours-comparison",
-      "average-wage-exam"
+      "average-wage-exam",
+      "dismissal-notice-exam",
+      "safety-health-management-exam"
     ]
   },
   {
@@ -356,14 +369,17 @@
       "ikuji-kyugyo-kyufu",
       "high-cost-medical-exam",
       "commuting-accident-exam",
-      "senior-employment-continuation-exam"
+      "senior-employment-continuation-exam",
+      "kokunen-exemption-exam",
+      "teiji-kettei-exam"
     ]
   },
   {
     "name": "診断士 財務・会計",
     "posts": [
       "npv-irr-investment",
-      "wacc-capm"
+      "wacc-capm",
+      "dividend-discount-model"
     ]
   },
   {
@@ -376,8 +392,10 @@
       "surplus-analysis-deadweight-loss",
       "industrial-property-rights-comparison",
       "sme-definition-basic-act",
+      "gdp-three-approaches",
       "price-elasticity-demand",
-      "company-organs-design"
+      "company-organs-design",
+      "shareholders-meeting-resolution"
     ]
   },
   {
@@ -386,6 +404,7 @@
       "kakutei-shinkoku-who-needs-2027",
       "side-job-tax-return",
       "iryohi-vs-self-medication",
+      "furusato-limit",
       "furusato-nozei-one-stop-vs-kakutei",
       "housing-loan-deduction-2026",
       "kakutei-shinkoku-payment-2027"
@@ -482,6 +501,7 @@
       "beppyo4-beppyo5-how-to-read",
       "tax-effect-accounting",
       "revenue-recognition-tax-22-2",
+      "inventory-valuation-method",
       "cost-accounting-inventory-tax",
       "new-lease-accounting-tax"
     ]
