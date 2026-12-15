@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-zeirishi-exam-structure
-education-training-benefit
-genai-learning-guardrails
-handwritten-vs-typed-notes
-how-to-read-a-book
-speed-reading-science
-video-playback-speed
-brand-basics
-crm-adoption
-customer-lifetime-value
-freelance-act-sales-outsourcing
-furusato-nozei-one-stop-vs-kakutei
-marketing-mix-4p-4c
-pricing-power
-side-job-tax-return
-tokutei-denshi-mail-sales
-year-end-adjustment-2026
-dx-vs-digitalization
-electronic-transaction-data-storage
-saburoku-kyotei-overtime-limit
 turnover-rate-and-reasons
 work-rules-obligation
 ai-task-selection
