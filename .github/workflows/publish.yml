@@ -1,0 +1,91 @@
+# 毎日の定期公開：日ごとに決まるランダムな時刻（日本時間6〜21時台）に、公開キューの先頭から5本を公開する
+# 時刻の決め方は ops/publish_slot.py。毎時動いて、その日の時刻に達したら1回だけ公開する（同じ日の2回目は何もしない）
+# 公開したら deploy.yml を呼んで GitHub Pages に反映する（GITHUB_TOKEN の push ではデプロイが自動で動かないため）
+name: Daily publish
+
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+  # このワークフローや時刻の決め方を変えたときは、公開せずにビルドと表示チェックだけを試す
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish.yml'
+      - 'ops/publish_slot.py'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - id: slot
+        run: python3 ops/publish_slot.py ${{ github.event_name == 'push' && '--test' || '' }} >> "$GITHUB_OUTPUT"
+
+      - name: 公開の時刻まで待つ
+        if: steps.slot.outputs.go == 'true' && steps.slot.outputs.sleep != '0'
+        run: sleep ${{ steps.slot.outputs.sleep }}
+
+      - uses: actions/setup-node@v4
+        if: steps.slot.outputs.go == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 準備（依存・日本語フォント・Playwright）
+        if: steps.slot.outputs.go == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+          pip install -q playwright
+          npm ci
+
+      - name: 公開（キューの先頭から5本）
+        if: steps.slot.outputs.go == 'true' && steps.slot.outputs.mode == 'publish'
+        run: |
+          git pull -q --rebase origin main
+          python3 ops/publish.py --count 5 --date ${{ steps.slot.outputs.date }} --daily | tee /tmp/publish.log
+
+      - name: ビルドと表示チェック
+        if: steps.slot.outputs.go == 'true'
+        run: |
+          rm -rf node_modules/.astro
+          npm run build 2>&1 | tee /tmp/build.log
+          if grep -q '\[しおり\]' /tmp/build.log; then echo 'ビルドに「[しおり]」の警告があるため止めます'; exit 1; fi
+          python3 ops/check.py
+
+      - name: コミットとデプロイ
+        if: steps.slot.outputs.go == 'true' && steps.slot.outputs.mode == 'publish'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name p-gate-canto
+          git config user.email p-gate-canto@users.noreply.github.com
+          git add src/content/posts ops/last-daily-run.txt ops/published.log
+          if git diff --cached --quiet; then echo '変更なし'; exit 0; fi
+          D=$(echo '${{ steps.slot.outputs.date }}' | tr - /)
+          N=$(grep -c '^公開設定：' /tmp/publish.log || true)
+          if [ "$N" = "0" ]; then
+            git commit -q -m "定期公開（$D・公開キューが空）"
+          else
+            git commit -q -m "記事を公開（$D・${N}本）" -m "$(grep '^公開設定：' /tmp/publish.log | sed 's/^公開設定：//')"
+          fi
+          ok=0
+          for i in 1 2 3; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then ok=1; break; fi
+            sleep 20
+          done
+          if [ "$ok" != "1" ]; then echo 'push できませんでした'; exit 1; fi
+          if [ "$N" != "0" ]; then gh workflow run deploy.yml --ref main; fi
