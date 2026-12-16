@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-turnover-rate-and-reasons
-work-rules-obligation
-ai-task-selection
-business-flow-chart
-business-succession-five-steps
-monthly-closing-speed
-psychological-safety
-seven-wastes-office-work
-sme-accounting-guideline
-sme-ma-guideline
-maslow-hierarchy-of-needs
-adams-equity-theory
-cognitive-evaluation-theory
-expectancy-theory
-herzberg-two-factor-theory
-locke-goal-setting-theory
-inheritance-tax-total-calculation
-industrial-property-rights-comparison
-surplus-analysis-deadweight-loss
-allowance-provisions-basics
 sharoushi-exam-structure
 tax-deadlines-2026-12-to-2027-03
 what-is-skillset
