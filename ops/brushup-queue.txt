@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-sharoushi-exam-structure
-tax-deadlines-2026-12-to-2027-03
-what-is-skillset
-sleep-performance-principles
-ec-tokushoho-display
-homon-denwa-tokushoho
-sales-channel-jizokuka-hojokin
-selling-time-ratio
-toriteki-ho-price-negotiation
-inventory-turnover-days
-subsidy-vs-grant
-labor-productivity
-sme-security-basics
-capex-tax-npv
-due-diligence-types
-retirement-ideco-order
-hawthorne-experiments
-human-models-evolution
-leadership-contingency-transformational
-leadership-trait-behavior
 organizational-change-learning
 organizational-commitment-socialization
 organizational-culture-formation
