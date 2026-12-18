@@ -9,6 +9,7 @@
       "withholding-20-42-vs-20-315",
       "year-end-bonus-deduction",
       "company-car-sale-to-officer",
+      "officer-company-housing",
       "officer-retirement-allowance",
       "retirement-ideco-order",
       "small-business-mutual-aid",
@@ -21,6 +22,7 @@
       "withholding-10-21-vs-20-42",
       "withholding-20-42-vs-20-315",
       "gensen-noki-tokurei",
+      "juminzei-tokubetsu-choshu",
       "year-end-adjustment-2026",
       "life-insurance-deduction",
       "year-end-readjustment",
@@ -40,7 +42,8 @@
       "loss-carryforward-carryback",
       "tax-return-deadline-extension",
       "kessan-mae-setsuzei",
-      "gaikei-hyojun-kazei-expansion"
+      "gaikei-hyojun-kazei-expansion",
+      "stamp-tax-amount"
     ]
   },
   {
@@ -81,14 +84,17 @@
     "posts": [
       "work-rules-obligation",
       "saburoku-kyotei-overtime-limit",
+      "premium-wage-base",
       "social-insurance-expansion-part-time",
       "turnover-rate-and-reasons",
       "payroll-monthly-flow",
+      "statutory-three-ledgers",
       "income-walls-2026",
       "wage-increase-funding",
       "bonus-social-insurance",
       "monthly-wage-change-notice",
       "maternity-childcare-premium-exemption",
+      "child-nursing-leave-2025",
       "employee-resignation-procedures",
       "holiday-work-premium",
       "working-conditions-notice",
@@ -112,6 +118,7 @@
       "cash-flow-forecast",
       "financial-health-three-indicators",
       "guaranteed-loan-vs-proper-loan",
+      "loan-types-shosho-tegata-toza",
       "loan-repayment-methods",
       "promissory-note-abolition",
       "subsidy-vs-grant",
@@ -147,7 +154,8 @@
     "name": "売れる理由と値決め",
     "posts": [
       "brand-basics",
-      "pricing-power"
+      "pricing-power",
+      "pricing-methods-three"
     ]
   },
   {
@@ -265,11 +273,13 @@
   {
     "name": "個人事業主の申告とインボイス",
     "posts": [
+      "kaigyo-todoke",
       "blue-return-application",
       "blue-return-deduction-2027",
       "invoice-2wari-3wari-tokurei",
       "simplified-tax-election-deadline",
       "invoice-transitional-measure-70",
+      "zeikomi-zeinuki-keiri",
       "invoice-registration-cancel",
       "kaji-anbun",
       "incorporation-criteria"
@@ -330,6 +340,7 @@
       "dividend-received-deduction",
       "donation-deduction-limit",
       "depreciation-declining-balance",
+      "compression-subsidy-exam",
       "entertainment-expenses-exam",
       "officer-compensation-exam",
       "bad-debt-allowance-exam",
@@ -342,9 +353,11 @@
       "income-tax-loss-offset-order",
       "retirement-income-exam",
       "dividend-credit-exam",
+      "ichiji-shotoku-exam",
       "inheritance-tax-total-calculation",
       "life-insurance-exempt-exam",
-      "small-residential-land-exam"
+      "small-residential-land-exam",
+      "sojiso-kojo-exam"
     ]
   },
   {
@@ -352,6 +365,7 @@
     "posts": [
       "annual-paid-leave-rules",
       "flexible-working-hours-comparison",
+      "break-time-exam",
       "average-wage-exam",
       "dismissal-notice-exam",
       "safety-health-management-exam"
@@ -362,6 +376,7 @@
     "posts": [
       "rosai-insurance-benefits",
       "koyo-hoken-basic-allowance",
+      "reemployment-allowance-exam",
       "sickness-maternity-allowance",
       "old-age-basic-pension-amount",
       "labor-insurance-annual-renewal",
@@ -371,13 +386,16 @@
       "commuting-accident-exam",
       "senior-employment-continuation-exam",
       "kokunen-exemption-exam",
-      "teiji-kettei-exam"
+      "izoku-kiso-nenkin-exam",
+      "teiji-kettei-exam",
+      "nini-keizoku-exam"
     ]
   },
   {
     "name": "診断士 財務・会計",
     "posts": [
       "npv-irr-investment",
+      "payback-period-exam",
       "wacc-capm",
       "dividend-discount-model"
     ]
@@ -388,11 +406,13 @@
       "reorder-point-periodic-ordering",
       "pq-abc-analysis",
       "line-balancing",
+      "johnson-rule-exam",
       "product-life-cycle",
       "surplus-analysis-deadweight-loss",
       "industrial-property-rights-comparison",
       "sme-definition-basic-act",
       "gdp-three-approaches",
+      "is-lm-exam",
       "price-elasticity-demand",
       "company-organs-design",
       "shareholders-meeting-resolution"

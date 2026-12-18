@@ -309,3 +309,24 @@ keiei-kakushin-keikaku
 life-insurance-exempt-exam
 teiji-kettei-exam
 shareholders-meeting-resolution
+# 2026/12/18 追加（ユーザー承認：年内365本）第4回の20本（実務10・受験生10。12/20〜12/23に公開）
+kaigyo-todoke
+statutory-three-ledgers
+ichiji-shotoku-exam
+break-time-exam
+payback-period-exam
+juminzei-tokubetsu-choshu
+premium-wage-base
+compression-subsidy-exam
+reemployment-allowance-exam
+pricing-methods-three
+officer-company-housing
+child-nursing-leave-2025
+sojiso-kojo-exam
+izoku-kiso-nenkin-exam
+johnson-rule-exam
+stamp-tax-amount
+zeikomi-zeinuki-keiri
+loan-types-shosho-tegata-toza
+nini-keizoku-exam
+is-lm-exam
