@@ -9,10 +9,12 @@ tags:
 - 経営層向け
 - 実務家向け
 pubDate: 2026-11-22
+updatedDate: 2026-12-19
+updates:
+- date: 2026-12-19
+  note: 自分の得意な学び方（耳か目か）に合わせても理解は上がらなかった実験（Rogowsky ほか 2015・2016）の節を追記しました。
 draft: false
 ---
-## 結論
-
 > 結論：オーディオブックで聞いても、目で読んでも、理解の差は全体としてはほとんどありません。46の研究をまとめた2022年のメタ分析は、聞くことと読むことの理解に、はっきりした差を見いだしませんでした。
 >
 > ただし、自分のペースで読める場合と、書かれていないことを推し量る理解（推論）が要る場合は、目で読むほうが有利でした。聞いている間は注意がそれやすいという実験もあります。物語や概要は耳で、専門書や考えながら読む本は目で、と使い分けるのが、研究の結果に沿った使い方です。
@@ -44,6 +46,20 @@ draft: false
 
 結果は、聞いているときが最も注意がそれやすく、声に出して読むときが最もそれにくい、というものでした。聞いた文章は、記憶のテストの成績も、内容への興味も、最も低い結果。ながら聞きでは、気づかないうちに内容が抜けていきます。
 
+## 「耳で覚えるタイプ」なら、聞くほうが分かる？
+
+自分は耳から入るほうが覚えやすい。そう感じている人が、その感覚に合わせて聞く読書を選んでも、理解が上がるとは限りません。
+
+アメリカのロゴウスキーらは2015年、参加者の学び方の好み（聞くのが得意か、読むのが得意か）を質問紙で調べたうえで、同じノンフィクションの本の一部を、オーディオブックで聞く組と電子書籍で読む組に分けました。
+
+理解のテストは、終えた直後と2週間後の2回です。どちらの時点でも、好みに合った方法で学んだ人ほど成績が高い、という関係は見られませんでした。好みと、聞いて理解する力・読んで理解する力との間にも、はっきりした関係は出ていません。
+
+同じ研究者らは2016年に、91人を、聞く組・読む組・聞きながら読む組の3つに分けた実験も報告しました。本の序文と1章を使い、直後と2週間後に理解を確かめた結果、3つの組の間に統計的な差はありませんでした。
+
+聞くか読むかは、自分のタイプより、本の種類と、戻って読み直す必要があるかで決めるほうが、研究の結果に沿っています。
+
+[関連記事](/posts/learning-styles-myth/)
+
 ## 耳で聞くか、目で読むか、どちらを選ぶ？
 
 | 向いている読み方 | 読むもの・場面 |
@@ -64,12 +80,10 @@ draft: false
 
 > 補足：【実務メモ】筆者は、移動中や運動中は、あえて何も聞かずに考えごとをする時間にしています。経営のことを考える時間です。耳で聞く読書は便利ですが、すき間の時間をすべてインプットで埋めない、という使い方もあります。
 
-## ひとことで言うと
-
-> ポイント：オーディオブックと目で読む読書の理解は、全体ではほぼ同じです。ただ、自分のペースで読める場合と推論が要る理解では目で読むほうが有利で、聞いているときは注意がそれやすい。物語や概要は耳、考える本は目、と使い分けます。
-
 ## 参考資料
 
 - [Clinton-Lisell, V.（2022）"Listening Ears or Reading Eyes: A Meta-Analysis of Reading and Listening Comprehension Comparisons", Review of Educational Research.](https://doi.org/10.3102/00346543211060871)（46の研究、4,687人。オンライン公開は2021年12月）
 - [Varao Sousa, T. L., Carriere, J. S. A., & Smilek, D.（2013）"The Way We Encounter Reading Material Influences How Frequently We Mind Wander", Frontiers in Psychology, 4, 892.](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00892/pdf)
 - [Clinton-Lisell, V.（2023）"Does Reading while Listening to Text Improve Comprehension Compared to Reading Only? A Systematic Review and Meta-Analysis", Educational Research: Theory and Practice, 34(3), 133–155.](https://files.eric.ed.gov/fulltext/EJ1403866.pdf)（30の研究、1,945人）
+- [Rogowsky, B. A., Calhoun, B. M., & Tallal, P.（2015）"Matching Learning Style to Instructional Method: Effects on Comprehension", Journal of Educational Psychology.](https://doi.org/10.1037/a0037478)
+- [Rogowsky, B. A., Calhoun, B. M., & Tallal, P.（2016）"Does Modality Matter? The Effects of Reading, Listening, and Dual Modality on Comprehension", SAGE Open, 6(3).](https://doi.org/10.1177/2158244016669550)（91人）

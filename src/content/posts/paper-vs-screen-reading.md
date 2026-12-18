@@ -10,10 +10,12 @@ tags:
 - 経理担当者向け
 - 実務家向け
 pubDate: 2026-11-22
+updatedDate: 2026-12-19
+updates:
+- date: 2026-12-19
+  note: タブレットや電子書籍リーダーと紙を比べた49の研究のメタ分析（Salmerón ほか 2024）の節を追記しました。
 draft: false
 ---
-## 結論
-
 > 結論：同じ文章なら、紙で読んだほうが画面で読むより理解がやや高くなります。2018年に54の研究をまとめたメタ分析は、この画面の不利を確かめました。差は小さいものの、研究のやり方を変えても同じ向きに出ています。
 >
 > 差が広がるのは、読む時間が限られているときと、説明的な文章（報告書、解説、契約書など）を読むときです。物語だけを読む研究では差がありませんでした。仕事の大事な資料ほど、紙で読むか、画面なら時間に追われずに読むのが安全です。
@@ -22,11 +24,7 @@ draft: false
 
 スペインのバレンシア大学のデルガド、サルメロンらは、2000年から2017年までに発表された、紙と画面で同じ文章を読ませて理解を比べた研究を集めました。対象は54の研究で、参加者は合わせて17万1,055人です。
 
-| 項目 | 内容 |
-|---|---|
-| 対象の研究 | 参加者を紙と画面に分けた研究38、同じ人に両方で読ませた研究16 |
-| 結果 | どちらの研究の形でも、紙のほうが理解が高い（効果量 g = −0.21） |
-| 意味 | 差は小さいが、一貫して紙が有利 |
+内訳は、参加者を紙と画面に分けた研究が38、同じ人に両方で読ませた研究が16。どちらの形の研究でも、紙のほうが理解が高いという結果でした（効果量 g = −0.21）。
 
 効果量0.21は、教育の研究では小さめの差にあたります。ただ、何度読んでも同じ向きに出る差なので、大量の資料を読む仕事では積み重なります。
 
@@ -48,6 +46,16 @@ draft: false
 
 2019年のメタ分析では、自分がどれだけ理解できたかの見積もりが、紙で読んだときのほうが正確だったことも報告されています。画面では、わかったつもりで読み終えやすい、ということです。
 
+## タブレットや電子書籍リーダーでも同じ？
+
+手に持って読む端末に絞ったメタ分析もあります。サルメロンらは2024年、タブレットや電子書籍リーダーと紙で同じ文章の理解を比べた49の研究をまとめました。
+
+結果は、ここでも紙がわずかに有利でした。効果量は、参加者を分けた研究で g = −0.11、同じ人に両方で読ませた研究で −0.10。2018年のメタ分析より小さな差です。
+
+差が出るかどうかは、読む人と読む場面で分かれました。大学生では紙の有利が見られた（g = −0.23）一方、小学校から高校までの児童・生徒では差がありません。
+
+一人ずつ読ませた研究では紙が有利で、集団で読ませた研究では差がない、という結果も出ています。ページをめくる形かスクロールか、タブレットか電子書籍リーダーかといった端末側の違いは、差の大きさと関係していませんでした。
+
 ## 紙と画面はどう使い分ける？
 
 | 読むもの | 向いている読み方 | 理由 |
@@ -67,12 +75,9 @@ draft: false
 
 > 補足：【実務メモ】筆者は、条文や通達も画面で読み、要点をメモにしています。印刷はしません。本文で挙げた、画面で読むときの補い方（要点を自分の言葉で書き出す）と同じ方法です。
 
-## ひとことで言うと
-
-> ポイント：紙のほうが画面より理解がやや高く、時間が限られるときと説明的な文章で差が広がります。物語なら差はありません。大事な資料は紙で読むか、画面なら時間をとって読み、要点を書き出して理解を確かめるのが安全です。
-
 ## 参考資料
 
 - [Delgado, P., Vargas, C., Ackerman, R., & Salmerón, L.（2018）"Don't Throw Away Your Printed Books: A Meta-Analysis on the Effects of Reading Media on Reading Comprehension", Educational Research Review, 25, 23–38.](https://www.uv.es/lasalgon/papers/Delgado%202018%20dont%20throw%20away%20your%20printed%20books.pdf)（54の研究、171,055人）
 - [Clinton, V.（2019）"Reading from Paper Compared to Screens: A Systematic Review and Meta-Analysis", Journal of Research in Reading, 42(2), 288–325.](https://doi.org/10.1111/1467-9817.12269)（33の研究、2,799人）
 - [Delgado, P., & Salmerón, L.（2021）"The Inattentive On-Screen Reading: Reading Medium Affects Attention and Reading Comprehension under Time Pressure", Learning and Instruction, 71, 101396.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7463273)（大学生140人）
+- [Salmerón, L., Altamura, L., Delgado, P., Karagiorgi, A., & Vargas, C.（2024）"Reading Comprehension on Handheld Devices versus on Paper: A Narrative Review and Meta-Analysis of the Medium Effect and Its Moderators", Journal of Educational Psychology, 116(2), 153–172.](https://doi.org/10.1037/edu0000830)（49の研究）

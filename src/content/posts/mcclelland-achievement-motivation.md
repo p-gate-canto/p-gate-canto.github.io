@@ -10,11 +10,17 @@ tags:
 exam:
 - 企業経営理論
 pubDate: 2026-12-04
+updatedDate: 2026-12-19
+updates:
+- date: 2026-12-19
+  note: 『達成動機』（1961年）の国際比較と、インドのカキナダでの達成動機の訓練（McClelland & Winter, 1969）の節を追記しました。
 draft: false
 ---
 > 結論：マクレランドの達成動機理論は、仕事の場面で働く欲求として、達成欲求・権力欲求・親和欲求の3つに注目し、その強さは人によって違い、生まれつきではなく経験で身につくとした理論です。達成欲求の強い人は、難しすぎず易しすぎない目標を、自分の責任で達成することを好みます。
 
-アメリカの心理学者マクレランドが、1961年の著書 *The Achieving Society*（邦訳『達成動機』1971年）などで示しました。欲求理論、達成動機説とも呼ばれます。後に、失敗や困難を避けたい回避欲求を加えて説明されることもあります。
+アメリカの心理学者マクレランドが、1961年の著書 *The Achieving Society*（邦訳『達成動機』1971年）などで示しました。
+
+欲求理論、達成動機説とも呼ばれ、後に、失敗や困難を避けたい回避欲求を加えて説明される場合もあります。内容理論の中での位置は「[モチベーション理論とは](/posts/motivation-theories/)」の一覧にまとめています。
 
 ## 達成動機理論とは？
 
@@ -28,9 +34,9 @@ draft: false
 
 出典：McClelland, D. C.（1961年）、McClelland & Burnham（1976年）をもとに作成。
 
-## 達成欲求の強い人の特徴
+## 達成欲求の強い人はどんな特徴がある？
 
-達成欲求の強い人は、成功の確率が中くらいの課題を好みます。易しすぎる課題では達成感がなく、難しすぎる課題では運に左右され、自分の力で達成したと感じられないからです。
+達成欲求の強い人は、成功の確率が中くらいの課題を好みます。易しすぎる課題では達成感がない。難しすぎる課題では結果が運に左右され、自分の力で達成したと感じられない。そのため、中くらいの難しさが最も手応えを得やすいというわけです。
 
 また、結果のすぐのフィードバックを求め、他人に任せるより自分の責任で成果を出せる状況を好みます。営業や起業のように、成果が数字ですぐ分かり、自分の工夫が結果に表れる仕事で力を発揮しやすいタイプです。
 
@@ -46,6 +52,18 @@ draft: false
 
 [関連記事](/posts/maslow-hierarchy-of-needs/)
 
+## 達成動機は社会の経済や訓練とどう結びつく？
+
+1961年の *The Achieving Society* は、個人だけでなく、社会全体の達成動機を扱った本です。マクレランドは、1925年の21か国の子ども向けの本に、達成をテーマにした話がどれだけ出てくるかを数えました。その多さは、1950年の各国の経済の発展と相関していました。
+
+欲求が経験で身につくなら、訓練で高められるはずです。この考えを現地で試したのが、マクレランドとウィンターの *Motivating Economic Achievement*（1969年）です。
+
+インドのカキナダで、地元の経営者など約50人に達成動機を高める訓練を4回の講座で行い、規模や言葉の似た近くの町ラージャムンドリーでは訓練をせずに比べました。
+
+1982年のインタビューでマクレランドは、2年後には訓練を受けた人たちのほうが明らかに事業で成果を上げていたと振り返っています。同時に、その差は偶然や、調査チームがカキナダに向けた注目の大きさによるという批判がありうることも認めていました。
+
+[関連記事](/posts/alderfer-erg-theory/)
+
 ## 試験対策のポイント
 
 - 3つの欲求は達成・権力・親和。生存・関係・成長（ERG理論）との取り違えに注意
@@ -60,6 +78,7 @@ draft: false
 ## 参考資料
 
 - McClelland, D. C., *The Achieving Society*, Van Nostrand（1961年）
+- McClelland, D. C. & Winter, D. G., *Motivating Economic Achievement*, Free Press（1969年）
 - McClelland, D. C. & Burnham, D. H., "Power Is the Great Motivator", *Harvard Business Review*（1976年）
-
-[関連記事](/posts/motivation-theories/)
+- Engeser, S., Hollricher, I. & Baumann, N., "The Stories Children's Books Tell Us: Motive-Related Imagery in Children's Books and their Relation to Academic Performance and Crime Rates", *Journal of Research in Personality*（2013年）
+- Blanck, P., Interview with David C. McClelland（1982年1月29日）, Masters Series on Field Research

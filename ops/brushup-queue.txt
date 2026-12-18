@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-organizational-change-learning
-organizational-commitment-socialization
-organizational-culture-formation
-alderfer-erg-theory
-mcclelland-achievement-motivation
-mcgregor-theory-x-y
-income-tax-loss-offset-order
-sickness-maternity-allowance
-old-age-basic-pension-amount
-reorder-point-periodic-ordering
-sme-definition-basic-act
-effective-study-methods
-social-insurance-expansion-part-time
-study-time-working-adults
-ai-tutor-learning
-audiobook-comprehension
-paper-vs-screen-reading
-relearning-statistics-japan
-spin-selling
-business-valuation-methods
 holding-company-stock-valuation
 officer-retirement-allowance
 share-transfer-vs-business-transfer
