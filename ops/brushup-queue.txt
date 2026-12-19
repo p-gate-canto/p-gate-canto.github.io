@@ -1,25 +1,5 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-holding-company-stock-valuation
-officer-retirement-allowance
-share-transfer-vs-business-transfer
-subsidiary-liquidation-merger
-wage-increase-funding
-group-dynamics-groupthink
-motivation-theories
-competency-vs-skillset
-adult-learning-theory
-conscientiousness-work-performance
-deliberate-practice-expertise
-feedback-debrief-science
-goal-setting-theory
-habit-formation-systems
-high-performer-science
-high-performer-teamwork
-job-performance-predictors
-multitasking-attention-residue
-recovery-from-work-science
-keihyo-ho-advertising
 net-promoter-score
 depreciation-declining-balance
 dividend-received-deduction

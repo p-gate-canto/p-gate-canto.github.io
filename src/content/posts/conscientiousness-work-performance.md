@@ -11,8 +11,6 @@ tags:
 pubDate: 2026-11-22
 draft: false
 ---
-## 結論
-
 > 結論：誠実性（勤勉性とも訳されます）は、計画を立て、やるべきことを最後までやり、約束を守る傾向のこと。性格の5つの因子の中で、職種を問わず最も安定して仕事の成果と結びついてきた特徴です。ただし効き目は小さく、2022年の見直しでは相関0.19でした。
 >
 > 性格は大人になってからも少しずつ変わりますが、その変化はゆっくりです。誠実性の高い人が自然にしている行動を、計画や仕組みとして先に取り入れる。そのほうが早く成果に届きます。
@@ -23,6 +21,8 @@ draft: false
 
 誠実性は、英語のconscientiousnessの訳。中身は、身の回りや仕事を整える秩序、手を抜かない勤勉さ、誘惑に流されない自己規律、目標に向かう達成への意欲、任されたことに対する責任感などです。
 
+代表的な性格検査のNEO-PI-R（コスタとマクレー、1992年）は、誠実性を6つの側面に分けて測ります。自分はやればできるという有能感、秩序、決まりや義務を守る良心性、達成への努力、自己鍛錬、行動の前に考える慎重さの6つです。
+
 日本語の「誠実」から連想する、正直さや人柄の良さとは少し違います。「きちんとしている」「最後までやり抜く」に近い意味だと考えると、ずれません。
 
 ## どの職種でも成果と結びつく？
@@ -30,6 +30,8 @@ draft: false
 性格と仕事の成果の関係を大きく整理したのが、バリックとマウントが1991年に発表したメタ分析です。5つの職種のグループ（専門職、警察官、管理職、営業職、熟練・半熟練の現場職）と、3種類の成果の物差し（仕事の熟達度、研修での成績、昇進や給与などの人事記録）について、多くの研究をまとめました。
 
 結果は、誠実性だけが、すべての職種、すべての物差しで一貫して成果と関係していたというもの。外向性は、人と接する管理職と営業職で成果と関係していましたが、ほかの因子の関係は職種や物差しによってまちまちでした。
+
+職種を問わず「外向的な人ほど成果を出す」とまでは言えない、ということです。
 
 この分析の専門職には、技術者、建築家、弁護士、会計士、教師、医師などが含まれています。経理や税務の仕事も、誠実性が効く職種の側に入ると見てよいはずです。
 
@@ -39,7 +41,9 @@ draft: false
 
 ただし、効き目の大きさには注意が要ります。採用の研究を見直したサケットらの2022年の推定では、性格検査で測った誠実性と仕事の成果の相関は0.19でした。
 
-2乗すると約0.04。成果の違いのうち、誠実性で説明できるのは4%ほどです。小さいけれど、どの仕事でも効く。誠実性の位置づけは、この一言に尽きます。
+2乗すると約0.04。成果の違いのうち、誠実性で説明できるのは4%ほどです。残りの96%は、知識や技能、経験、職場の環境など、誠実性以外の要因による違いです。
+
+誠実性が低いからといって成果を出せないわけではない。小さいけれど、どの仕事でも効く。誠実性の位置づけは、この一言に尽きます。
 
 なぜどの仕事でも効くのか。誠実性の高い人は、計画を立て、手を抜かず、途中でやめずに続けるため、どの仕事でも少しずつ差が積み上がる、と説明されています。仕事の中身を問わない取り組み方の差だからこそ、職種を越えて表れるわけです。
 
@@ -81,28 +85,15 @@ draft: false
 
 この考え方は、コンピテンシーの評価と同じ。行動を評価する理由は「[コンピテンシーとは](/posts/what-is-competency/)」でも触れています。
 
-## よくある誤解は？
-
-### 「誠実性が低い人は成果を出せない」
-
-誠実性で説明できる成果の違いは4%ほどで、残りの大部分は知識、技能、経験、環境などで決まります。性格の弱点は、仕組みでかなり補えます。
-
-### 「外向的な人ほど成果を出す」
-
-1991年の分析で外向性が成果と関係していたのは、人と接する管理職と営業職でした。それ以外の職種では、はっきりした関係は見られていません。
-
 ## 実務メモ
 
 > 補足：【実務メモ】筆者は、その日にやることを朝いちばんに書き出してから仕事を始めています。表の1行目の「やることを書き出して計画する」を、毎朝の決まった手順にした形です。
-
-## ひとことで言うと
-
-> ポイント：誠実性は、どの職種でも成果と結びつく、効き目は小さいけれど安定した性格の特徴です。性格はゆっくりしか変わらないので、誠実な人の行動（計画、早めの着手、確認）を仕組みとして先に取り入れます。
 
 ## 参考資料
 
 - Barrick, M. R., & Mount, M. K.（1991）"The Big Five Personality Dimensions and Job Performance: A Meta-Analysis", Personnel Psychology, 44(1), 1–26.
 - Barrick, M. R., Mount, M. K., & Judge, T. A.（2001）"Personality and Performance at the Beginning of the New Millennium: What Do We Know and Where Do We Go Next?", International Journal of Selection and Assessment, 9(1–2), 9–30.（15のメタ分析をまとめ直したもの）
 - Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F.（2022）"Revisiting Meta-Analytic Estimates of Validity in Personnel Selection: Addressing Systematic Overcorrection for Restriction of Range", Journal of Applied Psychology, 107(11), 2040–2068.
+- Costa, P. T., Jr., & McCrae, R. R.（1992）Revised NEO Personality Inventory (NEO PI-R) and NEO Five-Factor Inventory (NEO-FFI) Professional Manual, Psychological Assessment Resources.
 - Roberts, B. W., Walton, K. E., & Viechtbauer, W.（2006）"Patterns of Mean-Level Change in Personality Traits Across the Life Course: A Meta-Analysis of Longitudinal Studies", Psychological Bulletin, 132(1), 1–25.
 - Roberts, B. W., Luo, J., Briley, D. A., Chow, P. I., Su, R., & Hill, P. L.（2017）"A Systematic Review of Personality Trait Change Through Intervention", Psychological Bulletin, 143(2), 117–141.（207の研究）

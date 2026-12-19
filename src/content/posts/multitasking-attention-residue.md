@@ -9,10 +9,12 @@ tags:
 - 経営層向け
 - 実務家向け
 pubDate: 2026-11-22
+updatedDate: 2026-12-20
+updates:
+- date: 2026-12-20
+  note: メールやチャットの通知に応じた後、元の作業に戻るまでの時間を記録した研究の節を追記しました（Iqbal & Horvitz 2007、CHI 2007）。
 draft: false
 ---
-## 結論
-
 > 結論：マルチタスクは効率が悪いやり方です。人は考える仕事を2つ同時には進められず、実際には素早く切り替えているだけ。切り替えるたびに時間を失い、その時間は仕事が複雑なほど長くなります。
 >
 > しかも、切り替えた後も前の仕事に注意が残ります（注意残余）。集中力を上げるには、気合いより、切り替えの回数を減らすこと。やむを得ず切り替えるときは、どこから再開するかを1分でメモしてから移ります。
@@ -39,11 +41,21 @@ draft: false
 
 ただし、中断された人は、ストレス、いら立ち、時間に追われる感覚、労力の感覚がいずれも高くなっていました。中断の分を取り戻そうと速く働き、その代わりに疲れを払っている、という構図です。
 
-職場の実態はどうか。マークらが2005年に発表した研究では、ある会社の管理職、財務アナリスト、ソフトウェア開発者の24人を細かく観察しました。仕事のまとまりの57%が途中で中断され、多くはその日のうちに再開されたものの、再開までに2つ以上の別の作業が挟まっていました。
+職場の実態はどうか。マークらが2005年に発表した研究では、ある会社の管理職、財務アナリスト、ソフトウェア開発者の24人を細かく観察しています。仕事のまとまりの57%が途中で中断され、多くはその日のうちに再開されたものの、再開までに2つ以上の別の作業が挟まっていました。
+
+## 通知に応じた後、元の仕事に戻るまでどれだけかかる？
+
+イリノイ大学のイクバルとマイクロソフト・リサーチのホービッツが2007年に発表した研究は、マイクロソフトのプログラム・マネージャー、事務職、研究者、ソフトウェア開発者の27人を対象に、パソコンの操作を2週間記録しました。
+
+メールの通知に応じた後、元の仕事のアプリに戻るまでの時間は平均で約9分半、チャットの通知では約8分。メールにすぐ返信した場合は、戻るまでに平均7〜8個のほかのアプリを行き来していました。通知の27%では、元の作業に戻るまでに2時間を超えています。
+
+戻りやすさを左右したのは、元の作業の画面が見えているかどうかでした。画面の4分の3以上が見えていた作業は、4分の1未満しか見えていなかった作業より、早く再開されていました。
+
+通知1回の損は、返事を書く数十秒では済まないということです。元の作業の画面を閉じずに見える所に残しておくことも、再開メモと同じく、戻る手がかりになります。
 
 ## 同時にこなす人ほど気が散りやすい？
 
-スタンフォード大学のオフィール、ナス、ワグナーが2009年に発表した研究は、メールや動画、チャットなど複数のメディアを日常的に同時に使う学生と、あまり使わない学生を比べました。
+スタンフォード大学のオフィール、ナス、ワグナーが2009年に発表した研究は、メールや動画、チャットなど複数のメディアを日常的に同時に使う学生と、あまり使わない学生を比べたものです。
 
 よく同時に使う学生ほど、課題に関係のない情報に気を取られやすく、意外なことに、課題の切り替えの成績も低いという結果でした。マルチタスクに慣れているはずの人ほど、切り替えが下手だった、という逆転。
 
@@ -79,15 +91,13 @@ draft: false
 
 部下に考える仕事を任せるなら、会議や問い合わせのない時間帯をチームで決めておく。質問は、急ぎでなければ時刻を決めてまとめて受ける。個人の工夫だけでは守れない時間を、仕組みで守ります。
 
+[関連記事](/posts/recovery-from-work-science/)
+
 ## 実務メモ
 
 > 補足：【実務メモ】筆者の仕事でいちばん多い中断は、部下や同僚からの質問です。
 >
 > 急ぎでない質問は時刻を決めてまとめて受ける、受ける前に再開メモを書く。この記事の2つの工夫は、この中断にそのまま使えます。
-
-## ひとことで言うと
-
-> ポイント：マルチタスクは、切り替えのたびに時間を失い、前の仕事に注意が残る非効率なやり方です。考える仕事はまとまった時間に置き、メールは決めた時刻に見て、中断されたら再開メモを書いてから移ります。
 
 ## 参考資料
 
@@ -96,5 +106,6 @@ draft: false
 - Leroy, S., & Glomb, T. M.（2018）"Tasks Interrupted: How Anticipating Time Pressure on Resumption of an Interrupted Task Causes Attention Residue and Low Performance on Interrupting Tasks and How a 'Ready-to-Resume' Plan Mitigates the Effects", Organization Science, 29(3), 380–397.（4つの研究）
 - Mark, G., Gudith, D., & Klocke, U.（2008）"The Cost of Interrupted Work: More Speed and Stress", Proceedings of the SIGCHI Conference on Human Factors in Computing Systems（CHI 2008）, 107–110.
 - Mark, G., Gonzalez, V. M., & Harris, J.（2005）"No Task Left Behind? Examining the Nature of Fragmented Work", Proceedings of the SIGCHI Conference on Human Factors in Computing Systems（CHI 2005）, 321–330.（24人の観察）
+- Iqbal, S. T., & Horvitz, E.（2007）"Disruption and Recovery of Computing Tasks: Field Study, Analysis, and Directions", Proceedings of the SIGCHI Conference on Human Factors in Computing Systems（CHI 2007）, 677–686.（27人、2週間の記録）
 - Ophir, E., Nass, C., & Wagner, A. D.（2009）"Cognitive Control in Media Multitaskers", PNAS, 106(37), 15583–15587.
 - Kushlev, K., & Dunn, E. W.（2015）"Checking Email Less Frequently Reduces Stress", Computers in Human Behavior, 43, 220–228.（成人124人）
