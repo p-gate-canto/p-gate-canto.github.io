@@ -1,12 +1,2 @@
 # 公開済み記事のブラッシュアップ（2026/12/08 ユーザー承認：1日20本ずつ、弱点の多い順）
 # 手順は ops/brushup.md。直したら行を消す。旧 retitle-queue.txt の61本を先頭に統合した
-net-promoter-score
-depreciation-declining-balance
-dividend-received-deduction
-donation-deduction-limit
-flexible-working-hours-comparison
-koyo-hoken-basic-allowance
-rosai-insurance-benefits
-wacc-capm
-maslow-self-transcendence
-treasury-stock-deemed-dividend
