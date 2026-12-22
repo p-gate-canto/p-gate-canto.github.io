@@ -44,7 +44,10 @@
       "kessan-mae-setsuzei",
       "gaikei-hyojun-kazei-expansion",
       "stamp-tax-amount",
-      "zeisei-kaisei-2027-taiko"
+      "zeisei-kaisei-2027-taiko",
+      "shuzenhi-shihonteki-shishutsu",
+      "shutoku-kagaku-fuzui-hiyo",
+      "dozoku-gaisha-hantei"
     ]
   },
   {
@@ -67,7 +70,8 @@
       "lean-startup",
       "csr-esg-sdgs-csv",
       "business-continuity-plan",
-      "keiei-kakushin-keikaku"
+      "keiei-kakushin-keikaku",
+      "business-model-canvas"
     ]
   },
   {
@@ -102,7 +106,10 @@
       "employment-insurance-10hours",
       "wage-payment-five-principles",
       "periodic-health-checkup",
-      "stress-check-small-business"
+      "stress-check-small-business",
+      "nyusha-shakai-hoken-tetsuzuki",
+      "probation-period",
+      "fixed-overtime-pay"
     ]
   },
   {
@@ -293,7 +300,9 @@
       "used-asset-useful-life",
       "accrued-prepaid-expenses",
       "allowance-provisions-basics",
-      "asset-disposal-yushi-jokyaku"
+      "asset-disposal-yushi-jokyaku",
+      "karibarai-kariuke-kessan",
+      "jitchi-tanaoroshi"
     ]
   },
   {
@@ -345,7 +354,8 @@
       "entertainment-expenses-exam",
       "officer-compensation-exam",
       "bad-debt-allowance-exam",
-      "sozei-koka-exam"
+      "sozei-koka-exam",
+      "kurinobe-shisan-exam"
     ]
   },
   {
@@ -358,7 +368,9 @@
       "inheritance-tax-total-calculation",
       "life-insurance-exempt-exam",
       "small-residential-land-exam",
-      "sojiso-kojo-exam"
+      "sojiso-kojo-exam",
+      "joto-shotoku-exam",
+      "saimu-kojo-soshiki-hiyo-exam"
     ]
   },
   {
@@ -369,7 +381,8 @@
       "break-time-exam",
       "average-wage-exam",
       "dismissal-notice-exam",
-      "safety-health-management-exam"
+      "safety-health-management-exam",
+      "kyugyo-teate-exam"
     ]
   },
   {
@@ -389,7 +402,10 @@
       "kokunen-exemption-exam",
       "izoku-kiso-nenkin-exam",
       "teiji-kettei-exam",
-      "nini-keizoku-exam"
+      "nini-keizoku-exam",
+      "shussan-ikuji-ichijikin-exam",
+      "shogai-kosei-nenkin-exam",
+      "rosai-tokubetsu-kanyu-exam"
     ]
   },
   {
@@ -398,7 +414,8 @@
       "npv-irr-investment",
       "payback-period-exam",
       "wacc-capm",
-      "dividend-discount-model"
+      "dividend-discount-model",
+      "option-payoff-exam"
     ]
   },
   {
@@ -416,7 +433,9 @@
       "is-lm-exam",
       "price-elasticity-demand",
       "company-organs-design",
-      "shareholders-meeting-resolution"
+      "shareholders-meeting-resolution",
+      "db-normalization-exam",
+      "work-measurement-exam"
     ]
   },
   {
@@ -478,7 +497,8 @@
     "name": "税務調査の基本",
     "posts": [
       "zeimu-chosa-nagare",
-      "zeimu-chosa-shiteki"
+      "zeimu-chosa-shiteki",
+      "shusei-shinkoku-kosei-seikyu"
     ]
   },
   {

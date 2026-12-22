@@ -327,3 +327,23 @@ izoku-kiso-nenkin-exam	遺族基礎年金	子のある配偶者、子の加算�
 nini-keizoku-exam	任意継続被保険者	任意継続 20日以内、2年、保険料 上限	知りたい
 is-lm-exam	IS-LM分析	財政政策 クラウディングアウト、流動性のわな、IS曲線 LM曲線	知りたい
 zeisei-kaisei-2027-taiko	令和9年度税制改正大綱	2027年度 税制改正 中小企業、税制改正大綱 ポイント	知りたい
+shogai-kosei-nenkin-exam	障害厚生年金 要件	障害厚生年金 3級 最低保障額、障害手当金、事後重症 社労士	知りたい（試験対策）
+rosai-tokubetsu-kanyu-exam	労災保険 特別加入	特別加入 中小事業主、一人親方 労災、特定フリーランス 特別加入 社労士	知りたい（試験対策）
+option-payoff-exam	オプション取引 損益	コール プット 損益図、本源的価値 時間価値、為替予約 オプション 違い 診断士	知りたい（試験対策）
+work-measurement-exam	作業測定 手法	標準時間 計算、余裕率 外掛け 内掛け、ワークサンプリング 診断士	知りたい（試験対策）
+db-normalization-exam	データベース 正規化	第3正規形、部分関数従属 推移的関数従属、正規化 診断士	知りたい（試験対策）
+shusei-shinkoku-kosei-seikyu	修正申告 更正の請求 違い	更正の請求 期限 5年、修正申告 加算税、後発的理由 2か月	知りたい
+joto-shotoku-exam	譲渡所得 計算方法	総合課税 特別控除 50万円、長期 短期 5年、2分の1	知りたい
+saimu-kojo-soshiki-hiyo-exam	債務控除 葬式費用	相続放棄 葬式費用、香典返し 相続税、制限納税義務者 債務控除	知りたい
+karibarai-kariuke-kessan	仮払金 仮受金 決算整理	仮払金 役員 貸付金、仮払金 消費税、仮受金 仕訳	やりたい
+business-model-canvas	ビジネスモデルキャンバス	9つの要素、書き方 順番、リーンキャンバス 違い	知りたい
+fixed-overtime-pay	固定残業代	みなし残業代 要件、固定残業代 判例、固定残業代 求人 明示	知りたい
+probation-period	試用期間とは	本採用拒否、試用期間 解雇 14日、試用期間 社会保険	知りたい
+nyusha-shakai-hoken-tetsuzuki	入社時の社会保険	資格取得届 期限、雇用保険 資格取得届、被扶養者異動届	やりたい
+kyugyo-teate-exam	休業手当	休業手当 平均賃金 60%、使用者の責に帰すべき事由、ノース・ウエスト航空事件	知りたい
+shussan-ikuji-ichijikin-exam	出産育児一時金	埋葬料 5万円、資格喪失後の給付、家族出産育児一時金	知りたい
+shuzenhi-shihonteki-shishutsu	修繕費 資本的支出	修繕費 20万円、60万円 10%、形式基準	判定したい
+shutoku-kagaku-fuzui-hiyo	取得価額 付随費用	不動産取得税 取得価額、登録免許税 損金、借入金利子 取得価額	知りたい
+dozoku-gaisha-hantei	同族会社 判定	同族会社とは、留保金課税、みなし役員	知りたい
+kurinobe-shisan-exam	税法上の繰延資産	繰延資産 償却期間、20万円未満、償却限度額	知りたい
+jitchi-tanaoroshi	実地棚卸 やり方	棚卸減耗損、棚卸 評価損、棚卸差異	やりたい

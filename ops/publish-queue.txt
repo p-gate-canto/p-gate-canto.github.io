@@ -332,3 +332,24 @@ zeikomi-zeinuki-keiri
 loan-types-shosho-tegata-toza
 nini-keizoku-exam
 is-lm-exam
+# 2026/12/22 追加（ユーザー承認：年内365本）第5回の20本（実務10・受験生10。12/24〜12/28に公開）
+shuzenhi-shihonteki-shishutsu
+kyugyo-teate-exam
+karibarai-kariuke-kessan
+joto-shotoku-exam
+fixed-overtime-pay
+shogai-kosei-nenkin-exam
+dozoku-gaisha-hantei
+option-payoff-exam
+shussan-ikuji-ichijikin-exam
+shusei-shinkoku-kosei-seikyu
+kurinobe-shisan-exam
+probation-period
+rosai-tokubetsu-kanyu-exam
+work-measurement-exam
+shutoku-kagaku-fuzui-hiyo
+saimu-kojo-soshiki-hiyo-exam
+nyusha-shakai-hoken-tetsuzuki
+db-normalization-exam
+jitchi-tanaoroshi
+business-model-canvas
