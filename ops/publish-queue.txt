@@ -320,6 +320,8 @@ premium-wage-base
 compression-subsidy-exam
 reemployment-allowance-exam
 pricing-methods-three
+# 2026/12/22 追加（ユーザー承認）：令和9年度税制改正大綱のポイント（時事のため先頭に）
+zeisei-kaisei-2027-taiko
 officer-company-housing
 child-nursing-leave-2025
 sojiso-kojo-exam
